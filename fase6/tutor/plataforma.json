@@ -1,0 +1,232 @@
+{
+  "criterio": {
+    "atajo": "sens(I-al) < 0.5",
+    "senal": "Δ_plataforma ≥ 0.05 e IC sin 0"
+  },
+  "por_arquitectura": {
+    "efficientnet_b0": {
+      "n_ial": 286,
+      "sens_ial": 0.2972,
+      "ic95_sens_ial": [
+        0.2483,
+        0.3497
+      ],
+      "sens_mal": 0.7425,
+      "delta_plataforma": 0.4453,
+      "ic95_delta": [
+        0.3427,
+        0.5487
+      ],
+      "sens_iae": 0.8063,
+      "macro_f1_inat": 0.4747,
+      "ic95_macro_f1_inat": [
+        0.4334,
+        0.5164
+      ],
+      "exactitud_balanceada_inat": 0.5517,
+      "resultado": "ATAJO POR PLATAFORMA",
+      "cinco_corridas": {
+        "sens_ial": {
+          "valores": [
+            0.3322,
+            0.4126,
+            0.2517,
+            0.3916,
+            0.2972
+          ],
+          "media": 0.3371,
+          "de": 0.0663
+        },
+        "macro_f1_inat": {
+          "valores": [
+            0.5159,
+            0.5314,
+            0.4435,
+            0.5266,
+            0.4747
+          ],
+          "media": 0.4984,
+          "de": 0.038
+        }
+      }
+    },
+    "mobilenetv3_large_100": {
+      "n_ial": 286,
+      "sens_ial": 0.3741,
+      "ic95_sens_ial": [
+        0.3182,
+        0.4336
+      ],
+      "sens_mal": 0.7844,
+      "delta_plataforma": 0.4103,
+      "ic95_delta": [
+        0.3118,
+        0.5048
+      ],
+      "sens_iae": 0.7688,
+      "macro_f1_inat": 0.5151,
+      "ic95_macro_f1_inat": [
+        0.4733,
+        0.5583
+      ],
+      "exactitud_balanceada_inat": 0.5714,
+      "resultado": "ATAJO POR PLATAFORMA",
+      "cinco_corridas": {
+        "sens_ial": {
+          "valores": [
+            0.3497,
+            0.3741,
+            0.1748,
+            0.3077,
+            0.4231
+          ],
+          "media": 0.3259,
+          "de": 0.0942
+        },
+        "macro_f1_inat": {
+          "valores": [
+            0.4944,
+            0.5151,
+            0.4052,
+            0.4842,
+            0.5448
+          ],
+          "media": 0.4887,
+          "de": 0.0521
+        }
+      }
+    },
+    "resnet50": {
+      "n_ial": 286,
+      "sens_ial": 0.4021,
+      "ic95_sens_ial": [
+        0.3462,
+        0.4581
+      ],
+      "sens_mal": 0.8563,
+      "delta_plataforma": 0.4542,
+      "ic95_delta": [
+        0.3604,
+        0.5492
+      ],
+      "sens_iae": 0.7312,
+      "macro_f1_inat": 0.5202,
+      "ic95_macro_f1_inat": [
+        0.475,
+        0.5645
+      ],
+      "exactitud_balanceada_inat": 0.5667,
+      "resultado": "ATAJO POR PLATAFORMA",
+      "cinco_corridas": {
+        "sens_ial": {
+          "valores": [
+            0.2762,
+            0.3322,
+            0.4021,
+            0.4441,
+            0.3322
+          ],
+          "media": 0.3573,
+          "de": 0.0659
+        },
+        "macro_f1_inat": {
+          "valores": [
+            0.4675,
+            0.4952,
+            0.5202,
+            0.5605,
+            0.4889
+          ],
+          "media": 0.5064,
+          "de": 0.0356
+        }
+      }
+    },
+    "vit_small_patch16_224": {
+      "n_ial": 286,
+      "sens_ial": 0.3741,
+      "ic95_sens_ial": [
+        0.3182,
+        0.4301
+      ],
+      "sens_mal": 0.8144,
+      "delta_plataforma": 0.4402,
+      "ic95_delta": [
+        0.3381,
+        0.5393
+      ],
+      "sens_iae": 0.8313,
+      "macro_f1_inat": 0.5365,
+      "ic95_macro_f1_inat": [
+        0.4943,
+        0.5776
+      ],
+      "exactitud_balanceada_inat": 0.6027,
+      "resultado": "ATAJO POR PLATAFORMA",
+      "cinco_corridas": {
+        "sens_ial": {
+          "valores": [
+            0.3007,
+            0.4371,
+            0.3287,
+            0.4056,
+            0.3741
+          ],
+          "media": 0.3692,
+          "de": 0.0554
+        },
+        "macro_f1_inat": {
+          "valores": [
+            0.4833,
+            0.5695,
+            0.5175,
+            0.5533,
+            0.5365
+          ],
+          "media": 0.532,
+          "de": 0.0334
+        }
+      }
+    }
+  },
+  "jerarquia_inat": {
+    "datos": {
+      "efficientnet_b0": {
+        "macro_f1": 0.4747,
+        "sens_aegypti": 0.8063,
+        "de_macro_f1": 0.038,
+        "ms_inferencia": 17.61,
+        "tamano_mb": 15.57
+      },
+      "mobilenetv3_large_100": {
+        "macro_f1": 0.5151,
+        "sens_aegypti": 0.7688,
+        "de_macro_f1": 0.0521,
+        "ms_inferencia": 12.48,
+        "tamano_mb": 16.23
+      },
+      "resnet50": {
+        "macro_f1": 0.5202,
+        "sens_aegypti": 0.7312,
+        "de_macro_f1": 0.0356,
+        "ms_inferencia": 50.43,
+        "tamano_mb": 89.99
+      },
+      "vit_small_patch16_224": {
+        "macro_f1": 0.5365,
+        "sens_aegypti": 0.8313,
+        "de_macro_f1": 0.0334,
+        "ms_inferencia": 43.74,
+        "tamano_mb": 82.7
+      }
+    },
+    "seleccionada": "vit_small_patch16_224",
+    "candidatas_finales": [
+      "vit_small_patch16_224"
+    ],
+    "traza": [
+      "1. Macro F1: mejor 0.5365; empatadas (dif. < 0.02): ResNet50 0.5202, ViT-S/16 0.5365",
+      "2. Sensibilidad Ae. aegypti: mejor 0.8313; empatadas: ViT-S/16 0.8313"
+    ]
+  }
+}

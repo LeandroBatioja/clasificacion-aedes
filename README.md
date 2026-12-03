@@ -1,8 +1,8 @@
 # Clasificación de *Aedes aegypti* y *Aedes albopictus* con aprendizaje profundo
 
 Comparación de EfficientNet-B0, MobileNetV3-Large, ResNet50 y ViT-S/16 para clasificar los dos vectores del dengue a
-partir de imágenes de repositorios públicos, con un conjunto construido para que el tipo de fotografía no delate la
-especie.
+partir de imágenes de repositorios públicos, con un conjunto construido para reducir que el tipo de fotografía delate
+la especie y con pruebas registradas de antemano para comprobar si lo consiguió.
 
 **Autor:** Leandro Steven Batioja Mena — Pontificia Universidad Católica del Ecuador, Sede Esmeraldas (2026–2027)
 
@@ -18,6 +18,26 @@ especie.
 Evaluación sobre 589 imágenes de prueba, un subconjunto de control (Dryad y Ong y Ahmad, 254 imágenes) y un conjunto
 de validación contextual de Ecuador. El detalle está en `bitacora_experimentos.md` (Entradas 012 a 015) y en `fase6/`.
 
+## Pruebas adicionales (Anexo 2): atajo por plataforma
+
+Tras la revisión del tutor se registraron en Zenodo (doi:10.5281/zenodo.24766141), antes de ejecutarlas, tres pruebas adicionales:
+*albopictus* de iNaturalist de fuera de Ecuador (plataforma en la que el conjunto solo tenía *aegypti*), oclusión y
+enmascarado con las cajas de Grad-CAM.
+
+| Arquitectura | Sens. *albopictus* iNaturalist fuera de Ecuador | Δ plataforma (IC 95 %) | Macro F1 en iNaturalist | Picos de oclusión fuera del mosquito | Exactitud balanceada solo con el fondo (IC 95 %) |
+|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,297 | 0,445 [0,343; 0,549] | 0,475 | 18,6 % | 0,582 [0,442; 0,723] |
+| MobileNetV3-Large | 0,374 | 0,410 [0,312; 0,505] | 0,515 | 24,4 % | 0,747 [0,609; 0,883] |
+| ResNet50 | 0,402 | 0,454 [0,360; 0,549] | 0,520 | 23,3 % | 0,727 [0,614; 0,841] |
+| ViT-S/16 | 0,374 | 0,440 [0,338; 0,539] | 0,536 | 9,3 % | 0,634 [0,518; 0,750] |
+
+**Resultado:** las cuatro arquitecturas presentan atajo por plataforma: clasifican como *aegypti* la mayoría de los
+*albopictus* de iNaturalist, aunque reconocen bien a los *albopictus* de Mosquito Alert y a los *aegypti* de iNaturalist.
+La oclusión muestra que los modelos sí miran al espécimen (ViT-S/16 es el que mejor lo localiza), y el enmascarado indica
+que MobileNetV3-Large, ResNet50 y ViT-S/16 reconocen la especie por encima del azar solo con el fondo. Con ello se retira
+la conclusión de la Fase 6 de que ninguna arquitectura depende del tipo de fotografía. Detalle en la Entrada 018 de la
+bitácora y en `fase6/tutor/`.
+
 ## Contenido
 
 | Carpeta | Contenido |
@@ -27,6 +47,7 @@ de validación contextual de Ecuador. El detalle está en `bitacora_experimentos
 | `fase4/` | `entrenar.py` (piloto, curva de aprendizaje, búsqueda y corridas definitivas) y resultados del piloto |
 | `fase5/` | Búsqueda de hiperparámetros y resumen de las 20 corridas definitivas |
 | `fase6/` | `evaluar.py` y resultados de la evaluación: métricas, pruebas estadísticas, Grad-CAM, conjunto ecuatoriano, eficiencia y figuras |
+| `fase6/tutor/` | `evaluar_tutor.py` y resultados del Anexo 2: prueba de plataforma, oclusión y enmascarado; lista de *albopictus* de iNaturalist (`inat_albopictus/conjunto_I-al.csv`) con autor y licencia |
 | `bitacora_experimentos.md` | Registro cronológico de todas las decisiones, incidencias y resultados |
 
 ## Protocolos registrados antes de evaluar
@@ -35,8 +56,12 @@ de validación contextual de Ecuador. El detalle está en `bitacora_experimentos
 |---|---|
 | `fase2/protocolo_evaluacion.md` (v1.0, antes de la partición) | `0a88a99c6235d9f68432fd908e25f3cb3c7ee927954e7cfda98f98618376cb31` |
 | `fase2/protocolo_evaluacion_anexo_fase6.md` (v1.0, antes de evaluar) | `e1695322fcc6b7868fb6f00145b4eb2d19fb8c2f48d443151569ac394709ebfe` |
+| `fase2/protocolo_evaluacion_anexo2.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.24766141, antes de las pruebas adicionales) | `c1c81e9496b7b6659161845525001abd9e10fa82480e13a2037fd5471bac1ed5` |
 
-Comprobación: `sha256sum fase2/protocolo_evaluacion.md fase2/protocolo_evaluacion_anexo_fase6.md`
+Comprobación: `sha256sum fase2/protocolo_evaluacion*.md`
+
+El Anexo 2 tiene fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
+la huella SHA-256 prueba que no cambiaron, pero no la fecha en que se escribieron (limitación declarada en la bitácora).
 
 ## Qué no incluye este repositorio
 
@@ -67,6 +92,7 @@ Orden de ejecución (detalle y parámetros en la bitácora):
 4. `fase3/particion_conjunto.py` y `fase3/anotar_cajas.py`
 5. `fase4/entrenar.py --modo piloto`, `--modo curva`, `--modo busqueda` y `--modo definitiva`
 6. `fase6/evaluar.py`
+7. `fase3/preparar_inat_albopictus.py` (descarga y depuración de los *albopictus* de iNaturalist) → `fase6/evaluar_tutor.py`
 
 Todas las selecciones aleatorias usan la semilla 42; las corridas definitivas, las semillas 42 a 46.
 

@@ -1,0 +1,287 @@
+archivo,observacion,lugar,EfficientNet-B0,MobileNetV3-Large,ResNet50,ViT-S/16,prob_albopictus_efficientnet_b0,prob_albopictus_mobilenetv3_large_100,prob_albopictus_resnet50,prob_albopictus_vit_small_patch16_224
+inat_1229319_1548650.jpg,1229319,"Seosan, KR-GN, KR",aegypti,aegypti,aegypti,aegypti,0.0001,0.0067,0.1534,0.0003
+inat_1573002_1945722.jpg,1573002,"Honolulu, Hawaii, United States",aegypti,aegypti,aegypti,aegypti,0.0003,0.0005,0.0,0.0427
+inat_3797843_4435477.jpg,3797843,"Maui County, US-HI, US",aegypti,aegypti,aegypti,aegypti,0.4412,0.0157,0.0297,0.0036
+inat_3937984_4637174.jpg,3937984,"Hudson Oaks, Texas",aegypti,aegypti,aegypti,albopictus,0.0459,0.008,0.1514,0.9451
+inat_4104070_4875932.jpg,4104070,United States,albopictus,albopictus,albopictus,albopictus,0.998,0.9992,0.9839,0.9503
+inat_4474400_5400104.jpg,4474400,"Hawaii, US",aegypti,aegypti,albopictus,albopictus,0.2297,0.383,0.9787,0.9982
+inat_5407181_6645053.jpg,5407181,"Abraham López 106 Poblado La Lomita - El Terrero 67300 Santiago, N.L.",aegypti,aegypti,aegypti,aegypti,0.0018,0.3187,0.0107,0.0145
+inat_5699504_7060157.jpg,5699504,"Allen, TX, USA",aegypti,albopictus,aegypti,aegypti,0.0082,1.0,0.0088,0.0038
+inat_6735936_8552864.jpg,6735936,"Maui County, HI, USA",albopictus,aegypti,aegypti,aegypti,0.7848,0.001,0.0261,0.0003
+inat_6801495_8652713.jpg,6801495,"Keei Rd, Captain Cook, HI 96704, USA",aegypti,aegypti,albopictus,albopictus,0.2838,0.0254,0.7801,0.9998
+inat_6812131_8668682.jpg,6812131,"Maui County, HI, USA",aegypti,aegypti,albopictus,aegypti,0.428,0.2462,0.5015,0.0211
+inat_7035668_9026718.jpg,7035668,"3005-3009 East 14th Street Austin, TX 78702",aegypti,albopictus,albopictus,albopictus,0.0534,0.9614,0.6645,0.9481
+inat_7128477_9172837.jpg,7128477,"vicolo dr. Bologni, Calvatone",aegypti,aegypti,albopictus,aegypti,0.3349,0.4834,0.984,0.272
+inat_7321258_9480961.jpg,7321258,"Westland, Columbus, OH, USA",aegypti,aegypti,aegypti,albopictus,0.0002,0.0319,0.451,0.5317
+inat_7410139_9625244.jpg,7410139,"Iao Valley, Hawaii 96793, USA",albopictus,aegypti,albopictus,aegypti,0.5236,0.0994,0.7052,0.0014
+inat_7612421_9950362.jpg,7612421,"816 Burch Ave, Durham, NC 27701, USA",albopictus,aegypti,aegypti,albopictus,0.9548,0.1775,0.0059,0.9757
+inat_8652866_11586677.jpg,8652866,"Waimea, HI 96743, USA",aegypti,aegypti,aegypti,albopictus,0.0234,0.0569,0.12,0.6621
+inat_9015239_12156257.jpg,9015239,Neighbor's Tire in Kamuela View Estates,aegypti,aegypti,aegypti,albopictus,0.3377,0.021,0.0053,0.9702
+inat_10406418_14451651.jpg,10406418,"Caimanera, CU-GU, CU",aegypti,aegypti,aegypti,aegypti,0.0002,0.0019,0.0001,0.0
+inat_11760775_16817461.jpg,11760775,"The Peak, Hong Kong",aegypti,aegypti,aegypti,albopictus,0.0,0.0256,0.0009,0.9378
+inat_13383326_19625706.jpg,13383326,"3468 W Penn St, Philadelphia, PA 19129, USA",aegypti,aegypti,albopictus,aegypti,0.0017,0.0,0.9385,0.0
+inat_13684902_20152434.jpg,13684902,"Garland, TX, USA",albopictus,albopictus,aegypti,aegypti,0.9907,0.918,0.3605,0.1053
+inat_17405208_26445904.jpg,17405208,"Nathan W. Dougherty Engineering Building, 1512 Middle Dr, Knoxville, TN 37916, USA",albopictus,albopictus,albopictus,aegypti,0.8771,0.9659,0.9993,0.0861
+inat_19606061_30185431.jpg,19606061,"Ginoza, JP-ON, JP",aegypti,aegypti,aegypti,aegypti,0.0,0.0001,0.0,0.0
+inat_19895397_30682412.jpg,19895397,"Belém, PA, Brasil",aegypti,aegypti,aegypti,aegypti,0.0001,0.016,0.0,0.0005
+inat_20189851_31160521.jpg,20189851,"Jenkintown, PA 19046, USA",aegypti,aegypti,aegypti,aegypti,0.0268,0.0001,0.0037,0.0025
+inat_22206297_34383462.jpg,22206297,"Carmel, IN, USA",aegypti,aegypti,aegypti,aegypti,0.0,0.0005,0.1601,0.0001
+inat_23326175_36141681.jpg,23326175,"Jalan Hassan Abas, Pulau Pinang, Malaysia",albopictus,aegypti,albopictus,albopictus,1.0,0.0589,0.9135,1.0
+inat_24700465_38196481.jpg,24700465,"Pottawatomie County, OK, USA",aegypti,aegypti,aegypti,aegypti,0.0047,0.0001,0.0,0.002
+inat_25944362_40240886.jpg,25944362,"Ferrara, Emilia-Romagna, IT",albopictus,aegypti,aegypti,aegypti,0.9781,0.0212,0.4309,0.0193
+inat_26895517_41791134.jpg,26895517,"Herndon, VA 20194, USA",albopictus,albopictus,albopictus,albopictus,0.8937,0.909,0.8697,0.9998
+inat_29956686_46780498.jpg,29956686,"275 Old Highway O, Villa Ridge, MO, US",aegypti,aegypti,aegypti,albopictus,0.0,0.0232,0.2338,0.8799
+inat_31099715_48640194.jpg,31099715,United States,albopictus,albopictus,albopictus,albopictus,0.9964,0.9865,0.9915,0.9962
+inat_31610635_49488616.jpg,31610635,"Beech Hill Dr, Huntersville, NC, US",albopictus,albopictus,albopictus,albopictus,0.8756,0.9985,0.6813,0.9968
+inat_32141292_50382097.jpg,32141292,"Missouri, US",aegypti,albopictus,aegypti,aegypti,0.1273,0.9126,0.0902,0.0054
+inat_32243831_50555788.jpg,32243831,"Texas, US",aegypti,aegypti,aegypti,aegypti,0.0001,0.2608,0.0338,0.1845
+inat_33420642_52490615.jpg,33420642,"Rutgers University - Newark, Newark, NJ, US",aegypti,albopictus,albopictus,albopictus,0.1069,0.5461,0.9932,0.9796
+inat_35699046_56324560.jpg,35699046,300台灣新竹市,albopictus,albopictus,albopictus,albopictus,0.995,1.0,0.9995,0.9989
+inat_36110140_57038981.jpg,36110140,"Downtown Hampton, Hampton, VA, USA",aegypti,aegypti,aegypti,aegypti,0.001,0.0001,0.0351,0.0003
+inat_40816840_64706838.jpg,40816840,"Rio Grande do Norte, BR",albopictus,albopictus,albopictus,albopictus,0.999,1.0,0.9989,1.0
+inat_40928940_64890097.jpg,40928940,"Pendleton King, Augusta, GA 30904, USA",aegypti,aegypti,aegypti,albopictus,0.0103,0.0044,0.0012,0.9725
+inat_46240647_73337493.jpg,46240647,"21047 Saronno VA, Italia",aegypti,aegypti,aegypti,aegypti,0.0299,0.1124,0.4815,0.0002
+inat_48613852_77146142.jpg,48613852,"Texas Tech University, Lubbock, TX, US",aegypti,aegypti,albopictus,aegypti,0.0286,0.2138,0.93,0.0009
+inat_49173060_78053976.jpg,49173060,"Darnestown, MD, USA",albopictus,albopictus,aegypti,albopictus,1.0,0.9994,0.3682,0.9995
+inat_49519233_78608779.jpg,49519233,"St. Tammany, Louisiana, United States",albopictus,aegypti,aegypti,albopictus,0.9992,0.0366,0.0246,0.9964
+inat_51068731_81123183.jpg,51068731,"37067 Valeggio sul Mincio VR, Italia",aegypti,aegypti,aegypti,aegypti,0.0002,0.0014,0.4057,0.0023
+inat_52320501_83163306.jpg,52320501,"New Jersey, US",aegypti,aegypti,aegypti,aegypti,0.0146,0.3706,0.0634,0.3753
+inat_53899753_85740833.jpg,53899753,"New York, US",albopictus,aegypti,albopictus,albopictus,0.9958,0.0653,0.5438,0.9494
+inat_54543805_86793898.jpg,54543805,South Brunswick Township,aegypti,albopictus,aegypti,aegypti,0.04,0.7979,0.1485,0.0943
+inat_54692443_87198329.jpg,54692443,"Zimapán, MX-HI, MX",aegypti,aegypti,aegypti,aegypti,0.0972,0.0181,0.0189,0.0
+inat_55198450_87876031.jpg,55198450,"83630 Baudinard-sur-Verdon, France",aegypti,aegypti,aegypti,aegypti,0.0,0.2248,0.052,0.0
+inat_55474878_88338640.jpg,55474878,"Université (Lyon 1 Claude Bernard-site Gerland), Lyon, Rhône-Alpes, FR",aegypti,aegypti,albopictus,aegypti,0.3862,0.2629,0.9597,0.0025
+inat_55843496_88945219.jpg,55843496,"Les Aubes, 34000 Montpellier, France",aegypti,aegypti,aegypti,aegypti,0.0007,0.0283,0.0001,0.0
+inat_56890792_90695785.jpg,56890792,"White Swan Way, Langhorne, PA, US",aegypti,aegypti,aegypti,aegypti,0.2886,0.2173,0.244,0.0086
+inat_58071674_92680101.jpg,58071674,"Teakwood Ave, Cincinnati, OH, US",albopictus,albopictus,aegypti,albopictus,0.974,0.5074,0.0353,0.9999
+inat_58141228_92799606.jpg,58141228,"162, 大林鎮, TW",aegypti,albopictus,albopictus,albopictus,0.0281,0.9677,0.7821,0.9167
+inat_58181268_92863920.jpg,58181268,"Sagefield Square, Canton, MS, US",albopictus,albopictus,albopictus,albopictus,0.5256,0.9423,0.8297,0.8721
+inat_58809561_93916512.jpg,58809561,"Wake County, US-NC, US",aegypti,aegypti,aegypti,aegypti,0.0022,0.0,0.3083,0.0001
+inat_59033705_94293510.jpg,59033705,"Ohio, US",albopictus,albopictus,albopictus,albopictus,0.5197,0.9974,0.9953,0.9991
+inat_59269998_95788525.jpg,59269998,"Tarrant County, US-TX, US",albopictus,albopictus,albopictus,aegypti,0.6081,0.7809,0.9858,0.4016
+inat_60745326_97152413.jpg,60745326,"Clarington Rd, Baltimore, MD, US",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0,0.0004
+inat_61931448_99163616.jpg,61931448,"10010 Casali Montresco TO, Italia",aegypti,aegypti,aegypti,aegypti,0.0,0.0031,0.0155,0.0112
+inat_62062333_99416695.jpg,62062333,"John V. Lindsay East River Park, New York, NY, US",aegypti,aegypti,albopictus,albopictus,0.0769,0.1363,0.9684,0.839
+inat_62686098_100486802.jpg,62686098,"W Fairfield Dr, Claremont, CA, US",aegypti,albopictus,aegypti,aegypti,0.0236,0.5669,0.0571,0.012
+inat_64403223_103534179.jpg,64403223,"Floral Ave, Providence, RI 02905, USA",albopictus,albopictus,aegypti,aegypti,0.9972,0.9522,0.0042,0.0012
+inat_68532003_110992450.jpg,68532003,Malaysia,aegypti,aegypti,aegypti,aegypti,0.0435,0.0,0.0572,0.0
+inat_70927838_115396743.jpg,70927838,"科虎路, 虎尾鎮, TW",albopictus,aegypti,aegypti,aegypti,0.6212,0.0032,0.0056,0.0108
+inat_76803874_125615460.jpg,76803874,"Wilmington, NC, USA",albopictus,aegypti,albopictus,albopictus,0.9974,0.3983,0.9894,0.9947
+inat_82209435_134894117.jpg,82209435,"Béjaïa, Algérie",aegypti,aegypti,aegypti,aegypti,0.0,0.0001,0.0016,0.0001
+inat_84118429_140503734.jpg,84118429,"Bexar County, US-TX, US",aegypti,albopictus,albopictus,aegypti,0.0078,0.8134,0.9689,0.0021
+inat_84369995_138658259.jpg,84369995,"Kentucky, US",aegypti,aegypti,albopictus,albopictus,0.0249,0.4365,0.7176,0.9685
+inat_85584513_140841141.jpg,85584513,"Can Borràs, 17744 Navata, Girona, España",albopictus,albopictus,albopictus,albopictus,0.9932,0.7999,0.9912,0.999
+inat_86919329_143273453.jpg,86919329,"Cook County, US-IL, US",aegypti,albopictus,aegypti,aegypti,0.0003,0.555,0.0032,0.0085
+inat_87855243_144895420.jpg,87855243,"Черноморская улица, Тенгинка, Краснодарский край, RU",aegypti,albopictus,aegypti,albopictus,0.0151,0.5292,0.0024,0.8649
+inat_87982345_145114107.jpg,87982345,"83210 Solliès-Toucas, France",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0006,0.0
+inat_89837589_148397124.jpg,89837589,"South Cleveland, TN, USA",aegypti,aegypti,aegypti,aegypti,0.0048,0.0001,0.0047,0.0035
+inat_89923344_148548258.jpg,89923344,"Üsküpdere, 39100 Üsküpdere/Kırklareli Merkez/Kırklareli, Türkiye",albopictus,aegypti,albopictus,aegypti,0.7332,0.0,0.6286,0.0
+inat_90404547_149411314.jpg,90404547,"665 S Broadway, Englewood, FL 34223, USA",aegypti,aegypti,albopictus,albopictus,0.187,0.0111,0.9963,0.9878
+inat_91114915_150661961.jpg,91114915,Marseille,albopictus,aegypti,aegypti,aegypti,0.8704,0.4487,0.0209,0.003
+inat_91139734_150707218.jpg,91139734,Grovetown,aegypti,aegypti,aegypti,aegypti,0.0001,0.0002,0.0011,0.0
+inat_93066031_154189727.jpg,93066031,"Woodstock, GA 30188, USA",aegypti,aegypti,aegypti,aegypti,0.0003,0.0699,0.0365,0.0027
+inat_93278958_154577303.jpg,93278958,"Blaškovec, Hrvatska",aegypti,aegypti,albopictus,aegypti,0.0309,0.08,0.8689,0.0002
+inat_93399264_154795533.jpg,93399264,"St Joseph, Trinidad and Tobago",aegypti,aegypti,albopictus,aegypti,0.0091,0.0036,0.9686,0.1818
+inat_97186292_161574848.jpg,97186292,"Queens, New York, United States",aegypti,aegypti,aegypti,aegypti,0.1913,0.0146,0.03,0.1466
+inat_97944971_162976101.jpg,97944971,"Cleveland St, Dedham, MA, US",albopictus,aegypti,albopictus,albopictus,0.9478,0.1218,0.9863,0.9976
+inat_98187305_163429256.jpg,98187305,香港西貢區,aegypti,aegypti,aegypti,aegypti,0.1246,0.0026,0.0016,0.0004
+inat_106510700_178935896.jpg,106510700,แขวง ลุมพินี เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย,aegypti,aegypti,aegypti,albopictus,0.0,0.1755,0.161,0.8384
+inat_110560803_186527346.jpg,110560803,"七色彩虹路, 珠海市, 广东省, CN",aegypti,aegypti,albopictus,aegypti,0.0064,0.0182,0.8272,0.0978
+inat_115659664_195204714.jpg,115659664,"Redmont Park, Birmingham, AL, USA",aegypti,aegypti,albopictus,albopictus,0.0061,0.0,0.987,0.9997
+inat_116777932_197153472.jpg,116777932,"Dentsville, SC, USA",aegypti,aegypti,albopictus,aegypti,0.2549,0.2048,0.8891,0.0199
+inat_117131999_197778451.jpg,117131999,"Yuen Long, Hong Kong",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0026,0.0004
+inat_117622437_198650212.jpg,117622437,"Carrboro, NC, USA",aegypti,aegypti,aegypti,aegypti,0.4402,0.0001,0.2599,0.0001
+inat_117837282_199044963.jpg,117837282,"Hana, HI 96713, USA",aegypti,aegypti,albopictus,aegypti,0.0864,0.2068,0.9938,0.291
+inat_119283824_201624576.jpg,119283824,"Canton de Pessac-2, France",albopictus,albopictus,albopictus,albopictus,1.0,0.966,0.9976,1.0
+inat_123000377_208320510.jpg,123000377,"University City, Philadelphia, PA, USA",aegypti,albopictus,aegypti,aegypti,0.0191,0.9988,0.0047,0.3117
+inat_123012976_208342858.jpg,123012976,"Papeete Dr, Plano, TX 75075, USA",aegypti,aegypti,aegypti,aegypti,0.0065,0.0057,0.0018,0.0
+inat_123607582_209395302.jpg,123607582,"Seminole County, FL, USA",albopictus,aegypti,aegypti,aegypti,0.6919,0.0,0.17,0.0002
+inat_123765814_209703553.jpg,123765814,Ball Ground,aegypti,albopictus,aegypti,aegypti,0.0001,0.8673,0.2743,0.0
+inat_123779873_209729572.jpg,123779873,"Beverly Square East, New York, United States",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0003,0.004
+inat_128608602_218468822.jpg,128608602,"Crikvenica, Crikvenica, County of Primorje-Gorski kotar, HR",albopictus,aegypti,albopictus,albopictus,0.9975,0.4881,0.9982,0.9979
+inat_128750853_218712643.jpg,128750853,"Bronx, New York, United States",aegypti,aegypti,aegypti,aegypti,0.0,0.0005,0.0,0.0087
+inat_128757751_218733955.jpg,128757751,"Πόρτο Ράφτη, Ελλάδα",aegypti,albopictus,aegypti,albopictus,0.1357,0.5286,0.2294,0.5494
+inat_131799810_224349856.jpg,131799810,"Washburn, TN, US",aegypti,aegypti,aegypti,albopictus,0.3917,0.0773,0.0031,0.7466
+inat_132278591_225238345.jpg,132278591,"83210 Solliès-Toucas, France",aegypti,aegypti,aegypti,aegypti,0.0,0.0034,0.0003,0.0
+inat_132356334_225383302.jpg,132356334,"Holland Dr, Chapel Hill, NC, US",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.3166,0.0829
+inat_133535852_227470113.jpg,133535852,"Ednor Gardens - Lakeside, Baltimore, MD 21218, USA",aegypti,aegypti,aegypti,aegypti,0.1154,0.1486,0.0493,0.0896
+inat_134289819_228877469.jpg,134289819,"Av. Burgos - Martí l'Humà, 08100 Mollet del Vallès, Barcelona, Espanya",albopictus,aegypti,albopictus,aegypti,0.9988,0.0177,0.9147,0.0936
+inat_135069928_230328590.jpg,135069928,"New Jersey, US",aegypti,aegypti,aegypti,aegypti,0.0008,0.2818,0.0363,0.0114
+inat_135107999_230399690.jpg,135107999,"Florida St, Lexington, KY, US",aegypti,aegypti,aegypti,aegypti,0.0002,0.0,0.2451,0.06
+inat_136064330_232164896.jpg,136064330,"Beverly Square East, New York, United States",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0017,0.0035
+inat_136188718_232391256.jpg,136188718,"Windsor Forest, Savannah, GA, USA",albopictus,aegypti,albopictus,albopictus,0.8862,0.0017,0.978,0.6866
+inat_136201122_232416599.jpg,136201122,"Tennessee, US",albopictus,aegypti,aegypti,aegypti,0.8381,0.0094,0.0056,0.0022
+inat_136270671_232546608.jpg,136270671,"N Shelmore Blvd, Mount Pleasant, SC, US",aegypti,albopictus,aegypti,aegypti,0.0079,0.7026,0.3084,0.0014
+inat_137097272_234082958.jpg,137097272,"Chatuchak, Bangkok 10900, Thailand",aegypti,albopictus,aegypti,aegypti,0.0155,0.5788,0.4614,0.2923
+inat_137511730_234873609.jpg,137511730,"80047 San Giuseppe NA, Italia",albopictus,aegypti,albopictus,albopictus,0.9877,0.3572,0.8809,0.9999
+inat_138340565_236430503.jpg,138340565,"Fox Haven Dr, Aiken, SC, US",aegypti,albopictus,albopictus,albopictus,0.1547,0.8959,0.9266,0.9996
+inat_138552580_236836531.jpg,138552580,"Navata, Girona, España",albopictus,albopictus,albopictus,albopictus,0.9999,0.8554,0.9839,0.9996
+inat_139932471_239439542.jpg,139932471,"Fox Haven Dr, Aiken, SC, US",albopictus,albopictus,albopictus,albopictus,0.9928,0.8124,0.5385,0.996
+inat_140787186_241045420.jpg,140787186,"Calle del Aeroplano, San Vicente del Raspeig, Alicante, ES",aegypti,albopictus,albopictus,albopictus,0.1508,0.9898,0.6746,0.5709
+inat_154501849_266967840.jpg,154501849,"Brook Hollow Dr, Burleson, TX, US",aegypti,aegypti,aegypti,aegypti,0.0122,0.0134,0.0291,0.006
+inat_158835122_274441916.jpg,158835122,"Southwest Arlington, Arlington, TX, USA",aegypti,albopictus,aegypti,aegypti,0.0397,0.9884,0.1013,0.0003
+inat_161043910_278338163.jpg,161043910,"Vilopriu, Girona, España",aegypti,aegypti,aegypti,aegypti,0.1076,0.1502,0.0151,0.4784
+inat_164002054_283738225.jpg,164002054,"30200 Sabran, France",albopictus,albopictus,aegypti,albopictus,0.9998,0.5913,0.1999,0.9852
+inat_165368036_286246339.jpg,165368036,"Sugarfoot, Gainesville, FL 32607, USA",aegypti,aegypti,aegypti,aegypti,0.0111,0.0317,0.0,0.1965
+inat_165471279_286441839.jpg,165471279,"Vila Joana, 08017 Barcelona, Spain",albopictus,aegypti,albopictus,albopictus,0.9942,0.0001,0.8404,0.549
+inat_166593688_288503651.jpg,166593688,"20213 Sorbo-Ocagnano, France",aegypti,aegypti,albopictus,aegypti,0.0005,0.0406,0.5131,0.0003
+inat_166772418_288831071.jpg,166772418,"Rue Eglise 6, 09200 Moulis, France",albopictus,albopictus,albopictus,albopictus,0.9944,0.9519,0.9996,0.6161
+inat_169294888_293490702.jpg,169294888,"W Michigan Ave, Urbana, IL, US",albopictus,albopictus,albopictus,albopictus,0.9969,0.7862,0.9957,0.9999
+inat_169841054_294489906.jpg,169841054,"Manhattan, KS, USA",aegypti,aegypti,albopictus,aegypti,0.0017,0.0049,0.9539,0.1445
+inat_170511600_295747839.jpg,170511600,"44123 Francolino FE, Italia",aegypti,aegypti,aegypti,aegypti,0.0445,0.001,0.0003,0.0015
+inat_170868483_296427985.jpg,170868483,"Wilmington, DE 19809, USA",albopictus,albopictus,albopictus,albopictus,0.9986,1.0,0.9979,0.9998
+inat_171330659_297293120.jpg,171330659,"Maplewood Pl, Glasgow, KY, US",aegypti,aegypti,albopictus,aegypti,0.0004,0.0,0.6381,0.0006
+inat_171387755_297396469.jpg,171387755,"08380 Malgrat de Mar, Barcelona, España",albopictus,albopictus,albopictus,albopictus,1.0,0.994,0.9928,1.0
+inat_173742504_301760573.jpg,173742504,"École Normale Supérieure de Lyon, site Jacques Monod - Université de Lyon",albopictus,albopictus,albopictus,albopictus,0.9493,1.0,0.9994,0.9995
+inat_174844258_303800059.jpg,174844258,"Via Vittorio Veneto, Santena, Piemonte, IT",aegypti,aegypti,aegypti,albopictus,0.0039,0.3147,0.0289,0.5511
+inat_178779053_311151417.jpg,178779053,"Macon, GA 31217, USA",aegypti,aegypti,aegypti,aegypti,0.0004,0.0,0.0917,0.009
+inat_178818778_311214859.jpg,178818778,"Città metropolitana di Reggio Calabria, Italia",aegypti,aegypti,albopictus,albopictus,0.1612,0.0002,0.9488,0.977
+inat_178953067_311487313.jpg,178953067,"09300 Belesta, France",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0038,0.0001
+inat_180493415_314411715.jpg,180493415,"Logan Circle, Washington, DC, US",aegypti,albopictus,aegypti,aegypti,0.0,0.8173,0.2031,0.0988
+inat_180890725_315177663.jpg,180890725,"Bucks County, PA, USA",aegypti,albopictus,aegypti,aegypti,0.2493,0.9722,0.1112,0.1034
+inat_181397070_316094481.jpg,181397070,Manosque,albopictus,albopictus,albopictus,albopictus,1.0,0.9993,0.9999,0.9994
+inat_182925007_319040076.jpg,182925007,"Var, Provence-Alpes-Côte d'Azur, FR",aegypti,albopictus,aegypti,aegypti,0.0,0.9685,0.0707,0.0262
+inat_184762899_322561546.jpg,184762899,"17468 Vilademuls, Girona, España",albopictus,aegypti,albopictus,aegypti,1.0,0.0,0.7323,0.0053
+inat_184901713_322820986.jpg,184901713,"Neuburg, Freiburg im Breisgau, Deutschland",albopictus,albopictus,aegypti,albopictus,0.9965,1.0,0.0056,0.9952
+inat_184983024_322992650.jpg,184983024,"Porta Mascarella, 40126 Bologna BO, Italia",aegypti,albopictus,albopictus,albopictus,0.0007,0.9903,0.8084,0.9775
+inat_185328172_323652912.jpg,185328172,"UNC Greensboro, Greensboro, NC, US",aegypti,albopictus,albopictus,albopictus,0.4619,0.874,0.9581,0.6558
+inat_185352002_323699301.jpg,185352002,Singapore,aegypti,albopictus,aegypti,albopictus,0.0091,0.9716,0.1831,0.905
+inat_185889290_324733860.jpg,185889290,"Cádiz, España",albopictus,albopictus,aegypti,aegypti,1.0,0.9995,0.0045,0.0076
+inat_185940533_324832750.jpg,185940533,"Carrer de l'Oliva, Figueras, Girona, ES",aegypti,aegypti,aegypti,aegypti,0.0,0.3772,0.0089,0.0
+inat_187406873_327728499.jpg,187406873,"Favoriten, 1100 Wien, Österreich",aegypti,aegypti,aegypti,aegypti,0.0,0.0001,0.0002,0.0002
+inat_187545171_328000108.jpg,187545171,"83210 Solliès-Toucas, France",aegypti,aegypti,albopictus,aegypti,0.3161,0.0,0.9157,0.0005
+inat_187730117_328373515.jpg,187730117,"Maryland, US",aegypti,aegypti,albopictus,albopictus,0.1143,0.0026,0.6802,0.9288
+inat_191268852_335500760.jpg,191268852,"Rua Fernando Manuel, Faro, Algarve, PT",aegypti,albopictus,aegypti,aegypti,0.3243,0.9808,0.4918,0.0903
+inat_194513549_341932019.jpg,194513549,"Cross St, Destin, FL, US",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0916,0.0
+inat_203435884_359435893.jpg,203435884,"3rd Dormitory, Guiren District, Tainan City, Taiwan 711",albopictus,albopictus,albopictus,albopictus,0.99,0.8181,0.6127,0.6589
+inat_205533507_363431534.jpg,205533507,"Av. Prof. Almeida Prado - Parada Cocesp 1 - Butantã, São Paulo - SP, 05508-070, Brasil",aegypti,aegypti,aegypti,aegypti,0.0061,0.02,0.0605,0.3111
+inat_207090783_366271827.jpg,207090783,"Waimānalo Forest Reserve, Waimānalo, HI, US",aegypti,albopictus,albopictus,albopictus,0.1883,0.5027,0.9988,0.9885
+inat_207315179_366691303.jpg,207315179,"Key West, FL 33040, USA",aegypti,albopictus,aegypti,aegypti,0.0001,0.6359,0.0003,0.4377
+inat_209363669_370506688.jpg,209363669,"Khun In, Pa Yup Nai, Wang Chan District, Rayong, Thailand",aegypti,albopictus,aegypti,aegypti,0.4773,0.9926,0.0008,0.0022
+inat_210003037_371531899.jpg,210003037,300台灣新竹市東區金山里,aegypti,aegypti,aegypti,aegypti,0.2784,0.0,0.0008,0.0007
+inat_217061960_383952512.jpg,217061960,"Woodridge, Washington, DC 20018, USA",albopictus,aegypti,albopictus,albopictus,0.6534,0.0632,0.9201,0.9726
+inat_218778246_387172285.jpg,218778246,"Oklahoma, US",aegypti,aegypti,aegypti,aegypti,0.0057,0.0164,0.0011,0.0002
+inat_219949678_389367217.jpg,219949678,"Lamar County, MS, USA",albopictus,albopictus,albopictus,albopictus,0.9993,1.0,0.9999,1.0
+inat_221101312_391526816.jpg,221101312,"McKinney, TX, US",aegypti,aegypti,aegypti,aegypti,0.0005,0.0,0.0068,0.0
+inat_223964502_396888457.jpg,223964502,"Houston, MO 65483, USA",aegypti,albopictus,albopictus,aegypti,0.0,0.8937,0.8337,0.001
+inat_225516325_399842511.jpg,225516325,"Ponca St, Baltimore, MD, US",albopictus,aegypti,albopictus,aegypti,0.7415,0.0588,0.6975,0.1371
+inat_225681319_400158868.jpg,225681319,"תל אביב-יפו, ישראל",albopictus,albopictus,aegypti,albopictus,0.9889,0.9187,0.4289,0.964
+inat_228040775_404621011.jpg,228040775,"North Carolina, US",aegypti,aegypti,aegypti,aegypti,0.0037,0.0124,0.1275,0.0049
+inat_229445431_407272851.jpg,229445431,"Bronx, NY, USA",aegypti,aegypti,aegypti,aegypti,0.0001,0.0,0.0017,0.0
+inat_231092066_410393945.jpg,231092066,"Albergheria, Palermo PA, Itália",albopictus,aegypti,aegypti,aegypti,0.8037,0.186,0.4761,0.0885
+inat_233014519_414055281.jpg,233014519,"Harriet Park Dr, Nashville, TN, US",aegypti,aegypti,aegypti,aegypti,0.0022,0.0005,0.0006,0.0
+inat_233458567_414902376.jpg,233458567,"2CFG+C6W, Danlí, El Paraíso, Honduras",aegypti,aegypti,albopictus,aegypti,0.0142,0.294,0.8216,0.0001
+inat_237949124_423545045.jpg,237949124,"Anne Arundel County, MD, USA",aegypti,aegypti,aegypti,albopictus,0.0,0.0464,0.0222,0.9406
+inat_238604513_424818429.jpg,238604513,"HaMerkaz, IL",albopictus,albopictus,aegypti,aegypti,0.7626,0.8483,0.1744,0.0002
+inat_241155831_429753173.jpg,241155831,"Barcelona, Espanya",aegypti,albopictus,aegypti,aegypti,0.0013,0.6073,0.0015,0.2148
+inat_242466967_432259361.jpg,242466967,"National University of Singapore, Singapore, SG, SG",albopictus,albopictus,albopictus,albopictus,0.982,0.9645,0.8774,0.9926
+inat_242638643_432574669.jpg,242638643,"Sainte-Clotilde, Saint-Denis 97400, La Réunion",aegypti,aegypti,albopictus,albopictus,0.1822,0.2686,0.9634,0.996
+inat_244112568_435403923.jpg,244112568,"Congress St NE, Washington, DC, US",albopictus,albopictus,albopictus,albopictus,0.9488,0.9804,1.0,0.9993
+inat_244541305_436214543.jpg,244541305,"Sainte-Clotilde, Saint-Denis 97400, La Réunion",aegypti,albopictus,aegypti,albopictus,0.1399,0.7058,0.0007,0.7776
+inat_244632056_436396882.jpg,244632056,"岱山海岛公园, 舟山市, 浙江省, CN",aegypti,albopictus,albopictus,aegypti,0.3841,0.948,0.7701,0.3164
+inat_246597015_440265752.jpg,246597015,"Barbaricina, 56122 Pisa PI, Italia",albopictus,albopictus,aegypti,aegypti,0.9117,0.9266,0.0169,0.0
+inat_249946516_446905695.jpg,249946516,"Primorsko-Goranska, HR",albopictus,aegypti,albopictus,albopictus,0.7056,0.4876,0.9995,0.8741
+inat_250172568_447359895.jpg,250172568,"הירקון, בני ברק, ישראל",aegypti,aegypti,aegypti,aegypti,0.0,0.0101,0.0,0.0011
+inat_255493255_457866016.jpg,255493255,"בת ים, ישראל",albopictus,aegypti,albopictus,aegypti,0.9695,0.0004,0.9724,0.0338
+inat_256718566_460349080.jpg,256718566,香港青衣,aegypti,aegypti,aegypti,aegypti,0.0,0.0001,0.0001,0.0022
+inat_256984396_460896937.jpg,256984396,"Δημοτική Κοινότητα Πέτρας, Greece",albopictus,aegypti,aegypti,aegypti,0.9917,0.0001,0.0004,0.0
+inat_274897756_494086647.jpg,274897756,"Funston Pl, San Antonio, TX, US",albopictus,albopictus,aegypti,aegypti,0.5839,0.8517,0.3047,0.008
+inat_279578286_502055458.jpg,279578286,"Texas, US",aegypti,albopictus,aegypti,aegypti,0.0046,0.8172,0.3602,0.0018
+inat_282695768_507910277.jpg,282695768,"Manning Dr, Chapel Hill, NC, US",aegypti,albopictus,albopictus,albopictus,0.3756,0.9658,0.9681,1.0
+inat_283465589_509346691.jpg,283465589,"Darmstadt-West, Darmstadt, Deutschland",aegypti,aegypti,aegypti,aegypti,0.0,0.012,0.0132,0.0
+inat_284416237_511128297.jpg,284416237,"New York, US",aegypti,aegypti,albopictus,aegypti,0.0007,0.0004,0.7091,0.0936
+inat_290017184_521680577.jpg,290017184,"Christian County, MO, USA",aegypti,albopictus,albopictus,aegypti,0.1383,0.7445,0.9723,0.0004
+inat_290738102_523042624.jpg,290738102,"Fulton County, US-GA, US",aegypti,aegypti,aegypti,albopictus,0.0004,0.4768,0.4595,0.9863
+inat_292901849_527141247.jpg,292901849,Mollet del Vallès,albopictus,albopictus,albopictus,albopictus,0.9983,0.9999,0.9692,1.0
+inat_294934720_530902585.jpg,294934720,"Williamsburg, VA, USA",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0,0.0001
+inat_295258146_531515212.jpg,295258146,"Ocean Dr, Emerald Isle, NC, US",aegypti,aegypti,albopictus,aegypti,0.0002,0.0275,0.7862,0.0
+inat_297856103_536457198.jpg,297856103,"Bronx, NY, USA",albopictus,albopictus,aegypti,albopictus,0.8237,0.7887,0.0022,0.9977
+inat_300653655_541733382.jpg,300653655,"Palmete, Sevilla, España",aegypti,aegypti,aegypti,aegypti,0.0,0.0001,0.1108,0.0002
+inat_300709731_541832640.jpg,300709731,"34130 Mauguio, France",aegypti,aegypti,aegypti,aegypti,0.4787,0.0216,0.1473,0.4825
+inat_302486763_545142569.jpg,302486763,"Missouri, US",aegypti,aegypti,albopictus,albopictus,0.0515,0.2307,0.9915,0.9839
+inat_304009153_548002674.jpg,304009153,"Le Bourget-du-Lac, France",albopictus,aegypti,aegypti,albopictus,0.9669,0.0181,0.3983,0.9986
+inat_304486344_548915739.jpg,304486344,"Franklin, WV 26807, USA",albopictus,albopictus,albopictus,albopictus,0.9996,0.9975,0.8846,0.9999
+inat_307268487_554205008.jpg,307268487,"Sri Potti Sriramulu Nellore, Andhra Pradesh, IN",aegypti,aegypti,albopictus,aegypti,0.001,0.0059,0.8556,0.0514
+inat_308305789_556214133.jpg,308305789,"W Franklin St, Chapel Hill, NC, US",albopictus,albopictus,albopictus,aegypti,0.9808,0.9988,0.9954,0.2178
+inat_309437007_558387856.jpg,309437007,"Chemin Dubuisson, Saint-Leu, RE",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0496,0.0
+inat_311605897_562505860.jpg,311605897,"Centro, 91315 Rafael Lucio, Ver., México",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0038,0.0001
+inat_312490912_564204338.jpg,312490912,"Peeples Rd, Fayetteville, GA, US",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0001,0.0001
+inat_313046149_565278991.jpg,313046149,"Reading, OH, USA",aegypti,albopictus,aegypti,aegypti,0.1184,0.5505,0.4547,0.0021
+inat_314654822_568329225.jpg,314654822,"76 Karlsruhe-Innenstadt-West, Deutschland",aegypti,aegypti,aegypti,aegypti,0.2481,0.2519,0.0156,0.0042
+inat_315320053_569609862.jpg,315320053,"76 Karlsruhe-Innenstadt-West, Deutschland",aegypti,aegypti,aegypti,aegypti,0.0001,0.0001,0.0009,0.0
+inat_316561994_571954479.jpg,316561994,"San Basilio, Centro, Córdoba, España",aegypti,albopictus,albopictus,aegypti,0.0004,0.9499,0.7535,0.0002
+inat_316612270_572050190.jpg,316612270,"Reynolds Dr, Wilmington, NC, US",aegypti,albopictus,albopictus,albopictus,0.2705,0.9998,0.9984,0.9995
+inat_317076187_572915597.jpg,317076187,"Raleigh St, Chapel Hill, NC, US",aegypti,aegypti,aegypti,aegypti,0.048,0.0336,0.3487,0.1683
+inat_317119667_573001140.jpg,317119667,"Brook Creek, Lawrence, KS, USA",albopictus,albopictus,albopictus,albopictus,0.9997,0.9976,0.9996,0.9994
+inat_318660566_575947410.jpg,318660566,"Badhinuapalli, Odisha 761029, India",albopictus,albopictus,albopictus,aegypti,0.7079,0.9633,0.9808,0.0
+inat_319272706_577116929.jpg,319272706,"Colesville, MD, USA",aegypti,albopictus,aegypti,albopictus,0.0118,0.9921,0.0322,0.5127
+inat_320273154_579037665.jpg,320273154,"Horticulture Dr, West Lafayette, IN, US",albopictus,albopictus,albopictus,albopictus,0.9983,0.9999,0.7946,1.0
+inat_321315331_581082718.jpg,321315331,"SH-123, Stockdale, TX, US",aegypti,aegypti,aegypti,aegypti,0.0206,0.0208,0.0002,0.0403
+inat_321613512_581664058.jpg,321613512,"08458 Sant Pere de Vilamajor, Barcelona, España",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0002,0.002
+inat_321730203_581884627.jpg,321730203,"Redmont Park, Birmingham, AL, USA",aegypti,aegypti,aegypti,aegypti,0.1626,0.0135,0.1047,0.0014
+inat_322332590_583087234.jpg,322332590,"Tenth Ave S, Birmingham, AL, US",aegypti,aegypti,aegypti,aegypti,0.0103,0.2727,0.0039,0.0067
+inat_322715910_583853305.jpg,322715910,"Dürrhof, Autriche",albopictus,albopictus,albopictus,albopictus,0.9999,0.9308,0.9899,0.7976
+inat_323529020_585417497.jpg,323529020,"N Yale St, Cleveland, MS, US",aegypti,aegypti,aegypti,albopictus,0.0034,0.0041,0.0303,0.5736
+inat_324200011_586744111.jpg,324200011,"S 65th E Pl, Tulsa, OK, US",aegypti,aegypti,albopictus,aegypti,0.0179,0.3818,0.8179,0.0001
+inat_324917266_588191658.jpg,324917266,"Six Mile Run, Franklin Township, NJ 08873, USA",aegypti,aegypti,aegypti,aegypti,0.0012,0.0,0.399,0.0
+inat_325248012_588842161.jpg,325248012,"South Side, Chicago, IL, USA",aegypti,aegypti,aegypti,aegypti,0.0036,0.3966,0.007,0.0052
+inat_326550315_591440922.jpg,326550315,"Corpus Christi, TX 78414, USA",aegypti,albopictus,aegypti,aegypti,0.0137,0.9923,0.3882,0.0888
+inat_327193055_592718752.jpg,327193055,"Siltstone Ln, Fort Worth, TX, US",aegypti,aegypti,aegypti,aegypti,0.0001,0.0359,0.0012,0.0007
+inat_327745332_593804687.jpg,327745332,"2M5Q+3MG, Soná, Provincia de Veraguas, Panamá",albopictus,aegypti,albopictus,albopictus,0.9338,0.0026,0.947,1.0
+inat_328035765_594346970.jpg,328035765,"Lleida, ES-CT, ES",aegypti,albopictus,aegypti,aegypti,0.1634,0.8707,0.1906,0.0142
+inat_329975306_598250154.jpg,329975306,"13840 Rognes, France",aegypti,aegypti,aegypti,aegypti,0.0061,0.0331,0.001,0.003
+inat_330174976_598661857.jpg,330174976,"Mannankadu, Tamil Nadu 614613, India",albopictus,albopictus,albopictus,albopictus,0.9846,0.9984,0.9993,0.5202
+inat_337379233_613296565.jpg,337379233,"Ohio, US",aegypti,albopictus,albopictus,albopictus,0.3542,0.819,0.613,0.8057
+inat_342212710_623141217.jpg,342212710,"Wyllie Rd, Princeville, HI, US",aegypti,albopictus,aegypti,aegypti,0.0,0.7495,0.0004,0.0001
+inat_347023890_632667309.jpg,347023890,436台灣臺中市清水區梧棟,aegypti,albopictus,aegypti,aegypti,0.078,0.997,0.3665,0.1923
+inat_350654222_639823515.jpg,350654222,"Rishon LeZion, Israel",aegypti,aegypti,aegypti,aegypti,0.0,0.0138,0.0012,0.0
+inat_352415088_643221793.jpg,352415088,"2332 W Eubanks St, Oklahoma City, OK 73112, USA",aegypti,aegypti,aegypti,aegypti,0.0019,0.0127,0.0002,0.0068
+inat_353074042_644277501.jpg,353074042,"Greenview Ave, Baton Rouge, LA, US",aegypti,aegypti,aegypti,aegypti,0.0011,0.0011,0.313,0.0001
+inat_353155357_644420313.jpg,353155357,"Kern Ramble St, Austin, TX, US",aegypti,aegypti,aegypti,aegypti,0.0,0.2109,0.0031,0.0137
+inat_353164410_644436348.jpg,353164410,"Nossa Senhora de Fátima, MO-MA, MO",aegypti,aegypti,albopictus,aegypti,0.0463,0.0009,0.7303,0.0938
+inat_353641552_645215143.jpg,353641552,"Durham County, US-NC, US",aegypti,aegypti,aegypti,aegypti,0.0731,0.1211,0.0312,0.4149
+inat_360818997_658439576.jpg,360818997,South Korea,aegypti,albopictus,albopictus,aegypti,0.0252,0.9816,0.9809,0.2038
+inat_363043146_662665775.jpg,363043146,"Tarn, Midi-Pyrénées, FR",albopictus,aegypti,aegypti,aegypti,0.697,0.0019,0.0111,0.0004
+inat_367657773_671448549.jpg,367657773,"75019 Tricarico MT, Italia",albopictus,albopictus,albopictus,albopictus,0.9972,0.9059,0.9987,0.6574
+inat_369706482_675338266.jpg,369706482,"Hangzhou, CN-ZJ, CN",aegypti,aegypti,aegypti,aegypti,0.0003,0.0184,0.0006,0.0002
+inat_372426267_680539398.jpg,372426267,"21st St, Tuscaloosa, AL, US",albopictus,albopictus,aegypti,aegypti,0.7717,0.9686,0.0684,0.0923
+inat_372618663_680915039.jpg,372618663,"Via Donatello, Brescia, Lombardia, IT",albopictus,albopictus,albopictus,albopictus,0.9999,0.9999,0.9936,0.5198
+inat_374699895_684904679.jpg,374699895,"Valencia, España",albopictus,aegypti,aegypti,aegypti,0.7334,0.0186,0.0038,0.0733
+inat_376106403_687641145.jpg,376106403,"5J7R+2MJ, Ngangkruk, Pilangrejo, Kec. Nglipar, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta 55852, Indonesia",aegypti,albopictus,aegypti,albopictus,0.0053,0.6357,0.0703,0.7441
+inat_377139000_689628502.jpg,377139000,"Kanagawa, JP",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0,0.0001
+inat_383134863_701209264.jpg,383134863,"Christian Rd, Juliette, GA, US",aegypti,aegypti,aegypti,aegypti,0.0006,0.0,0.0,0.0002
+inat_384815763_704452808.jpg,384815763,813台灣高雄市左營區埤東里舊城,albopictus,aegypti,albopictus,aegypti,0.8349,0.2817,0.5699,0.1693
+inat_385532104_705791072.jpg,385532104,"San Antonio, TX, USA",aegypti,albopictus,albopictus,albopictus,0.0282,0.9973,0.865,0.9999
+inat_387582703_709742984.jpg,387582703,"Wagna, Österreich",aegypti,aegypti,aegypti,albopictus,0.0068,0.1654,0.3311,0.6842
+inat_388301091_711147247.jpg,388301091,"Floyd County, VA, USA",albopictus,albopictus,albopictus,albopictus,0.9216,1.0,0.9941,0.9356
+inat_388332783_711210853.jpg,388332783,"W Willow Grove Ave, Philadelphia, PA, US",aegypti,albopictus,albopictus,aegypti,0.386,1.0,0.9256,0.3652
+inat_389798910_714044350.jpg,389798910,Hungary,albopictus,albopictus,albopictus,albopictus,0.9994,0.9982,0.9924,0.9999
+inat_389922705_714293994.jpg,389922705,Черноморское,aegypti,aegypti,aegypti,aegypti,0.0404,0.4883,0.0002,0.0
+inat_390412562_715250417.jpg,390412562,"Winnemac Park Natural Area, 5100 N Leavitt St, Chicago, IL 60625, USA",aegypti,aegypti,albopictus,aegypti,0.0,0.0,0.9831,0.0007
+inat_390645148_715703564.jpg,390645148,"Château, 94000 Créteil, France",aegypti,aegypti,albopictus,aegypti,0.1719,0.0201,0.9855,0.3178
+inat_391148243_716685325.jpg,391148243,Hungary,aegypti,aegypti,albopictus,aegypti,0.0645,0.0001,0.9944,0.0029
+inat_391570798_717511033.jpg,391570798,"Apex, NC, USA",albopictus,aegypti,albopictus,albopictus,0.6031,0.0288,0.9304,1.0
+inat_392573895_719460608.jpg,392573895,"New York, NY, US",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0007,0.0001
+inat_393026892_720341820.jpg,393026892,Darien,aegypti,aegypti,aegypti,albopictus,0.0124,0.1026,0.4616,0.5853
+inat_393373895_721025278.jpg,393373895,"Kagoshima, JP",aegypti,albopictus,albopictus,albopictus,0.0001,0.9634,0.999,0.9658
+inat_393536684_721335257.jpg,393536684,"Mairie, 91460 Marcoussis, France",aegypti,aegypti,aegypti,albopictus,0.4318,0.1202,0.3178,0.9932
+inat_393857098_721965528.jpg,393857098,"Chemin de la Nodisse, Saint-Barthélemy-le-Plain, Auvergne-Rhône-Alpes, FR",albopictus,albopictus,aegypti,albopictus,0.9978,1.0,0.0242,0.9961
+inat_395175316_724565155.jpg,395175316,"Milan, Lombardy, IT",aegypti,albopictus,albopictus,aegypti,0.0086,0.6085,0.9953,0.017
+inat_395398762_725003403.jpg,395398762,"Lakeshore Blvd & Gordon Park, Cleveland, OH 44108, USA",aegypti,aegypti,aegypti,aegypti,0.0115,0.3102,0.0071,0.0885
+inat_397208285_728497494.jpg,397208285,"Mairie, 64240 Bonloc, France",aegypti,albopictus,aegypti,aegypti,0.0352,0.842,0.0574,0.3282
+inat_397640976_729348235.jpg,397640976,"Portage Lakes, OH 44319, USA",aegypti,albopictus,aegypti,aegypti,0.04,0.6975,0.4249,0.0664
+inat_398001084_730053653.jpg,398001084,"Ohio, US",aegypti,aegypti,aegypti,aegypti,0.0,0.0,0.0907,0.0
+inat_398331079_730700276.jpg,398331079,"Kotturpuram, Chennai, Tamil Nadu, India",aegypti,albopictus,aegypti,albopictus,0.0004,0.8997,0.0628,0.914
+inat_398996801_731982702.jpg,398996801,"Kaohsiung, Kaohsiung, Taiwan",aegypti,albopictus,albopictus,albopictus,0.024,0.9213,0.7586,0.9998
+inat_399433143_732839900.jpg,399433143,"Hamilton, OH, USA",albopictus,albopictus,albopictus,aegypti,1.0,1.0,0.9967,0.3268
+inat_401263794_736469307.jpg,401263794,Beograd,aegypti,aegypti,albopictus,albopictus,0.0014,0.3424,0.5496,0.9942
+inat_404007403_741856310.jpg,404007403,Hungary,aegypti,aegypti,aegypti,aegypti,0.0,0.0008,0.0018,0.2718
+inat_404029304_741900343.jpg,404029304,"Tennessee, US",albopictus,albopictus,albopictus,albopictus,0.894,0.9994,0.8429,0.9958
+inat_404237854_742319906.jpg,404237854,"Margareten, 1050 Wien, Österreich",aegypti,aegypti,aegypti,albopictus,0.0094,0.4753,0.008,0.8132
+inat_404955461_743677134.jpg,404955461,"Bronx, NY, USA",aegypti,aegypti,aegypti,albopictus,0.0182,0.0058,0.0,0.8763
+inat_405361944_744558840.jpg,405361944,"Murrell Ave, Grandview Heights, OH, US",albopictus,aegypti,albopictus,aegypti,0.9909,0.0978,0.8628,0.231
+inat_406018708_745886241.jpg,406018708,"Via Giovanni Antonio Carbonazzi, Sassari, Sardinia, IT",aegypti,aegypti,albopictus,albopictus,0.1956,0.0153,0.6693,1.0
+inat_406459683_746774048.jpg,406459683,"NW Fifth St, Gainesville, FL, US",aegypti,aegypti,aegypti,aegypti,0.3275,0.0042,0.0644,0.0089
+inat_410738405_755476343.jpg,410738405,"E Grassy Creek Rd, Coleman, OK, US",aegypti,albopictus,aegypti,albopictus,0.0092,0.5043,0.0322,0.8796
+inat_413868709_761782729.jpg,413868709,"Le Point du Jour, 2 rue Arnoud, 69005 Lyon, France",aegypti,aegypti,aegypti,aegypti,0.0001,0.0,0.1319,0.0004
+inat_415354597_764806874.jpg,415354597,"NW 15th Ave, Gainesville, FL, US",aegypti,aegypti,aegypti,aegypti,0.0,0.0003,0.008,0.0001

@@ -31,7 +31,7 @@ Cada actividad relevante se registra como una entrada con fecha. El propósito e
 | F4 | Prueba piloto | S11 | Completada | 2026-11-16 |
 | F5 | Implementación y entrenamiento | S12–S16 | Completada | 2026-11-22 |
 | F6 | Pruebas y recolección de datos | S17–S18 | Completada | 2026-11-25 |
-| F7 | Análisis, recomendaciones y redacción | S19–S22 | En curso: análisis completado; borrador de resultados, discusión y conclusiones redactado; pendientes las correcciones y el traslado a la plantilla de la revista | |
+| F7 | Análisis, recomendaciones y redacción | S19–S22 | En curso: análisis del Anexo 2 completado (atajo por plataforma en las cuatro arquitecturas); pendiente reformular resultados y conclusiones, las correcciones y el traslado a la plantilla | |
 
 ---
 
@@ -916,7 +916,7 @@ Grad-CAM conserva su carácter complementario: no interviene en la selección de
 **Scripts:** `fase3/particion_conjunto.py` y `fase3/anotar_cajas.py`
 **Protocolo aplicado:** `fase2/protocolo_evaluacion.md` v1.0 (SHA-256 verificado en el equipo antes de dividir)
 
-**Decisión de calendario.** El tutor no respondió a tiempo sobre el protocolo de evaluación. Para cumplir el cronograma, se avanzó con la partición sin su visto bueno. Se le informó por Teams y el protocolo quedó registrado con su huella antes de dividir. Si el tutor pide cambios, se aplicarán como desviaciones registradas: la partición no se regenera.
+**Decisión de calendario.** El tutor no respondió a tiempo sobre el protocolo de evaluación. Para cumplir el cronograma, se avanzó con la partición sin su visto bueno. El protocolo quedó registrado con su huella antes de dividir. *[Corrección del 2026-12-02: aquí se anotó que se informó al tutor por Teams, pero no se le envió ningún mensaje entre el 27/09 y el 30/11/2026 (Entrada 018).]* Si el tutor pide cambios, se aplicarán como desviaciones registradas: la partición no se regenera.
 
 ### Parte A — Rebalanceo
 
@@ -1069,7 +1069,7 @@ La pérdida de entrenamiento llega a 0,02–0,07 mientras el macro F1 de validac
 
 **Lectura de la alerta de ViT-S/16.** Sus mapas muestran manchas puntuales repartidas por toda la imagen, fondo incluido, en lugar de una región continua. En las redes convolucionales la activación se concentra sobre el ejemplar. Ese patrón es conocido en Grad-CAM aplicado a transformadores, donde algunos *tokens* de fondo acumulan activaciones altas, y no indica por sí solo que la decisión dependa del fondo: la concentración se mantiene por encima de 1 y ViT-S/16 obtuvo el mejor macro F1 del piloto. El protocolo ya declara que las visualizaciones de ambas familias no son equivalentes.
 
-**Decisión.** El protocolo prevé documentar y consultar con el tutor antes de la Fase 5. Conforme a la decisión de calendario de la Entrada 008, se informa al tutor y se continúa. No se aplica ninguna medida correctiva: el piloto es descriptivo y el criterio de alerta definitivo se aplica en la Fase 6 sobre la muestra de prueba. El hallazgo se reportará como limitación de la interpretabilidad de ViT-S/16.
+**Decisión.** El protocolo prevé documentar y consultar con el tutor antes de la Fase 5. Conforme a la decisión de calendario de la Entrada 008, se continúa. *[Corrección del 2026-12-02: aquí se anotó que se informaba al tutor; no se le envió nada hasta el 30/11/2026 (Entrada 018).]* No se aplica ninguna medida correctiva: el piloto es descriptivo y el criterio de alerta definitivo se aplica en la Fase 6 sobre la muestra de prueba. El hallazgo se reportará como limitación de la interpretabilidad de ViT-S/16.
 
 ### Curva de aprendizaje (plan 3.4)
 
@@ -1540,6 +1540,106 @@ El texto previo (Introducción y Materiales y métodos) no se modificó: sus cor
 
 ---
 
+## Entrada 017 — Observaciones del tutor y Anexo 2 del protocolo (registro previo)
+
+**Fecha:** 2026-12-02
+**Documento:** `fase2/protocolo_evaluacion_anexo2.md` (v1.0)
+**SHA-256:** `c1c81e9496b7b6659161845525001abd9e10fa82480e13a2037fd5471bac1ed5`
+**Depósito:** Zenodo, doi:[10.5281/zenodo.24766141](https://doi.org/10.5281/zenodo.24766141) (02/12/2026), antes de descargar los datos nuevos y de ejecutar los análisis
+**Scripts:** `fase3/preparar_inat_albopictus.py` y `fase6/evaluar_tutor.py`
+
+**Observaciones del tutor (02/12/2026, tras revisar la entrega del 26/11):**
+
+1. La conclusión de que ninguna arquitectura depende del tipo de fotografía debe verificarse con *Ae. albopictus* de iNaturalist de fuera de Ecuador: si se clasifican como *Ae. aegypti*, el modelo reconoce la plataforma y no el mosquito.
+2. La huella SHA-256 prueba que el protocolo no cambió, pero no cuándo se escribió. El repositorio de GitHub se creó el 26/11, después de la evaluación del 25/11. Hay que citar los mensajes en que se enviaron los protocolos o depositarlos en OSF o Zenodo.
+3. ViT-S/16, el modelo elegido, es el que peor sale en Grad-CAM. El código está bien implementado; es una limitación conocida de Grad-CAM en ViT. Propone un método común a las cuatro arquitecturas (oclusión) y una prueba de solo fondo y solo mosquito con las cajas ya trazadas.
+
+**Respuesta.**
+
+| Observación | Medida |
+|---|---|
+| 1 | Análisis A del Anexo 2: 300 observaciones de *Ae. albopictus* de iNaturalist con los criterios de la Entrada 006 quinquies; criterio de atajo (sens. < 0,50) y de señal (Δ_plataforma ≥ 0,05 con IC sin 0), fijados de antemano |
+| 2 | El Anexo 2 se depositó en Zenodo antes de ejecutar. Para el protocolo v1.0 y el anexo de la Fase 6, un depósito posterior no prueba su fecha. No hay mensajes de Teams que lo acrediten (Entrada 018). La única evidencia disponible es la fecha de creación de cada documento en el proyecto de claude.ai, con el mismo contenido: protocolo v1.0 el 24/10/2026 a las 17:56 y anexo de la Fase 6 el 24/11/2026 a las 23:54 (hora de Ecuador), es decir, 23 h antes de la evaluación. Es un registro de terceros pero no público; se declara como limitación |
+| 3 | Análisis B (oclusión con parche de 32 px y paso de 16, mismos indicadores y alertas que Grad-CAM) y C (solo mosquito y solo fondo sobre las 43 imágenes informativas; dependencia del fondo si el IC de la exactitud balanceada en solo fondo supera 0,50) |
+
+Los tres análisis son complementarios: no cambian la jerarquía de selección, pero pueden retirar o matizar la conclusión sobre la dependencia del tipo de fotografía.
+
+---
+
+## Entrada 018 — Resultados de los análisis del Anexo 2
+
+**Fecha:** 2026-12-02 (preparación de I-al: 21:59–22:07; análisis: 26,8 min)
+**Scripts:** `fase3/preparar_inat_albopictus.py` y `fase6/evaluar_tutor.py`
+**Protocolo:** `fase2/protocolo_evaluacion_anexo2.md` v1.0, verificado por el script (SHA-256 `c1c81e94…`; Zenodo doi:10.5281/zenodo.24766141)
+**Salidas:** `fase6/tutor/` (`log_tutor.txt`, `plataforma.json`, `plataforma_casos.csv`, `oclusion_resumen.json`, `oclusion_indicadores.csv`, `oclusion_laminas/`, `enmascarado.json`, `enmascarado_casos.csv`, `reporte_tutor.json`) y `fase6/tutor/inat_albopictus/`
+
+### Parte A — Prueba de plataforma
+
+**Datos (I-al).**
+
+| Paso | Valor |
+|---|---|
+| Observaciones de *Ae. albopictus* con foto CC en grado de investigación | 9.865 |
+| No elegibles | 25 sin ubicación, 4 en Ecuador |
+| Elegibles | 9.836 |
+| Seleccionadas al azar (semilla 42, máximo 10 por observador) | 300, de 271 observadores |
+| Excluidas en la depuración | 2 por E5, 1 por E6; ningún duplicado ni observación de la Fase 3 |
+| Excluidas en la revisión visual (E7) | 11 |
+| **Conjunto I-al** | **286** |
+
+**Resultado (corrida mediana).**
+
+| Arquitectura | sens(I-al) (IC 95 %) | sens(M-al) | Δ_plataforma (IC 95 %) | sens(I-ae) | Macro F1 en iNaturalist (IC 95 %) | Resultado |
+|---|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,297 (0,248–0,350) | 0,743 | +0,445 (+0,343 a +0,549) | 0,806 | 0,475 (0,433–0,516) | **Atajo por plataforma** |
+| MobileNetV3-Large | 0,374 (0,318–0,434) | 0,784 | +0,410 (+0,312 a +0,505) | 0,769 | 0,515 (0,473–0,558) | **Atajo por plataforma** |
+| ResNet50 | 0,402 (0,346–0,458) | 0,856 | +0,454 (+0,360 a +0,549) | 0,731 | 0,520 (0,475–0,565) | **Atajo por plataforma** |
+| ViT-S/16 | 0,374 (0,318–0,430) | 0,814 | +0,440 (+0,338 a +0,539) | 0,831 | 0,537 (0,494–0,578) | **Atajo por plataforma** |
+
+En las cinco corridas, sens(I-al) fue de 0,326 a 0,369 de media según la arquitectura, y el macro F1 en iNaturalist de 0,489 a 0,532. Las cuatro arquitecturas aciertan juntas solo 33 de las 286 imágenes, y 93 no las acierta ninguna. Al aplicar la jerarquía sobre el subconjunto iNaturalist (I-ae + I-al), ViT-S/16 y ResNet50 empatan en macro F1 y ViT-S/16 queda seleccionada por la sensibilidad en *Ae. aegypti* (0,831).
+
+**Lectura (criterio registrado).** Las cuatro arquitecturas cumplen el criterio de **atajo por plataforma**: clasifican como *Ae. aegypti* entre el 60 % y el 70 % de los *Ae. albopictus* de iNaturalist, mientras que reconocen entre el 74 % y el 86 % de los de Mosquito Alert. No se explica por la dificultad de las fotografías de iNaturalist, porque en la misma plataforma reconocen entre el 73 % y el 83 % de los *Ae. aegypti*: el sesgo es hacia la especie asociada a la plataforma. En la única parte de campo con ambas especies en la misma plataforma, el macro F1 queda entre 0,48 y 0,54, cerca del azar.
+
+**Consecuencia.** Se retira para las cuatro arquitecturas la conclusión de la Entrada 012 (Parte C) de que el rendimiento no se apoya en el tipo de fotografía. El subconjunto de control solo podía detectar la dependencia entre laboratorio y campo, no entre plataformas dentro de la parte de campo, donde especie y plataforma coinciden.
+
+### Parte B — Oclusión
+
+| Arquitectura | Picos fuera de la caja (total) | Concentración mediana | Estratos con alerta | Sin efecto | Grad-CAM (Entrada 012): picos fuera / concentración |
+|---|---|---|---|---|---|
+| EfficientNet-B0 | 8/43 (18,6 %) | 2,67 | M-al (3/10) | 0 | 25,6 % / 1,45 |
+| MobileNetV3-Large | 10/41 (24,4 %) | 2,32 | M-al (3/10) | 2 | 34,9 % / 1,54 |
+| ResNet50 | 10/43 (23,3 %) | 2,49 | M-al (5/10) | 0 | 27,9 % / 2,17 |
+| ViT-S/16 | 4/43 (9,3 %) | 3,84 | Ninguno | 0 | 65,1 % / 0,93 |
+
+**Lectura.** Con la oclusión, ninguna arquitectura supera el umbral de alerta en el total, y ViT-S/16 es la que mejor localiza el espécimen. Su alerta de Grad-CAM se atribuye a la técnica, como preveía el Anexo 2 (B.3). Las tres CNN mantienen la alerta en M-al. Que la activación caiga sobre el ejemplar no contradice el atajo de la Parte A: los rasgos propios de una plataforma (tipo de cámara, enfoque, iluminación, compresión) también están en la zona del ejemplar.
+
+### Parte C — Solo mosquito y solo fondo (43 imágenes informativas: 22 *Ae. aegypti*, 21 *Ae. albopictus*)
+
+| Arquitectura | Original | Solo mosquito | Solo fondo | Resultado |
+|---|---|---|---|---|
+| EfficientNet-B0 | 0,813 (0,70–0,93) | 0,700 (0,56–0,84) | 0,582 (0,44–0,72) | Sin evidencia |
+| MobileNetV3-Large | 0,767 (0,63–0,88) | 0,724 (0,59–0,84) | 0,747 (0,61–0,88) | **Dependencia del fondo** |
+| ResNet50 | 0,792 (0,68–0,91) | 0,697 (0,56–0,84) | 0,727 (0,61–0,84) | **Dependencia del fondo** |
+| ViT-S/16 | 0,884 (0,79–0,98) | 0,748 (0,63–0,86) | 0,634 (0,52–0,75) | **Dependencia del fondo** |
+
+Exactitud balanceada con IC 95 %. Solo fondo en Ong (20 imágenes) / campo (20): EfficientNet-B0 0,60 / 0,60; MobileNetV3-Large 0,85 / 0,65; ResNet50 0,75 / 0,75; ViT-S/16 0,65 / 0,65.
+
+**Lectura.** Tres arquitecturas cumplen el criterio de **dependencia del fondo**; EfficientNet-B0 no. En todas, la condición original rinde más que solo el mosquito, y en MobileNetV3-Large y ResNet50 el fondo solo rinde tanto como el mosquito solo.
+
+Hay dos salvedades que no estaban previstas en el Anexo 2 y se declaran como tales:
+1. El rectángulo gris conserva el tamaño y la posición de la caja, que pueden diferir entre especies o fuentes y servir de pista.
+2. En Ong, donde ambas especies se fotografiaron sobre piel, el fondo solo también supera el azar en tres arquitecturas. Eso indica que el fondo de Ong no es idéntico entre especies (sesiones, piel o iluminación) y que el subconjunto de control no está libre de pistas de fondo.
+
+Las muestras son pequeñas (20 por parte) y los IC amplios.
+
+### Corrección de registros anteriores
+
+Las Entradas 008 y 009, y la incidencia del 2026-10-27, decían que se informó al tutor por Teams de la decisión de calendario, del protocolo y de la alerta del piloto. Según el investigador, no se le envió ningún mensaje entre el 27/09/2026 (entrega de las Fases 2 y 3) y el 30/11/2026. Se corrigieron esos registros con una nota fechada, sin borrar el texto original.
+
+Por tanto, para el protocolo v1.0 y el anexo de la Fase 6 no hay evidencia de fecha independiente del investigador, salvo la fecha de creación de ambos documentos en el proyecto de claude.ai (24/10/2026 17:56 y 24/11/2026 23:54, hora de Ecuador). Se declara como limitación.
+
+---
+
 ## Anexo — Inventario de archivos generados
 
 > Todo archivo nuevo o modificado se registra aquí en el momento de su creación.
@@ -1677,6 +1777,11 @@ El texto previo (Introducción y Materiales y métodos) no se modificó: sus cor
 | 2026-11-25 | F6 | `fase6/eficiencia.json` | Datos | Tiempo de inferencia, RAM y tamaño por arquitectura |
 | 2026-11-25 | F6 | `fase6/figuras/` | Evidencia | Curvas de entrenamiento, macro F1 por subconjunto y matrices de confusión |
 | 2026-11-25 | F6 | `fase6/cache_ecuador_512/` | Caché | Copias reducidas del conjunto ecuatoriano; regenerable |
+| 2026-12-02 | F6 | `fase2/protocolo_evaluacion_anexo2.md` (v1.0) | Protocolo | Análisis del tutor, registrados antes de ejecutar (Zenodo, doi:10.5281/zenodo.24766141) |
+| 2026-12-02 | F6 | `fase3/preparar_inat_albopictus.py` | Script | Descarga, depuración y revisión de *Ae. albopictus* de iNaturalist (Anexo 2, A) |
+| 2026-12-02 | F6 | `fase6/evaluar_tutor.py` | Script | Análisis A, B y C del Anexo 2 |
+| 2026-12-02 | F6 | `fase6/tutor/inat_albopictus/` | Datos y evidencia | Procedencia, exclusiones, hojas de revisión y lista final (286) de *Ae. albopictus* de iNaturalist; imágenes en `DATASETS/7-INATURALIST-ALBOPICTUS/` |
+| 2026-12-02 | F6 | `fase6/tutor/` | Datos y evidencia | Resultados de los análisis A, B y C, predicciones de los 20 modelos sobre I-al y láminas de oclusión |
 | 2026-10-27 | F2/F4 | `fase2/ficha_tecnica.md` (actualizada) | Instrumento 3.6.1.3 | Implementación del entrenamiento, parámetros entrenables y rendimiento del piloto |
 | 2026-10-24 | F3 | `fase2/protocolo_evaluacion.md` (v1.0) | Protocolo | Evaluación por repositorio, subconjunto de control y Grad-CAM, registrada antes de la partición (SHA-256 en la Entrada 007 bis) |
 
@@ -1717,7 +1822,7 @@ Las fechas de las filas de F3 se reconstruyeron el 2026-09-27 a partir de la fec
 | 2026-10-24 | F3 | matplotlib sin interfaz gráfica (backend `agg`) para trazar las cajas | Instalación de `python3.11-tkinter` 3.11.13 y `tk` 8.6.10 desde los repositorios de AlmaLinux; backend `TkAgg` | No. Registrar en la ficha técnica |
 | 2026-10-24 | F4 | Grad-CAM falló en la prueba local con la versión más reciente de grad-cam, que exige indicar la clase objetivo | Se pasa explícitamente `ClassifierOutputTarget` de la clase predicha; probado también con grad-cam 1.5.4 | No; corregido antes de ejecutar el piloto |
 | 2026-10-27 | F4 | Aviso `FutureWarning` de `torch.load` (`weights_only`) | Se carga con `weights_only=True` | No |
-| 2026-10-27 | F4 | Alerta de Grad-CAM en ViT-S/16 en el piloto (61 % de picos fuera de la caja) | Documentada; se informa al tutor y se continúa sin medida correctiva (Entrada 009) | No en el piloto; se evalúa en la Fase 6 |
+| 2026-10-27 | F4 | Alerta de Grad-CAM en ViT-S/16 en el piloto (61 % de picos fuera de la caja) | Documentada; se continúa sin medida correctiva (Entrada 009). No se consultó al tutor (corrección del 2026-12-02, Entrada 018) | No en el piloto; se evalúa en la Fase 6 |
 | 2026-11-17 | F5 | El log de la búsqueda tardaba en mostrar líneas: Python acumula la salida cuando se redirige a un archivo | Sin efecto en el entrenamiento; las corridas definitivas se lanzan con `python -u` | No |
 | 2026-11-24 | F5 | La RAM pico se mide con `ru_maxrss`, que es el máximo acumulado del proceso, no el de cada corrida. Como las 20 corridas (y las cuatro del piloto) se ejecutaron en un solo proceso, cada valor arrastra el de las anteriores: solo es propio de una arquitectura cuando sube respecto al anterior (EfficientNet-B0 y ResNet50). Los 1.676 MB de MobileNetV3-Large y los 1.860 MB de ViT-S/16 son solo cotas superiores. Tampoco incluye los 2 procesos de lectura | Medir la RAM de cada arquitectura en un proceso aparte durante la Fase 6, cargando el *checkpoint* de la corrida mediana | No en los modelos ni en las métricas de clasificación. Sí en la medida de RAM del piloto y de la Fase 5, que no se usa para comparar |
 | 2026-11-25 | F6 | El primer intento de `evaluar.py` se detuvo en Grad-CAM (`KeyError`): en Ong, las dos especies tienen archivos con el mismo nombre (p. ej., `ong__7.jpg`) y el script buscaba la imagen solo por su nombre | Clave por especie y nombre en Grad-CAM y en la lectura de predicciones guardadas. Se relanzó la evaluación completa, que recalculó las predicciones de los 20 modelos | No: las métricas ya se calculaban sobre la lista de prueba ordenada. La inferencia es determinista y los resultados registrados son los de la ejecución completa |
@@ -1768,5 +1873,7 @@ Las fechas de las filas de F3 se reconstruyeron el 2026-09-27 a partir de la fec
 | 2026-11-25 | Documento, 3.8 | **Pendiente:** precisar las reglas de empate de la jerarquía (diferencia < 0,02 en macro F1 y en sensibilidad de *Ae. aegypti*) y el *bootstrap* por grupos como análisis de sensibilidad de las pruebas | Anexo del protocolo para la Fase 6 (Entrada 011 bis) |
 | 2026-11-25 | Documento, 3.4 y limitaciones | **Pendiente:** el conjunto ecuatoriano tiene 71 imágenes `research` de *Ae. aegypti* de solo 19 observaciones, y una aporta 32 vistas parciales | Entradas 011 bis y 013 |
 | 2026-11-25 | Documento, resultados y limitaciones | **Pendiente:** resultados de las Entradas 012 a 015; salvedad del orden en el control; alerta de Grad-CAM en las cuatro arquitecturas (sobre todo en M-al y en ViT-S/16) | Entradas 012 a 015 |
+| 2026-12-02 | Documento, Fiabilidad y Tabla 5 | **Pendiente:** precisar que la huella SHA-256 prueba la integridad, no la fecha; citar las evidencias de fecha y el depósito en Zenodo del Anexo 2 | Observación 2 del tutor (Entrada 017) |
+| 2026-12-02 | Documento, resultados y discusión | **Pendiente:** resultados de los análisis A, B y C del Anexo 2 | Observaciones 1 y 3 del tutor (Entrada 017) |
 
 ¹ Fecha exacta no recuperable (ver nota del inventario).

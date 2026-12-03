@@ -1,0 +1,450 @@
+{
+  "relleno": "valor 0 normalizado (color medio del modelo)",
+  "criterio": "IC 95 % de la exactitud balanceada en solo fondo con limite inferior > 0,50",
+  "por_arquitectura": {
+    "efficientnet_b0": {
+      "original": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.814,
+          "exactitud_balanceada": 0.8128,
+          "prob_clase_verdadera": 0.8043,
+          "ic95_exactitud_balanceada": [
+            0.697,
+            0.9286
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.85,
+          "exactitud_balanceada": 0.85,
+          "prob_clase_verdadera": 0.8385
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.75,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.7409
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 1.0,
+          "exactitud_balanceada": 1.0,
+          "prob_clase_verdadera": 0.9996
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.7619,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.8094
+        }
+      },
+      "solo_mosquito": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.6977,
+          "exactitud_balanceada": 0.7002,
+          "prob_clase_verdadera": 0.721,
+          "ic95_exactitud_balanceada": [
+            0.5617,
+            0.8377
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.65,
+          "exactitud_balanceada": 0.65,
+          "prob_clase_verdadera": 0.6863
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.7,
+          "exactitud_balanceada": 0.7,
+          "prob_clase_verdadera": 0.714
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 1.0,
+          "exactitud_balanceada": 1.0,
+          "prob_clase_verdadera": 0.9986
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.8571,
+          "exactitud_balanceada": 0.8472,
+          "prob_clase_verdadera": 0.8764
+        }
+      },
+      "solo_fondo": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.5814,
+          "exactitud_balanceada": 0.5823,
+          "prob_clase_verdadera": 0.5657,
+          "ic95_exactitud_balanceada": [
+            0.4416,
+            0.7229
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.6,
+          "exactitud_balanceada": 0.6,
+          "prob_clase_verdadera": 0.5511
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.6,
+          "exactitud_balanceada": 0.6,
+          "prob_clase_verdadera": 0.6168
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 0.3333,
+          "exactitud_balanceada": 0.5,
+          "prob_clase_verdadera": 0.3231
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.4762,
+          "exactitud_balanceada": 0.5417,
+          "prob_clase_verdadera": 0.4834
+        }
+      },
+      "dependencia_del_fondo": false
+    },
+    "mobilenetv3_large_100": {
+      "original": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.7674,
+          "exactitud_balanceada": 0.7673,
+          "prob_clase_verdadera": 0.791,
+          "ic95_exactitud_balanceada": [
+            0.6277,
+            0.8842
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.9,
+          "exactitud_balanceada": 0.9,
+          "prob_clase_verdadera": 0.9095
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.65,
+          "exactitud_balanceada": 0.65,
+          "prob_clase_verdadera": 0.6777
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 0.6667,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.7565
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 1.0,
+          "exactitud_balanceada": 1.0,
+          "prob_clase_verdadera": 0.9672
+        }
+      },
+      "solo_mosquito": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.7209,
+          "exactitud_balanceada": 0.724,
+          "prob_clase_verdadera": 0.7453,
+          "ic95_exactitud_balanceada": [
+            0.5866,
+            0.8399
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.7,
+          "exactitud_balanceada": 0.7,
+          "prob_clase_verdadera": 0.7304
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.75,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.7715
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 0.6667,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.6703
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 1.0,
+          "exactitud_balanceada": 1.0,
+          "prob_clase_verdadera": 0.9732
+        }
+      },
+      "solo_fondo": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.7442,
+          "exactitud_balanceada": 0.7468,
+          "prob_clase_verdadera": 0.7271,
+          "ic95_exactitud_balanceada": [
+            0.6093,
+            0.8831
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.85,
+          "exactitud_balanceada": 0.85,
+          "prob_clase_verdadera": 0.8602
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.65,
+          "exactitud_balanceada": 0.65,
+          "prob_clase_verdadera": 0.6145
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 0.6667,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.5905
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.4762,
+          "exactitud_balanceada": 0.5278,
+          "prob_clase_verdadera": 0.4421
+        }
+      },
+      "dependencia_del_fondo": true
+    },
+    "resnet50": {
+      "original": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.7907,
+          "exactitud_balanceada": 0.7922,
+          "prob_clase_verdadera": 0.7529,
+          "ic95_exactitud_balanceada": [
+            0.6753,
+            0.908
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.9,
+          "exactitud_balanceada": 0.9,
+          "prob_clase_verdadera": 0.8208
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.65,
+          "exactitud_balanceada": 0.65,
+          "prob_clase_verdadera": 0.6694
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 1.0,
+          "exactitud_balanceada": 1.0,
+          "prob_clase_verdadera": 0.8577
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.8571,
+          "exactitud_balanceada": 0.8611,
+          "prob_clase_verdadera": 0.836
+        }
+      },
+      "solo_mosquito": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.6977,
+          "exactitud_balanceada": 0.697,
+          "prob_clase_verdadera": 0.6965,
+          "ic95_exactitud_balanceada": [
+            0.5552,
+            0.8355
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.75,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.7657
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.65,
+          "exactitud_balanceada": 0.65,
+          "prob_clase_verdadera": 0.6168
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 0.6667,
+          "exactitud_balanceada": 0.5,
+          "prob_clase_verdadera": 0.7663
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.8571,
+          "exactitud_balanceada": 0.8611,
+          "prob_clase_verdadera": 0.8278
+        }
+      },
+      "solo_fondo": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.7209,
+          "exactitud_balanceada": 0.7273,
+          "prob_clase_verdadera": 0.6886,
+          "ic95_exactitud_balanceada": [
+            0.6136,
+            0.8409
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.75,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.7212
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.75,
+          "exactitud_balanceada": 0.75,
+          "prob_clase_verdadera": 0.6932
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 0.3333,
+          "exactitud_balanceada": 0.5,
+          "prob_clase_verdadera": 0.4412
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.4762,
+          "exactitud_balanceada": 0.5278,
+          "prob_clase_verdadera": 0.511
+        }
+      },
+      "dependencia_del_fondo": true
+    },
+    "vit_small_patch16_224": {
+      "original": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.8837,
+          "exactitud_balanceada": 0.8842,
+          "prob_clase_verdadera": 0.8628,
+          "ic95_exactitud_balanceada": [
+            0.789,
+            0.9773
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.9,
+          "exactitud_balanceada": 0.9,
+          "prob_clase_verdadera": 0.8798
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.85,
+          "exactitud_balanceada": 0.85,
+          "prob_clase_verdadera": 0.8252
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 1.0,
+          "exactitud_balanceada": 1.0,
+          "prob_clase_verdadera": 0.9999
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.9048,
+          "exactitud_balanceada": 0.9028,
+          "prob_clase_verdadera": 0.9094
+        }
+      },
+      "solo_mosquito": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.7442,
+          "exactitud_balanceada": 0.7478,
+          "prob_clase_verdadera": 0.7474,
+          "ic95_exactitud_balanceada": [
+            0.6309,
+            0.8636
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.8,
+          "exactitud_balanceada": 0.8,
+          "prob_clase_verdadera": 0.7777
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.65,
+          "exactitud_balanceada": 0.65,
+          "prob_clase_verdadera": 0.6792
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 1.0,
+          "exactitud_balanceada": 1.0,
+          "prob_clase_verdadera": 0.9999
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.9524,
+          "exactitud_balanceada": 0.9583,
+          "prob_clase_verdadera": 0.9339
+        }
+      },
+      "solo_fondo": {
+        "informativas": {
+          "n": 43,
+          "exactitud": 0.6279,
+          "exactitud_balanceada": 0.6342,
+          "prob_clase_verdadera": 0.6249,
+          "ic95_exactitud_balanceada": [
+            0.5184,
+            0.75
+          ]
+        },
+        "Ong (informativas)": {
+          "n": 20,
+          "exactitud": 0.65,
+          "exactitud_balanceada": 0.65,
+          "prob_clase_verdadera": 0.6379
+        },
+        "campo (informativas)": {
+          "n": 20,
+          "exactitud": 0.65,
+          "exactitud_balanceada": 0.65,
+          "prob_clase_verdadera": 0.6582
+        },
+        "Dryad (informativas)": {
+          "n": 3,
+          "exactitud": 0.3333,
+          "exactitud_balanceada": 0.5,
+          "prob_clase_verdadera": 0.3164
+        },
+        "no informativas": {
+          "n": 21,
+          "exactitud": 0.4762,
+          "exactitud_balanceada": 0.5417,
+          "prob_clase_verdadera": 0.4753
+        }
+      },
+      "dependencia_del_fondo": true
+    }
+  }
+}

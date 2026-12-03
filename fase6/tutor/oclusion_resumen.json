@@ -1,0 +1,388 @@
+{
+  "parche": 32,
+  "paso": 16,
+  "por_arquitectura": {
+    "efficientnet_b0": {
+      "total": {
+        "imagenes": 64,
+        "informativas": 43,
+        "picos_fuera": 8,
+        "pct_picos_fuera": 18.6047,
+        "mediana_concentracion": 2.673,
+        "alerta_fondo": false,
+        "alerta_no_localizada": false,
+        "evaluable_por_estrato": true,
+        "sin_efecto": 0
+      },
+      "por_estrato": {
+        "D-ae": {
+          "imagenes": 10,
+          "informativas": 2,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 1.6415,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "D-al": {
+          "imagenes": 10,
+          "informativas": 1,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 1.784,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "I-ae": {
+          "imagenes": 10,
+          "informativas": 8,
+          "picos_fuera": 1,
+          "pct_picos_fuera": 12.5,
+          "mediana_concentracion": 3.4245,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "M-ae": {
+          "imagenes": 4,
+          "informativas": 2,
+          "picos_fuera": 1,
+          "pct_picos_fuera": 50.0,
+          "mediana_concentracion": 3.682,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "M-al": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 3,
+          "pct_picos_fuera": 30.0,
+          "mediana_concentracion": 2.0605,
+          "alerta_fondo": true,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "O-ae": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 1,
+          "pct_picos_fuera": 10.0,
+          "mediana_concentracion": 2.49,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "O-al": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 2,
+          "pct_picos_fuera": 20.0,
+          "mediana_concentracion": 3.93,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        }
+      }
+    },
+    "mobilenetv3_large_100": {
+      "total": {
+        "imagenes": 61,
+        "informativas": 41,
+        "picos_fuera": 10,
+        "pct_picos_fuera": 24.3902,
+        "mediana_concentracion": 2.319,
+        "alerta_fondo": false,
+        "alerta_no_localizada": false,
+        "evaluable_por_estrato": true,
+        "sin_efecto": 2
+      },
+      "por_estrato": {
+        "D-ae": {
+          "imagenes": 9,
+          "informativas": 2,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 1.5455,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "D-al": {
+          "imagenes": 10,
+          "informativas": 1,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 1.788,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "I-ae": {
+          "imagenes": 9,
+          "informativas": 7,
+          "picos_fuera": 5,
+          "pct_picos_fuera": 71.4286,
+          "mediana_concentracion": 0.768,
+          "alerta_fondo": false,
+          "alerta_no_localizada": true,
+          "evaluable_por_estrato": false
+        },
+        "M-ae": {
+          "imagenes": 3,
+          "informativas": 1,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 1.172,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "M-al": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 3,
+          "pct_picos_fuera": 30.0,
+          "mediana_concentracion": 2.533,
+          "alerta_fondo": true,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "O-ae": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 2,
+          "pct_picos_fuera": 20.0,
+          "mediana_concentracion": 2.721,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "O-al": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 3.237,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        }
+      }
+    },
+    "resnet50": {
+      "total": {
+        "imagenes": 64,
+        "informativas": 43,
+        "picos_fuera": 10,
+        "pct_picos_fuera": 23.2558,
+        "mediana_concentracion": 2.49,
+        "alerta_fondo": false,
+        "alerta_no_localizada": false,
+        "evaluable_por_estrato": true,
+        "sin_efecto": 0
+      },
+      "por_estrato": {
+        "D-ae": {
+          "imagenes": 10,
+          "informativas": 2,
+          "picos_fuera": 1,
+          "pct_picos_fuera": 50.0,
+          "mediana_concentracion": 1.448,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "D-al": {
+          "imagenes": 10,
+          "informativas": 1,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 1.631,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "I-ae": {
+          "imagenes": 10,
+          "informativas": 8,
+          "picos_fuera": 1,
+          "pct_picos_fuera": 12.5,
+          "mediana_concentracion": 1.9005,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "M-ae": {
+          "imagenes": 4,
+          "informativas": 2,
+          "picos_fuera": 1,
+          "pct_picos_fuera": 50.0,
+          "mediana_concentracion": 4.936,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "M-al": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 5,
+          "pct_picos_fuera": 50.0,
+          "mediana_concentracion": 2.6595,
+          "alerta_fondo": true,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "O-ae": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 2,
+          "pct_picos_fuera": 20.0,
+          "mediana_concentracion": 2.542,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "O-al": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 2.824,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        }
+      }
+    },
+    "vit_small_patch16_224": {
+      "total": {
+        "imagenes": 64,
+        "informativas": 43,
+        "picos_fuera": 4,
+        "pct_picos_fuera": 9.3023,
+        "mediana_concentracion": 3.843,
+        "alerta_fondo": false,
+        "alerta_no_localizada": false,
+        "evaluable_por_estrato": true,
+        "sin_efecto": 0
+      },
+      "por_estrato": {
+        "D-ae": {
+          "imagenes": 10,
+          "informativas": 2,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 1.72,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "D-al": {
+          "imagenes": 10,
+          "informativas": 1,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 1.671,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "I-ae": {
+          "imagenes": 10,
+          "informativas": 8,
+          "picos_fuera": 2,
+          "pct_picos_fuera": 25.0,
+          "mediana_concentracion": 3.1315,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "M-ae": {
+          "imagenes": 4,
+          "informativas": 2,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 7.6315,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": false
+        },
+        "M-al": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 2,
+          "pct_picos_fuera": 20.0,
+          "mediana_concentracion": 5.351,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "O-ae": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 4.689,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        },
+        "O-al": {
+          "imagenes": 10,
+          "informativas": 10,
+          "picos_fuera": 0,
+          "pct_picos_fuera": 0.0,
+          "mediana_concentracion": 4.3815,
+          "alerta_fondo": false,
+          "alerta_no_localizada": false,
+          "evaluable_por_estrato": true
+        }
+      }
+    }
+  },
+  "gradcam_fase6": {
+    "efficientnet_b0": {
+      "imagenes": 64,
+      "informativas": 43,
+      "picos_fuera": 11,
+      "pct_picos_fuera": 25.5814,
+      "mediana_concentracion": 1.451,
+      "alerta_fondo": true,
+      "alerta_no_localizada": false,
+      "evaluable_por_estrato": true
+    },
+    "mobilenetv3_large_100": {
+      "imagenes": 64,
+      "informativas": 43,
+      "picos_fuera": 15,
+      "pct_picos_fuera": 34.8837,
+      "mediana_concentracion": 1.538,
+      "alerta_fondo": true,
+      "alerta_no_localizada": false,
+      "evaluable_por_estrato": true
+    },
+    "resnet50": {
+      "imagenes": 64,
+      "informativas": 43,
+      "picos_fuera": 12,
+      "pct_picos_fuera": 27.907,
+      "mediana_concentracion": 2.171,
+      "alerta_fondo": true,
+      "alerta_no_localizada": false,
+      "evaluable_por_estrato": true
+    },
+    "vit_small_patch16_224": {
+      "imagenes": 64,
+      "informativas": 43,
+      "picos_fuera": 28,
+      "pct_picos_fuera": 65.1163,
+      "mediana_concentracion": 0.934,
+      "alerta_fondo": true,
+      "alerta_no_localizada": true,
+      "evaluable_por_estrato": true
+    }
+  }
+}

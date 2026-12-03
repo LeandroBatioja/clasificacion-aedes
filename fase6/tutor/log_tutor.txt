@@ -1,0 +1,68 @@
+nohup: no se tendrá en cuenta la entrada
+
+======================================================================
+  ANEXO 2 - ANALISIS SOLICITADOS POR EL TUTOR
+======================================================================
+  Anexo 2: c1c81e9496b7b6659161845525001abd9e10fa82480e13a2037fd5471bac1ed5 (coincide; Zenodo 10.5281/zenodo.24766141)
+  Prueba: 589   I-al: 286   muestra con cajas: 64
+  Corridas medianas: EfficientNet-B0 46, MobileNetV3-Large 43, ResNet50 44, ViT-S/16 46
+
+======================================================================
+  A. PRUEBA DE PLATAFORMA: AE. ALBOPICTUS DE INATURALIST (anexo 2, A)
+======================================================================
+  EfficientNet-B0    semilla 42: sens(I-al) 0.332 (9 s)
+  EfficientNet-B0    semilla 43: sens(I-al) 0.413 (6 s)
+  EfficientNet-B0    semilla 44: sens(I-al) 0.252 (6 s)
+  EfficientNet-B0    semilla 45: sens(I-al) 0.392 (6 s)
+  EfficientNet-B0    semilla 46: sens(I-al) 0.297 (7 s)
+  MobileNetV3-Large  semilla 42: sens(I-al) 0.350 (5 s)
+  MobileNetV3-Large  semilla 43: sens(I-al) 0.374 (4 s)
+  MobileNetV3-Large  semilla 44: sens(I-al) 0.175 (5 s)
+  MobileNetV3-Large  semilla 45: sens(I-al) 0.308 (4 s)
+  MobileNetV3-Large  semilla 46: sens(I-al) 0.423 (4 s)
+  ResNet50           semilla 42: sens(I-al) 0.276 (16 s)
+  ResNet50           semilla 43: sens(I-al) 0.332 (16 s)
+  ResNet50           semilla 44: sens(I-al) 0.402 (16 s)
+  ResNet50           semilla 45: sens(I-al) 0.444 (17 s)
+  ResNet50           semilla 46: sens(I-al) 0.332 (17 s)
+  ViT-S/16           semilla 42: sens(I-al) 0.301 (13 s)
+  ViT-S/16           semilla 43: sens(I-al) 0.437 (13 s)
+  ViT-S/16           semilla 44: sens(I-al) 0.329 (13 s)
+  ViT-S/16           semilla 45: sens(I-al) 0.406 (13 s)
+  ViT-S/16           semilla 46: sens(I-al) 0.374 (14 s)
+
+  Arquitectura                  sens I-al (IC)  sens M-al           Δ_plataforma (IC)  sens I-ae            F1 iNat (IC)  Resultado
+  EfficientNet-B0        0.297 [0.248-0.350]      0.743    +0.445 [+0.343, +0.549]      0.806    0.475 [0.433-0.516]  ATAJO POR PLATAFORMA
+  MobileNetV3-Large      0.374 [0.318-0.434]      0.784    +0.410 [+0.312, +0.505]      0.769    0.515 [0.473-0.558]  ATAJO POR PLATAFORMA
+  ResNet50               0.402 [0.346-0.458]      0.856    +0.454 [+0.360, +0.549]      0.731    0.520 [0.475-0.565]  ATAJO POR PLATAFORMA
+  ViT-S/16               0.374 [0.318-0.430]      0.814    +0.440 [+0.338, +0.539]      0.831    0.537 [0.494-0.578]  ATAJO POR PLATAFORMA
+
+  Jerarquia de seleccion sobre el subconjunto iNaturalist (I-ae + I-al):
+    1. Macro F1: mejor 0.5365; empatadas (dif. < 0.02): ResNet50 0.5202, ViT-S/16 0.5365
+    2. Sensibilidad Ae. aegypti: mejor 0.8313; empatadas: ViT-S/16 0.8313
+    -> ViT-S/16
+
+======================================================================
+  B. ATRIBUCION POR OCLUSION (parche 32 px, paso 16; anexo 2, B)
+======================================================================
+  EfficientNet-B0      picos fuera 8/43 (18.6047 %)  conc. mediana 2.673  alertas: ninguna  estratos: ['M-al']  sin efecto: 0   [Grad-CAM: 25.5814 %, 1.451]  (205 s)
+  MobileNetV3-Large    picos fuera 10/41 (24.3902 %)  conc. mediana 2.319  alertas: ninguna  estratos: ['M-al']  sin efecto: 2   [Grad-CAM: 34.8837 %, 1.538]  (133 s)
+  ResNet50             picos fuera 10/43 (23.2558 %)  conc. mediana 2.49  alertas: ninguna  estratos: ['M-al']  sin efecto: 0   [Grad-CAM: 27.907 %, 2.171]  (586 s)
+  ViT-S/16             picos fuera 4/43 (9.3023 %)  conc. mediana 3.843  alertas: ninguna  estratos: -  sin efecto: 0   [Grad-CAM: 65.1163 %, 0.934]  (446 s)
+
+======================================================================
+  C. SOLO MOSQUITO Y SOLO FONDO (anexo 2, C)
+======================================================================
+  Informativas: 43 (22 aegypti, 21 albopictus)
+
+  Arquitectura                    Original         Solo mosquito            Solo fondo  Resultado
+  EfficientNet-B0        0.813 [0.70-0.93]     0.700 [0.56-0.84]     0.582 [0.44-0.72]  sin evidencia
+  MobileNetV3-Large      0.767 [0.63-0.88]     0.724 [0.59-0.84]     0.747 [0.61-0.88]  DEPENDENCIA DEL FONDO
+  ResNet50               0.792 [0.68-0.91]     0.697 [0.56-0.84]     0.727 [0.61-0.84]  DEPENDENCIA DEL FONDO
+  ViT-S/16               0.884 [0.79-0.98]     0.748 [0.63-0.86]     0.634 [0.52-0.75]  DEPENDENCIA DEL FONDO
+
+  Por parte (exactitud balanceada, solo fondo / solo mosquito):
+    Ong (informativas)      EfficientNet-B0 0.6 / 0.65  MobileNetV3-Large 0.85 / 0.7  ResNet50 0.75 / 0.75  ViT-S/16 0.65 / 0.8
+    campo (informativas)    EfficientNet-B0 0.6 / 0.7  MobileNetV3-Large 0.65 / 0.75  ResNet50 0.75 / 0.65  ViT-S/16 0.65 / 0.65
+
+  Reporte: fase6/tutor/reporte_tutor.json   (26.8 min)

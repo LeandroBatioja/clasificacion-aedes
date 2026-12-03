@@ -1,0 +1,35 @@
+{
+  "fecha": "2026-12-02 21:59:00",
+  "anexo2_sha256": "c1c81e9496b7b6659161845525001abd9e10fa82480e13a2037fd5471bac1ed5",
+  "taxon_id": 62984,
+  "criterios": {
+    "grado": "research",
+    "licencias": [
+      "cc0",
+      "cc-by",
+      "cc-by-nc"
+    ],
+    "fotos_por_observacion": 1,
+    "max_por_usuario": 10,
+    "n_observaciones": 300,
+    "semilla": 42,
+    "pais_excluido": "Ecuador"
+  },
+  "consultadas": 9865,
+  "no_elegibles": {
+    "sin ubicacion": 25,
+    "observada en Ecuador": 4
+  },
+  "elegibles": 9836,
+  "seleccionadas": 300,
+  "observadores": 271,
+  "fallos_descarga": [],
+  "exclusiones_depuracion": {
+    "E6": 1,
+    "E5": 2
+  },
+  "aceptadas_antes_de_revision": 297,
+  "revision_visual_excluidas": 11,
+  "conjunto_final": 286,
+  "fecha_aplicacion": "2026-12-02 22:07:05"
+}

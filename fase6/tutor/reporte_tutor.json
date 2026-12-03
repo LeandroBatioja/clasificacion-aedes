@@ -1,0 +1,213 @@
+{
+  "fecha": "2026-12-02 22:08:25",
+  "anexo2_sha256": "c1c81e9496b7b6659161845525001abd9e10fa82480e13a2037fd5471bac1ed5",
+  "zenodo": "10.5281/zenodo.24766141",
+  "corrida_mediana": {
+    "efficientnet_b0": 46,
+    "mobilenetv3_large_100": 43,
+    "resnet50": 44,
+    "vit_small_patch16_224": 46
+  },
+  "replicas": 2000,
+  "semilla": 42,
+  "plataforma": {
+    "efficientnet_b0": {
+      "sens_ial": 0.2972,
+      "ic95_sens_ial": [
+        0.2483,
+        0.3497
+      ],
+      "delta_plataforma": 0.4453,
+      "ic95_delta": [
+        0.3427,
+        0.5487
+      ],
+      "macro_f1_inat": 0.4747,
+      "resultado": "ATAJO POR PLATAFORMA"
+    },
+    "mobilenetv3_large_100": {
+      "sens_ial": 0.3741,
+      "ic95_sens_ial": [
+        0.3182,
+        0.4336
+      ],
+      "delta_plataforma": 0.4103,
+      "ic95_delta": [
+        0.3118,
+        0.5048
+      ],
+      "macro_f1_inat": 0.5151,
+      "resultado": "ATAJO POR PLATAFORMA"
+    },
+    "resnet50": {
+      "sens_ial": 0.4021,
+      "ic95_sens_ial": [
+        0.3462,
+        0.4581
+      ],
+      "delta_plataforma": 0.4542,
+      "ic95_delta": [
+        0.3604,
+        0.5492
+      ],
+      "macro_f1_inat": 0.5202,
+      "resultado": "ATAJO POR PLATAFORMA"
+    },
+    "vit_small_patch16_224": {
+      "sens_ial": 0.3741,
+      "ic95_sens_ial": [
+        0.3182,
+        0.4301
+      ],
+      "delta_plataforma": 0.4402,
+      "ic95_delta": [
+        0.3381,
+        0.5393
+      ],
+      "macro_f1_inat": 0.5365,
+      "resultado": "ATAJO POR PLATAFORMA"
+    }
+  },
+  "plataforma_jerarquia": "vit_small_patch16_224",
+  "oclusion": {
+    "efficientnet_b0": {
+      "imagenes": 64,
+      "informativas": 43,
+      "picos_fuera": 8,
+      "pct_picos_fuera": 18.6047,
+      "mediana_concentracion": 2.673,
+      "alerta_fondo": false,
+      "alerta_no_localizada": false,
+      "evaluable_por_estrato": true,
+      "sin_efecto": 0
+    },
+    "mobilenetv3_large_100": {
+      "imagenes": 61,
+      "informativas": 41,
+      "picos_fuera": 10,
+      "pct_picos_fuera": 24.3902,
+      "mediana_concentracion": 2.319,
+      "alerta_fondo": false,
+      "alerta_no_localizada": false,
+      "evaluable_por_estrato": true,
+      "sin_efecto": 2
+    },
+    "resnet50": {
+      "imagenes": 64,
+      "informativas": 43,
+      "picos_fuera": 10,
+      "pct_picos_fuera": 23.2558,
+      "mediana_concentracion": 2.49,
+      "alerta_fondo": false,
+      "alerta_no_localizada": false,
+      "evaluable_por_estrato": true,
+      "sin_efecto": 0
+    },
+    "vit_small_patch16_224": {
+      "imagenes": 64,
+      "informativas": 43,
+      "picos_fuera": 4,
+      "pct_picos_fuera": 9.3023,
+      "mediana_concentracion": 3.843,
+      "alerta_fondo": false,
+      "alerta_no_localizada": false,
+      "evaluable_por_estrato": true,
+      "sin_efecto": 0
+    }
+  },
+  "enmascarado": {
+    "efficientnet_b0": {
+      "solo_fondo": {
+        "n": 43,
+        "exactitud": 0.5814,
+        "exactitud_balanceada": 0.5823,
+        "prob_clase_verdadera": 0.5657,
+        "ic95_exactitud_balanceada": [
+          0.4416,
+          0.7229
+        ]
+      },
+      "solo_mosquito": {
+        "n": 43,
+        "exactitud": 0.6977,
+        "exactitud_balanceada": 0.7002,
+        "prob_clase_verdadera": 0.721,
+        "ic95_exactitud_balanceada": [
+          0.5617,
+          0.8377
+        ]
+      },
+      "dependencia_del_fondo": false
+    },
+    "mobilenetv3_large_100": {
+      "solo_fondo": {
+        "n": 43,
+        "exactitud": 0.7442,
+        "exactitud_balanceada": 0.7468,
+        "prob_clase_verdadera": 0.7271,
+        "ic95_exactitud_balanceada": [
+          0.6093,
+          0.8831
+        ]
+      },
+      "solo_mosquito": {
+        "n": 43,
+        "exactitud": 0.7209,
+        "exactitud_balanceada": 0.724,
+        "prob_clase_verdadera": 0.7453,
+        "ic95_exactitud_balanceada": [
+          0.5866,
+          0.8399
+        ]
+      },
+      "dependencia_del_fondo": true
+    },
+    "resnet50": {
+      "solo_fondo": {
+        "n": 43,
+        "exactitud": 0.7209,
+        "exactitud_balanceada": 0.7273,
+        "prob_clase_verdadera": 0.6886,
+        "ic95_exactitud_balanceada": [
+          0.6136,
+          0.8409
+        ]
+      },
+      "solo_mosquito": {
+        "n": 43,
+        "exactitud": 0.6977,
+        "exactitud_balanceada": 0.697,
+        "prob_clase_verdadera": 0.6965,
+        "ic95_exactitud_balanceada": [
+          0.5552,
+          0.8355
+        ]
+      },
+      "dependencia_del_fondo": true
+    },
+    "vit_small_patch16_224": {
+      "solo_fondo": {
+        "n": 43,
+        "exactitud": 0.6279,
+        "exactitud_balanceada": 0.6342,
+        "prob_clase_verdadera": 0.6249,
+        "ic95_exactitud_balanceada": [
+          0.5184,
+          0.75
+        ]
+      },
+      "solo_mosquito": {
+        "n": 43,
+        "exactitud": 0.7442,
+        "exactitud_balanceada": 0.7478,
+        "prob_clase_verdadera": 0.7474,
+        "ic95_exactitud_balanceada": [
+          0.6309,
+          0.8636
+        ]
+      },
+      "dependencia_del_fondo": true
+    }
+  },
+  "duracion_min": 26.8
+}
