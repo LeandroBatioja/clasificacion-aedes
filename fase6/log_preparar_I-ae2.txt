@@ -1,0 +1,24 @@
+==================================================================
+  ANEXO 3: AEDES AEGYPTI DE INATURALIST FUERA DE ECUADOR (I-ae2)
+==================================================================
+  Anexo 3: coincide
+  Taxon Aedes aegypti: 155453   Ecuador: place_id 7512
+  Procedencia de la Fase 3: 1100 observaciones de 790 observadores (se excluyen)
+  Metadatos en cache: 4159 observaciones
+  Consultadas: 4159   elegibles: 3026   seleccionadas: 300 de 236 observadores
+    no elegibles - supera el tope por observador: 1137
+    no elegibles - observacion de la Fase 3 (entrenamiento, validacion o prueba): 1100
+    no elegibles - observada en Ecuador: 27
+    no elegibles - sin ubicacion: 6
+  Descargadas ahora: 0   fallos: 0
+  Depuracion: 272 aceptadas, 28 excluidas {'E5': 3, 'E7 anotacion': 24, 'E6': 1}
+
+  Hojas para revisar: fase6/anexo3/inat_aegypti/hojas/ (6 hojas, 272 imagenes)
+  Escriba en fase6/anexo3/inat_aegypti/no_adultos.txt los numeros que NO muestren un mosquito adulto
+  y ejecute de nuevo con --aplicar.
+==================================================================
+  ANEXO 3: AEDES AEGYPTI DE INATURALIST FUERA DE ECUADOR (I-ae2)  (APLICAR REVISION)
+==================================================================
+  Anexo 3: coincide
+  Revision visual: 34 excluidas   Conjunto I-ae2 final: 238 imagenes (132 de observadores nuevos)
+  Lista: fase6/anexo3/inat_aegypti/conjunto_I-ae2.csv

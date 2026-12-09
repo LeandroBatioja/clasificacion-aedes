@@ -31,7 +31,7 @@ Cada actividad relevante se registra como una entrada con fecha. El propósito e
 | F4 | Prueba piloto | S11 | Completada | 2026-11-16 |
 | F5 | Implementación y entrenamiento | S12–S16 | Completada | 2026-11-22 |
 | F6 | Pruebas y recolección de datos | S17–S18 | Completada | 2026-11-25 |
-| F7 | Análisis, recomendaciones y redacción | S19–S22 | En curso: análisis del Anexo 2 completado (atajo por plataforma en las cuatro arquitecturas); pendiente reformular resultados y conclusiones, las correcciones y el traslado a la plantilla | |
+| F7 | Análisis, recomendaciones y redacción | S19–S22 | En curso: Anexos 2 y 3 completados (atajo por plataforma confirmado con datos independientes; sin evidencia de efecto de país); artículo en la plantilla de JCS&T, pendiente de revisión del tutor | |
 
 ---
 
@@ -1640,6 +1640,117 @@ Por tanto, para el protocolo v1.0 y el anexo de la Fase 6 no hay evidencia de fe
 
 ---
 
+## Entrada 019 — Corrección del artículo tras el Anexo 2
+
+**Fecha:** 2026-12-04
+**Documento:** `Batioja_Leandro_Articulo_completo_v2.docx` (a partir de `Batioja_Leandro_Articulo_completo.docx`; el anterior se conserva)
+
+| Sección | Cambio |
+|---|---|
+| Abstract y Resumen | El hallazgo principal pasa a ser el atajo por plataforma; se añaden la prueba con *Ae. albopictus* de iNaturalist, la oclusión y la prueba de solo fondo |
+| Introducción | Último párrafo: el conjunto se construyó para *reducir* que el tipo de fotografía delate la especie, y el vacío incluye comprobarlo con pruebas fijadas de antemano |
+| Materiales y métodos | Tiempos verbales en pasado (evaluación ejecutada); fechas de las fases 6 y 7; Figura 1 redibujada sin fases pendientes; cursivas de los nombres de especie en 3.3, 3.4 y 3.5; aclaración de las 30 exclusiones (2 larvas coinciden con las discrepantes); subsección "Análisis adicionales" (prueba de plataforma con la ecuación 2, oclusión, solo mosquito y solo fondo); los tres documentos de evaluación y la limitación de fecha de los dos primeros; Tablas 2 y 5 actualizadas; enlace al repositorio de GitHub |
+| Resultados | Subsección nueva con las Tablas 14 y 15 y las Figuras 6 y 7; notas en control, selección y Grad-CAM; la cita de statsmodels [35] pasa a Métodos |
+| Discusión | Matriz comparativa (ahora Tabla 16) con plataforma, oclusión y solo fondo; se reescriben los párrafos de atajos, mapas, conjunto ecuatoriano y limitaciones; párrafo nuevo sobre la prueba de solo fondo y sus salvedades |
+| Conclusiones | Se retira "ninguna arquitectura depende del tipo de fotografía"; ViT-S/16 se mantiene como la mejor, pero ninguna generaliza entre plataformas en fotografías de campo; aporte metodológico y trabajo futuro (reentrenar con ambas especies por plataforma) |
+| Referencias | Se añaden [36] (depósito del Anexo 2 en Zenodo) y [37] (Zeiler y Fergus, oclusión) |
+
+Las citaciones de Word del texto original se conservan; [35] a [37] se añaden como texto, después de la bibliografía automática. Pendiente: verificar que el título de [36] coincide con el del registro de Zenodo, y trasladar el artículo a la plantilla de la revista.
+
+---
+
+## Entrada 020 — Observaciones del tutor sobre el artículo (JCS&T)
+
+**Fecha:** 2026-12-06
+**Documento:** `Batioja_articulo_JCST_word.docx` y `articulo_JCST_borrador.zip` (LaTeX), plantilla de *Journal of Computer Science & Technology*
+
+| Observación del tutor | Cambio |
+|---|---|
+| Orientar el artículo hacia el atajo por plataforma como hallazgo principal, citado como *shortcut learning* (Geirhos et al., 2020) | Abstract y Resumen abren con el aprendizaje por atajos y presentan el atajo como resultado principal; la Introducción plantea el problema con el término *shortcut learning* [14] y el atajo pasa a ser el primer aporte; en Resultados, la prueba de plataforma pasa a la Sección 3.2 y la atribución a la 3.3, antes del control, la estadística y la eficiencia; Discusión y Conclusiones abren con el atajo y cierran con la comparación de arquitecturas. El título se mantiene por decisión del autor |
+| Tabla de cuántas fotos de cada especie vienen de cada plataforma en entrenamiento, validación y prueba | Nueva Tabla 2 en 2.1 (datos de la Entrada 008, Parte B), con una frase que explica que en la parte de campo la plataforma predecía la especie (iNaturalist 744/0 y Mosquito Alert 37/780 en entrenamiento); se quitan de la Tabla 1 las filas de partición y control para no repetir |
+
+Pendiente: observación del tutor sobre la parte de ejecución (se trabaja después).
+
+---
+
+## Entrada 021 — Anexo 3: plataforma frente a país (observación del tutor del 08/12/2026)
+
+**Fecha:** 2026-12-08
+**Protocolo:** `fase2/protocolo_evaluacion_anexo3.md` v1.0, SHA-256 `47c8720161284dfe322e8b84e98d1202ba4b41f05899f71c1e43a0de1299644d`. **Depósito:** Zenodo, doi:[10.5281/zenodo.24991890](https://doi.org/10.5281/zenodo.24991890) (08/12/2026), antes de descargar I-ae2 y de ejecutar los análisis.
+**Scripts:** `fase3/preparar_inat_aegypti.py` y `fase6/evaluar_anexo3.py` (verifican la huella del anexo; probados con datos simulados)
+
+**Observaciones del tutor.**
+1. Probar con *Ae. aegypti* de iNaturalist de fuera de Ecuador que no estén en el entrenamiento, para separar plataforma de país, dejando el criterio en Zenodo antes de correrla.
+2. Reportar la prueba de solo fondo con cautela por el tamaño de la caja.
+3. Lo de los protocolos (evidencia de fecha) queda bien como está.
+
+**Diseño del Anexo 3.** Nuevo grupo I-ae2: 300 observaciones de *Ae. aegypti* de iNaturalist fuera de Ecuador, con los criterios de la Entrada 006 quinquies, excluyendo antes del sorteo las 1.100 observaciones de la descarga de la Fase 3 (entrenamiento, validación y prueba) y los duplicados MD5 con el conjunto v2 y con I-al. Medidas: sens(I-ae2); Δ_país = sens(I-ae2) − sens(EC-ae, 71 imágenes); Δ_descarga = sens(I-ae de la prueba) − sens(I-ae2); subconjunto iNaturalist independiente I-ae2 + I-al. Criterios: efecto de país si Δ_país ≥ 0,05 con IC sin 0 (o ≤ −0,05, inverso); ventaja de la prueba si Δ_descarga ≥ 0,05 con IC sin 0; atajo confirmado si la tasa de predicción de *Ae. aegypti* supera 0,50 en I-ae2 y en I-al.
+
+**Artículo.** La prueba de solo fondo se presenta como exploratoria en el Abstract, el Resumen, Resultados (3.3 y nota de la tabla), Discusión y Conclusiones. Los resúmenes siguen bajo 200 palabras.
+
+---
+
+## Entrada 022 — Resultados del Anexo 3: plataforma frente a país
+
+**Fecha:** 2026-12-08
+**Protocolo:** `fase2/protocolo_evaluacion_anexo3.md` v1.0, verificado por ambos scripts (SHA-256 `47c87201…299644d`; Zenodo doi:10.5281/zenodo.24991890)
+**Comandos:** `python -u fase3/preparar_inat_aegypti.py --repos ~/Imágenes/TESIS/DATASETS` (y con `--aplicar`), `python fase6/evaluar_anexo3.py --solo-verificar` y `python -u fase6/evaluar_anexo3.py`
+**Salidas:** `fase6/log_preparar_I-ae2.txt`, `fase6/anexo3/inat_aegypti/` (`conjunto_I-ae2.csv`, `procedencia.csv`, `exclusiones.csv`, `indice.csv`, `no_adultos.txt`, `resumen.json`), `fase6/anexo3/` (`anexo3.json`, `reporte_anexo3.json`, `anexo3_casos.csv`, `log_anexo3.txt`, `predicciones/`)
+
+**Parte A — Construcción de I-ae2.**
+
+| Paso | Resultado |
+|---|---|
+| Observaciones consultadas (grado de investigación, licencia válida) | 4.159 |
+| Excluidas antes del sorteo: procedencia de la Fase 3 (1.100 observaciones de 790 observadores) / observadas en Ecuador / sin ubicación | 1.100 / 27 / 6 |
+| Elegibles | 3.026 |
+| Seleccionadas (semilla 42, máximo 10 por observador) | 300 de 236 observadores; fallos de descarga: 0 |
+| Depuración: E7 por anotación / E5 / E6 | 24 / 3 / 1 → 272 aceptadas |
+| Duplicados MD5 con el conjunto v2, con I-al o internos | 0 |
+| Revisión visual de estadio (E7) | 34 excluidas |
+| **I-ae2 final** | **238 imágenes** (132 de observadores que no aparecen en la Fase 3) |
+
+Nota sobre el contador "supera el tope por observador" (1.137): el script lo cuenta al recorrer las 3.026 elegibles ya sorteadas, de modo que no es una exclusión previa a la elegibilidad sino el efecto del máximo de 10 por observador durante el sorteo. La primera ejecución del paso 1 se hizo sin activar el entorno virtual (`.venv`): descargó metadatos y fotos y se detuvo al importar `cv2`; la segunda, con el entorno activo, reutilizó la caché sin volver a descargar, con la misma selección.
+
+**Parte B — Plataforma frente a país (corrida mediana).** IC por *bootstrap* (2.000 réplicas, semilla 42) de imágenes en I-ae2, de observaciones en EC-ae y de grupos en I-ae.
+
+| Arquitectura | sens(I-ae2) (IC 95 %) | sens(EC-ae) | Δ_país (IC 95 %) | sens(I-ae) | Δ_descarga (IC 95 %) |
+|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,836 (0,790–0,882) | 0,648 | +0,188 (−0,041; +0,351) | 0,806 | −0,030 (−0,103; +0,046) |
+| MobileNetV3-Large | 0,849 (0,802–0,895) | 0,775 | +0,074 (−0,071; +0,347) | 0,769 | −0,080 (−0,168; +0,003) |
+| ResNet50 | 0,840 (0,794–0,882) | 0,817 | +0,023 (−0,111; +0,320) | 0,731 | −0,109 (−0,192; −0,027) |
+| ViT-S/16 | 0,824 (0,773–0,870) | 0,803 | +0,021 (−0,118; +0,313) | 0,831 | +0,008 (−0,072; +0,081) |
+
+Criterios (sección 4 del Anexo 3): **sin evidencia de efecto de país** y **sin evidencia de ventaja de la prueba** en las cuatro arquitecturas. En ResNet50, Δ_descarga es negativo con un IC que excluye el cero (I-ae2 se reconoce mejor que I-ae de la prueba); el anexo no define categoría para ese caso y se reporta como descriptivo. Según el anexo, al no haber ventaja de la prueba se reportan ambos subconjuntos de iNaturalist.
+
+**Parte C — Subconjunto iNaturalist independiente (I-ae2 + I-al, 524 imágenes).**
+
+| Arquitectura | Macro F1 (IC 95 %) | Exactitud balanceada (IC 95 %) | Predicción *aegypti* en I-ae2 | Predicción *aegypti* en I-al | Atajo confirmado |
+|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,519 (0,478–0,559) | 0,567 (0,531–0,601) | 0,836 | 0,703 | Sí |
+| MobileNetV3-Large | 0,576 (0,533–0,616) | 0,611 (0,574–0,646) | 0,849 | 0,626 | Sí |
+| ResNet50 | 0,590 (0,549–0,629) | 0,621 (0,585–0,656) | 0,840 | 0,598 | Sí |
+| ViT-S/16 | 0,566 (0,523–0,605) | 0,599 (0,561–0,633) | 0,824 | 0,626 | Sí |
+
+Jerarquía sobre este subconjunto: macro F1 empatado entre ResNet50 (0,5904) y MobileNetV3-Large (0,5758); sensibilidad en *Ae. aegypti* empatada (0,8487 y 0,8403); menor DE del macro F1 en cinco corridas: ResNet50 → **ResNet50**. Con valores cercanos al azar, la elección es poco informativa.
+
+**Parte D — Análisis de sensibilidad (descriptivos).**
+- Δ_país sin la observación 156329843 (EC-ae 0,692, n = 39): +0,144 (EfficientNet-B0), +0,156 (MobileNetV3-Large), +0,148 (ResNet50), +0,131 (ViT-S/16); todos los IC incluyen el cero.
+- sens(I-ae2) por observador, nuevos (n = 132) / ya presentes en la Fase 3: 0,841 / 0,830; 0,826 / 0,877; 0,818 / 0,868; 0,788 / 0,868, en el mismo orden. Diferencias pequeñas, sin prueba formal.
+- Cinco corridas (media ± DE de sens(I-ae2); Δ_país medio): EfficientNet-B0 0,832 ± 0,026, +0,119; MobileNetV3-Large 0,834 ± 0,042, +0,067; ResNet50 0,845 ± 0,026, +0,033; ViT-S/16 0,828 ± 0,023, +0,019.
+
+**Interpretación.**
+1. **No hay evidencia de efecto de país**, pero con 19 observaciones de Ecuador el IC llega a +0,35: solo se descartan diferencias grandes. Las estimaciones puntuales son positivas en las cuatro arquitecturas (sobre todo sin la observación al microscopio), de modo que no puede afirmarse que no haya efecto.
+2. **No hubo ventaja por compartir descarga**: las fotografías nuevas, de observaciones y en parte de observadores ajenos al entrenamiento, se reconocen igual o mejor que las de la prueba.
+3. **El atajo se confirma con datos totalmente independientes**: los modelos llaman *aegypti* a la mayoría de las fotografías de iNaturalist de ambas especies, y el macro F1 en ese subconjunto queda entre 0,52 y 0,59.
+4. Por tanto, el acierto en los *Ae. aegypti* de Ecuador es el esperable para la plataforma y no puede leerse como generalización al país.
+
+**Artículo** (`articulo.tex` y `Batioja_articulo_JCST_word.docx`, 12 páginas). Métodos 2.3: cuatro documentos de evaluación, con los dos anexos en Zenodo, y nuevo párrafo "Plataforma frente a país" con las Ec. (3) y (4). Resultados 3.2: párrafo con I-ae2 y el subconjunto independiente; nueva Tabla 5; Figura 3 redibujada con un cuarto grupo (*Ae. aegypti* nuevos). Resultados 3.6: Δ_país y su lectura. Discusión, Limitaciones (alcance de la prueba de país) y Conclusiones actualizadas; aporte (i) de la Introducción; disponibilidad de datos con ambos DOI; referencia nueva al Anexo 3. Abstract (199 palabras) y Resumen (200) incorporan la prueba; la prueba de solo fondo sale de los resúmenes y se mantiene, como exploratoria, en el cuerpo del artículo.
+
+**Entrega.** GitHub y OneDrive se actualizan con `preparar_entrega.py` v3 (08/12/2026): protocolo del Anexo 3, scripts, resultados de `fase6/anexo3/` y lista de I-ae2 con autor y licencia, sin fotografías; el README del repositorio incorpora la sección del Anexo 3, y la nota sobre la prueba de solo fondo se redacta con la cautela pedida por el tutor. El artículo no se sube por ahora.
+
+---
+
 ## Anexo — Inventario de archivos generados
 
 > Todo archivo nuevo o modificado se registra aquí en el momento de su creación.
@@ -1778,6 +1889,12 @@ Por tanto, para el protocolo v1.0 y el anexo de la Fase 6 no hay evidencia de fe
 | 2026-11-25 | F6 | `fase6/figuras/` | Evidencia | Curvas de entrenamiento, macro F1 por subconjunto y matrices de confusión |
 | 2026-11-25 | F6 | `fase6/cache_ecuador_512/` | Caché | Copias reducidas del conjunto ecuatoriano; regenerable |
 | 2026-12-02 | F6 | `fase2/protocolo_evaluacion_anexo2.md` (v1.0) | Protocolo | Análisis del tutor, registrados antes de ejecutar (Zenodo, doi:10.5281/zenodo.24766141) |
+| 2026-12-08 | F6 | `fase2/protocolo_evaluacion_anexo3.md` (v1.0) | Protocolo | Prueba plataforma frente a país (I-ae2), registrada antes de descargar y ejecutar (Zenodo, doi:10.5281/zenodo.24991890) |
+| 2026-12-08 | F6 | `fase3/preparar_inat_aegypti.py` | Script | Descarga y depuración de I-ae2 (Anexo 3) |
+| 2026-12-08 | F6 | `fase6/evaluar_anexo3.py` | Script | Evaluación del Anexo 3 con los 20 modelos |
+| 2026-12-08 | F6 | `fase6/log_preparar_I-ae2.txt` | Evidencia | Salida de la construcción de I-ae2 |
+| 2026-12-08 | F6 | `fase6/anexo3/inat_aegypti/` | Datos | Procedencia, exclusiones, revisión visual y lista final de I-ae2 (238) |
+| 2026-12-08 | F6 | `fase6/anexo3/` (`anexo3.json`, `reporte_anexo3.json`, `anexo3_casos.csv`, `log_anexo3.txt`, `predicciones/`) | Datos y evidencia | Resultados del Anexo 3 |
 | 2026-12-02 | F6 | `fase3/preparar_inat_albopictus.py` | Script | Descarga, depuración y revisión de *Ae. albopictus* de iNaturalist (Anexo 2, A) |
 | 2026-12-02 | F6 | `fase6/evaluar_tutor.py` | Script | Análisis A, B y C del Anexo 2 |
 | 2026-12-02 | F6 | `fase6/tutor/inat_albopictus/` | Datos y evidencia | Procedencia, exclusiones, hojas de revisión y lista final (286) de *Ae. albopictus* de iNaturalist; imágenes en `DATASETS/7-INATURALIST-ALBOPICTUS/` |
@@ -1875,5 +1992,7 @@ Las fechas de las filas de F3 se reconstruyeron el 2026-09-27 a partir de la fec
 | 2026-11-25 | Documento, resultados y limitaciones | **Pendiente:** resultados de las Entradas 012 a 015; salvedad del orden en el control; alerta de Grad-CAM en las cuatro arquitecturas (sobre todo en M-al y en ViT-S/16) | Entradas 012 a 015 |
 | 2026-12-02 | Documento, Fiabilidad y Tabla 5 | **Pendiente:** precisar que la huella SHA-256 prueba la integridad, no la fecha; citar las evidencias de fecha y el depósito en Zenodo del Anexo 2 | Observación 2 del tutor (Entrada 017) |
 | 2026-12-02 | Documento, resultados y discusión | **Pendiente:** resultados de los análisis A, B y C del Anexo 2 | Observaciones 1 y 3 del tutor (Entrada 017) |
+| 2026-12-04 | Artículo (v2), todas las secciones | Hecho: resultados del Anexo 2, conclusiones reformuladas, limitación de fecha de los protocolos, Zenodo y enlace de GitHub (Entrada 019) | Observaciones del tutor del 02/12/2026 |
+| 2026-12-08 | Artículo (JCS&T), Métodos, Resultados, Discusión, Conclusiones y resúmenes | Hecho: resultados del Anexo 3 (plataforma frente a país), Tabla 5 y Figura 3 actualizadas (Entrada 022) | Observación del tutor del 08/12/2026 |
 
 ¹ Fecha exacta no recuperable (ver nota del inventario).

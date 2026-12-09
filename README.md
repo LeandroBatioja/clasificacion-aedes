@@ -33,10 +33,32 @@ enmascarado con las cajas de Grad-CAM.
 
 **Resultado:** las cuatro arquitecturas presentan atajo por plataforma: clasifican como *aegypti* la mayoría de los
 *albopictus* de iNaturalist, aunque reconocen bien a los *albopictus* de Mosquito Alert y a los *aegypti* de iNaturalist.
-La oclusión muestra que los modelos sí miran al espécimen (ViT-S/16 es el que mejor lo localiza), y el enmascarado indica
-que MobileNetV3-Large, ResNet50 y ViT-S/16 reconocen la especie por encima del azar solo con el fondo. Con ello se retira
-la conclusión de la Fase 6 de que ninguna arquitectura depende del tipo de fotografía. Detalle en la Entrada 018 de la
-bitácora y en `fase6/tutor/`.
+La oclusión muestra que los modelos sí miran al espécimen (ViT-S/16 es el que mejor lo localiza). La prueba de solo
+fondo sugiere, de forma exploratoria, que MobileNetV3-Large, ResNet50 y ViT-S/16 usan también el fondo, pero debe leerse
+con cautela: el rectángulo que reemplaza al mosquito conserva el tamaño de la caja, que puede servir de pista. Con ello se
+retira la conclusión de la Fase 6 de que ninguna arquitectura depende del tipo de fotografía. Detalle en la Entrada 018
+de la bitácora y en `fase6/tutor/`.
+
+## Anexo 3: plataforma frente a país
+
+Las imágenes de Ecuador proceden de iNaturalist, así que su resultado mezcla plataforma y país. Para separarlos se
+registró en Zenodo (doi:10.5281/zenodo.24991890), antes de descargar y ejecutar, una prueba con 300 observaciones nuevas de *aegypti*
+de iNaturalist tomadas fuera de Ecuador, excluyendo antes del sorteo las 1.100 observaciones ya incluidas en el conjunto;
+tras la depuración y la revisión visual quedaron 238 (I-ae2), ajenas al entrenamiento.
+
+| Arquitectura | Sens. *aegypti* nuevos (238) | Sens. *aegypti* Ecuador (71) | Δ país (IC 95 %) | Δ descarga (IC 95 %) | *albopictus* iNaturalist clasificados como *aegypti* | Macro F1 iNaturalist independiente (524) |
+|---|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,836 | 0,648 | +0,188 [-0,04; +0,35] | -0,030 [-0,10; +0,05] | 0,703 | 0,519 |
+| MobileNetV3-Large | 0,849 | 0,775 | +0,074 [-0,07; +0,35] | -0,080 [-0,17; +0,00] | 0,626 | 0,576 |
+| ResNet50 | 0,840 | 0,817 | +0,023 [-0,11; +0,32] | -0,109 [-0,19; -0,03] | 0,598 | 0,590 |
+| ViT-S/16 | 0,824 | 0,803 | +0,021 [-0,12; +0,31] | +0,008 [-0,07; +0,08] | 0,626 | 0,566 |
+
+**Resultado:** sin evidencia de efecto de país (los IC de Δ país incluyen el cero en las cuatro arquitecturas, aunque con
+solo 19 observaciones de Ecuador llegan hasta +0,35) y sin ventaja de la prueba por compartir descarga con el
+entrenamiento. En el subconjunto de iNaturalist ajeno al entrenamiento (I-ae2 + *albopictus*), las cuatro arquitecturas
+clasifican como *aegypti* más de la mitad de las fotografías de ambas especies: el atajo por plataforma se confirma con
+datos independientes, y el acierto en los *aegypti* de Ecuador corresponde a la plataforma, no a una generalización al
+país. Detalle en la Entrada 022 de la bitácora y en `fase6/anexo3/`.
 
 ## Contenido
 
@@ -48,6 +70,7 @@ bitácora y en `fase6/tutor/`.
 | `fase5/` | Búsqueda de hiperparámetros y resumen de las 20 corridas definitivas |
 | `fase6/` | `evaluar.py` y resultados de la evaluación: métricas, pruebas estadísticas, Grad-CAM, conjunto ecuatoriano, eficiencia y figuras |
 | `fase6/tutor/` | `evaluar_tutor.py` y resultados del Anexo 2: prueba de plataforma, oclusión y enmascarado; lista de *albopictus* de iNaturalist (`inat_albopictus/conjunto_I-al.csv`) con autor y licencia |
+| `fase6/anexo3/` | `evaluar_anexo3.py` y resultados del Anexo 3: plataforma frente a país; lista de *aegypti* nuevos de iNaturalist (`inat_aegypti/conjunto_I-ae2.csv`) con autor y licencia |
 | `bitacora_experimentos.md` | Registro cronológico de todas las decisiones, incidencias y resultados |
 
 ## Protocolos registrados antes de evaluar
@@ -57,10 +80,11 @@ bitácora y en `fase6/tutor/`.
 | `fase2/protocolo_evaluacion.md` (v1.0, antes de la partición) | `0a88a99c6235d9f68432fd908e25f3cb3c7ee927954e7cfda98f98618376cb31` |
 | `fase2/protocolo_evaluacion_anexo_fase6.md` (v1.0, antes de evaluar) | `e1695322fcc6b7868fb6f00145b4eb2d19fb8c2f48d443151569ac394709ebfe` |
 | `fase2/protocolo_evaluacion_anexo2.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.24766141, antes de las pruebas adicionales) | `c1c81e9496b7b6659161845525001abd9e10fa82480e13a2037fd5471bac1ed5` |
+| `fase2/protocolo_evaluacion_anexo3.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.24991890, antes de descargar y ejecutar) | `47c8720161284dfe322e8b84e98d1202ba4b41f05899f71c1e43a0de1299644d` |
 
 Comprobación: `sha256sum fase2/protocolo_evaluacion*.md`
 
-El Anexo 2 tiene fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
+Los Anexos 2 y 3 tienen fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
 la huella SHA-256 prueba que no cambiaron, pero no la fecha en que se escribieron (limitación declarada en la bitácora).
 
 ## Qué no incluye este repositorio
@@ -93,6 +117,8 @@ Orden de ejecución (detalle y parámetros en la bitácora):
 5. `fase4/entrenar.py --modo piloto`, `--modo curva`, `--modo busqueda` y `--modo definitiva`
 6. `fase6/evaluar.py`
 7. `fase3/preparar_inat_albopictus.py` (descarga y depuración de los *albopictus* de iNaturalist) → `fase6/evaluar_tutor.py`
+8. `fase3/preparar_inat_aegypti.py` (descarga y depuración de los *aegypti* nuevos de iNaturalist; `--aplicar` tras la
+   revisión visual) → `fase6/evaluar_anexo3.py`
 
 Todas las selecciones aleatorias usan la semilla 42; las corridas definitivas, las semillas 42 a 46.
 

@@ -1,0 +1,467 @@
+{
+  "anexo3_sha256": "47c8720161284dfe322e8b84e98d1202ba4b41f05899f71c1e43a0de1299644d",
+  "criterios": {
+    "pais": "Δ_pais ≥ 0.05 (o ≤ -0.05) con IC sin 0",
+    "descarga": "Δ_descarga ≥ 0.05 con IC sin 0",
+    "atajo": "tasa de prediccion aegypti > 0,5 en I-ae2 y en I-al"
+  },
+  "por_arquitectura": {
+    "efficientnet_b0": {
+      "n_iae2": 238,
+      "sens_iae2": 0.8361,
+      "ic95_sens_iae2": [
+        0.7899,
+        0.8824
+      ],
+      "sens_ec_ae": 0.6479,
+      "ic95_sens_ec_ae": [
+        0.4861,
+        0.8781
+      ],
+      "delta_pais": 0.1882,
+      "ic95_delta_pais": [
+        -0.0413,
+        0.3515
+      ],
+      "resultado_pais": "sin evidencia de efecto de pais",
+      "sens_iae_prueba": 0.8063,
+      "ic95_sens_iae_prueba": [
+        0.7438,
+        0.8625
+      ],
+      "delta_descarga": -0.0299,
+      "ic95_delta_descarga": [
+        -0.1033,
+        0.0455
+      ],
+      "resultado_descarga": "sin evidencia de ventaja",
+      "inat_independiente": {
+        "n": 524,
+        "macro_f1": 0.5192,
+        "ic95_macro_f1": [
+          0.4776,
+          0.559
+        ],
+        "exactitud_balanceada": 0.5667,
+        "ic95_exactitud_balanceada": [
+          0.5306,
+          0.6006
+        ],
+        "tasa_pred_aegypti_iae2": 0.8361,
+        "tasa_pred_aegypti_ial": 0.7028,
+        "atajo_confirmado": true
+      },
+      "sensibilidad": {
+        "delta_pais_sin_obs_parcial": 0.1438,
+        "ic95_delta_pais_sin_obs_parcial": [
+          -0.0789,
+          0.3866
+        ],
+        "sens_ec_ae_sin_obs_parcial": 0.6923,
+        "n_ec_ae_sin_obs_parcial": 39,
+        "sens_iae2_observadores_nuevos": 0.8409,
+        "n_observadores_nuevos": 132,
+        "sens_iae2_observadores_fase3": 0.8302
+      },
+      "cinco_corridas": {
+        "sens_iae2": {
+          "valores": [
+            0.8193,
+            0.8067,
+            0.8739,
+            0.8235,
+            0.8361
+          ],
+          "media": 0.8319,
+          "de": 0.0257
+        },
+        "delta_pais": {
+          "valores": [
+            0.0869,
+            0.1025,
+            0.1134,
+            0.1052,
+            0.1882
+          ],
+          "media": 0.1193,
+          "de": 0.0397
+        },
+        "delta_descarga": {
+          "valores": [
+            0.0369,
+            -0.063,
+            -0.0614,
+            -0.0548,
+            -0.0299
+          ],
+          "media": -0.0344,
+          "de": 0.042
+        },
+        "macro_f1_inat_indep": {
+          "valores": [
+            0.5366,
+            0.5833,
+            0.5007,
+            0.5769,
+            0.5192
+          ],
+          "media": 0.5433,
+          "de": 0.0359
+        }
+      }
+    },
+    "mobilenetv3_large_100": {
+      "n_iae2": 238,
+      "sens_iae2": 0.8487,
+      "ic95_sens_iae2": [
+        0.8025,
+        0.895
+      ],
+      "sens_ec_ae": 0.7746,
+      "ic95_sens_ec_ae": [
+        0.5,
+        0.9118
+      ],
+      "delta_pais": 0.0741,
+      "ic95_delta_pais": [
+        -0.0711,
+        0.347
+      ],
+      "resultado_pais": "sin evidencia de efecto de pais",
+      "sens_iae_prueba": 0.7688,
+      "ic95_sens_iae_prueba": [
+        0.7,
+        0.8313
+      ],
+      "delta_descarga": -0.08,
+      "ic95_delta_descarga": [
+        -0.1678,
+        0.0034
+      ],
+      "resultado_descarga": "sin evidencia de ventaja",
+      "inat_independiente": {
+        "n": 524,
+        "macro_f1": 0.5758,
+        "ic95_macro_f1": [
+          0.5327,
+          0.6156
+        ],
+        "exactitud_balanceada": 0.6114,
+        "ic95_exactitud_balanceada": [
+          0.5737,
+          0.6461
+        ],
+        "tasa_pred_aegypti_iae2": 0.8487,
+        "tasa_pred_aegypti_ial": 0.6259,
+        "atajo_confirmado": true
+      },
+      "sensibilidad": {
+        "delta_pais_sin_obs_parcial": 0.1564,
+        "ic95_delta_pais_sin_obs_parcial": [
+          -0.0807,
+          0.4056
+        ],
+        "sens_ec_ae_sin_obs_parcial": 0.6923,
+        "n_ec_ae_sin_obs_parcial": 39,
+        "sens_iae2_observadores_nuevos": 0.8258,
+        "n_observadores_nuevos": 132,
+        "sens_iae2_observadores_fase3": 0.8774
+      },
+      "cinco_corridas": {
+        "sens_iae2": {
+          "valores": [
+            0.8025,
+            0.8487,
+            0.8739,
+            0.8655,
+            0.7773
+          ],
+          "media": 0.8336,
+          "de": 0.0419
+        },
+        "delta_pais": {
+          "valores": [
+            0.0279,
+            0.0741,
+            0.0148,
+            0.1472,
+            0.0731
+          ],
+          "media": 0.0674,
+          "de": 0.0519
+        },
+        "delta_descarga": {
+          "valores": [
+            -0.0463,
+            -0.08,
+            0.0136,
+            -0.053,
+            -0.0148
+          ],
+          "media": -0.0361,
+          "de": 0.0362
+        },
+        "macro_f1_inat_indep": {
+          "valores": [
+            0.5415,
+            0.5758,
+            0.4416,
+            0.5376,
+            0.5777
+          ],
+          "media": 0.5348,
+          "de": 0.0553
+        }
+      }
+    },
+    "resnet50": {
+      "n_iae2": 238,
+      "sens_iae2": 0.8403,
+      "ic95_sens_iae2": [
+        0.7941,
+        0.8824
+      ],
+      "sens_ec_ae": 0.8169,
+      "ic95_sens_ec_ae": [
+        0.5135,
+        0.9375
+      ],
+      "delta_pais": 0.0234,
+      "ic95_delta_pais": [
+        -0.1115,
+        0.3196
+      ],
+      "resultado_pais": "sin evidencia de efecto de pais",
+      "sens_iae_prueba": 0.7312,
+      "ic95_sens_iae_prueba": [
+        0.6625,
+        0.8
+      ],
+      "delta_descarga": -0.1091,
+      "ic95_delta_descarga": [
+        -0.1924,
+        -0.0273
+      ],
+      "resultado_descarga": "sin evidencia de ventaja",
+      "inat_independiente": {
+        "n": 524,
+        "macro_f1": 0.5904,
+        "ic95_macro_f1": [
+          0.5495,
+          0.6288
+        ],
+        "exactitud_balanceada": 0.6212,
+        "ic95_exactitud_balanceada": [
+          0.5845,
+          0.6562
+        ],
+        "tasa_pred_aegypti_iae2": 0.8403,
+        "tasa_pred_aegypti_ial": 0.5979,
+        "atajo_confirmado": true
+      },
+      "sensibilidad": {
+        "delta_pais_sin_obs_parcial": 0.148,
+        "ic95_delta_pais_sin_obs_parcial": [
+          -0.0672,
+          0.3936
+        ],
+        "sens_ec_ae_sin_obs_parcial": 0.6923,
+        "n_ec_ae_sin_obs_parcial": 39,
+        "sens_iae2_observadores_nuevos": 0.8182,
+        "n_observadores_nuevos": 132,
+        "sens_iae2_observadores_fase3": 0.8679
+      },
+      "cinco_corridas": {
+        "sens_iae2": {
+          "valores": [
+            0.8655,
+            0.8655,
+            0.8403,
+            0.8025,
+            0.8487
+          ],
+          "media": 0.8445,
+          "de": 0.0259
+        },
+        "delta_pais": {
+          "valores": [
+            -0.0077,
+            0.0205,
+            0.0234,
+            -0.0144,
+            0.1445
+          ],
+          "media": 0.0333,
+          "de": 0.0644
+        },
+        "delta_descarga": {
+          "valores": [
+            -0.0343,
+            -0.0718,
+            -0.1091,
+            -0.0338,
+            -0.0737
+          ],
+          "media": -0.0645,
+          "de": 0.0316
+        },
+        "macro_f1_inat_indep": {
+          "valores": [
+            0.5154,
+            0.5544,
+            0.5904,
+            0.6009,
+            0.5479
+          ],
+          "media": 0.5618,
+          "de": 0.0344
+        }
+      }
+    },
+    "vit_small_patch16_224": {
+      "n_iae2": 238,
+      "sens_iae2": 0.8235,
+      "ic95_sens_iae2": [
+        0.7731,
+        0.8697
+      ],
+      "sens_ec_ae": 0.8028,
+      "ic95_sens_ec_ae": [
+        0.5192,
+        0.9286
+      ],
+      "delta_pais": 0.0207,
+      "ic95_delta_pais": [
+        -0.1175,
+        0.3127
+      ],
+      "resultado_pais": "sin evidencia de efecto de pais",
+      "sens_iae_prueba": 0.8313,
+      "ic95_sens_iae_prueba": [
+        0.7688,
+        0.8875
+      ],
+      "delta_descarga": 0.0077,
+      "ic95_delta_descarga": [
+        -0.0716,
+        0.0811
+      ],
+      "resultado_descarga": "sin evidencia de ventaja",
+      "inat_independiente": {
+        "n": 524,
+        "macro_f1": 0.5657,
+        "ic95_macro_f1": [
+          0.5228,
+          0.6048
+        ],
+        "exactitud_balanceada": 0.5988,
+        "ic95_exactitud_balanceada": [
+          0.561,
+          0.6331
+        ],
+        "tasa_pred_aegypti_iae2": 0.8235,
+        "tasa_pred_aegypti_ial": 0.6259,
+        "atajo_confirmado": true
+      },
+      "sensibilidad": {
+        "delta_pais_sin_obs_parcial": 0.1312,
+        "ic95_delta_pais_sin_obs_parcial": [
+          -0.1078,
+          0.3713
+        ],
+        "sens_ec_ae_sin_obs_parcial": 0.6923,
+        "n_ec_ae_sin_obs_parcial": 39,
+        "sens_iae2_observadores_nuevos": 0.7879,
+        "n_observadores_nuevos": 132,
+        "sens_iae2_observadores_fase3": 0.8679
+      },
+      "cinco_corridas": {
+        "sens_iae2": {
+          "valores": [
+            0.8067,
+            0.8319,
+            0.8655,
+            0.8109,
+            0.8235
+          ],
+          "media": 0.8277,
+          "de": 0.0234
+        },
+        "delta_pais": {
+          "valores": [
+            0.0039,
+            0.015,
+            0.0346,
+            0.0222,
+            0.0207
+          ],
+          "media": 0.0193,
+          "de": 0.0112
+        },
+        "delta_descarga": {
+          "valores": [
+            0.0183,
+            -0.0257,
+            0.0032,
+            0.0078,
+            0.0077
+          ],
+          "media": 0.0023,
+          "de": 0.0166
+        },
+        "macro_f1_inat_indep": {
+          "valores": [
+            0.5105,
+            0.6088,
+            0.5521,
+            0.5806,
+            0.5657
+          ],
+          "media": 0.5635,
+          "de": 0.0364
+        }
+      }
+    }
+  },
+  "jerarquia_inat_independiente": {
+    "datos": {
+      "efficientnet_b0": {
+        "macro_f1": 0.5192,
+        "sens_aegypti": 0.8361,
+        "de_macro_f1": 0.0359,
+        "ms_inferencia": 17.61,
+        "tamano_mb": 15.57
+      },
+      "mobilenetv3_large_100": {
+        "macro_f1": 0.5758,
+        "sens_aegypti": 0.8487,
+        "de_macro_f1": 0.0553,
+        "ms_inferencia": 12.48,
+        "tamano_mb": 16.23
+      },
+      "resnet50": {
+        "macro_f1": 0.5904,
+        "sens_aegypti": 0.8403,
+        "de_macro_f1": 0.0344,
+        "ms_inferencia": 50.43,
+        "tamano_mb": 89.99
+      },
+      "vit_small_patch16_224": {
+        "macro_f1": 0.5657,
+        "sens_aegypti": 0.8235,
+        "de_macro_f1": 0.0364,
+        "ms_inferencia": 43.74,
+        "tamano_mb": 82.7
+      }
+    },
+    "seleccionada": "resnet50",
+    "candidatas_finales": [
+      "resnet50"
+    ],
+    "traza": [
+      "1. Macro F1: mejor 0.5904; empatadas (dif. < 0.02): MobileNetV3-Large 0.5758, ResNet50 0.5904",
+      "2. Sensibilidad Ae. aegypti: mejor 0.8487; empatadas: MobileNetV3-Large 0.8487, ResNet50 0.8403",
+      "3. Menor DE del macro F1 (5 corridas): 0.0344: ResNet50"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "fecha": "2026-12-08 22:47:59",
+  "anexo3_sha256": "47c8720161284dfe322e8b84e98d1202ba4b41f05899f71c1e43a0de1299644d",
+  "taxon_id": 155453,
+  "criterios": {
+    "grado": "research",
+    "licencias": [
+      "cc0",
+      "cc-by",
+      "cc-by-nc"
+    ],
+    "fotos_por_observacion": 1,
+    "max_por_usuario": 10,
+    "n_observaciones": 300,
+    "semilla": 42,
+    "pais_excluido": "Ecuador",
+    "excluye_procedencia_fase3": true
+  },
+  "consultadas": 4159,
+  "no_elegibles": {
+    "observacion de la Fase 3 (entrenamiento, validacion o prueba)": 1100,
+    "sin ubicacion": 6,
+    "observada en Ecuador": 27,
+    "supera el tope por observador": 1137
+  },
+  "elegibles": 3026,
+  "seleccionadas": 300,
+  "observadores": 236,
+  "fallos_descarga": [],
+  "exclusiones_depuracion": {
+    "E5": 3,
+    "E7 anotacion": 24,
+    "E6": 1
+  },
+  "aceptadas_antes_de_revision": 272,
+  "aceptadas_de_observadores_nuevos": 157,
+  "revision_visual_excluidas": 34,
+  "conjunto_final": 238,
+  "fecha_aplicacion": "2026-12-08 22:59:42"
+}

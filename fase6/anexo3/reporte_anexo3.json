@@ -1,0 +1,68 @@
+{
+  "fecha": "2026-12-08 23:03:22",
+  "anexo3_sha256": "47c8720161284dfe322e8b84e98d1202ba4b41f05899f71c1e43a0de1299644d",
+  "corrida_mediana": {
+    "efficientnet_b0": 46,
+    "mobilenetv3_large_100": 43,
+    "resnet50": 44,
+    "vit_small_patch16_224": 46
+  },
+  "replicas": 2000,
+  "semilla": 42,
+  "resultados": {
+    "efficientnet_b0": {
+      "sens_iae2": 0.8361,
+      "delta_pais": 0.1882,
+      "ic95_delta_pais": [
+        -0.0413,
+        0.3515
+      ],
+      "resultado_pais": "sin evidencia de efecto de pais",
+      "delta_descarga": -0.0299,
+      "resultado_descarga": "sin evidencia de ventaja",
+      "macro_f1_inat_indep": 0.5192,
+      "atajo_confirmado": true
+    },
+    "mobilenetv3_large_100": {
+      "sens_iae2": 0.8487,
+      "delta_pais": 0.0741,
+      "ic95_delta_pais": [
+        -0.0711,
+        0.347
+      ],
+      "resultado_pais": "sin evidencia de efecto de pais",
+      "delta_descarga": -0.08,
+      "resultado_descarga": "sin evidencia de ventaja",
+      "macro_f1_inat_indep": 0.5758,
+      "atajo_confirmado": true
+    },
+    "resnet50": {
+      "sens_iae2": 0.8403,
+      "delta_pais": 0.0234,
+      "ic95_delta_pais": [
+        -0.1115,
+        0.3196
+      ],
+      "resultado_pais": "sin evidencia de efecto de pais",
+      "delta_descarga": -0.1091,
+      "resultado_descarga": "sin evidencia de ventaja",
+      "macro_f1_inat_indep": 0.5904,
+      "atajo_confirmado": true
+    },
+    "vit_small_patch16_224": {
+      "sens_iae2": 0.8235,
+      "delta_pais": 0.0207,
+      "ic95_delta_pais": [
+        -0.1175,
+        0.3127
+      ],
+      "resultado_pais": "sin evidencia de efecto de pais",
+      "delta_descarga": 0.0077,
+      "resultado_descarga": "sin evidencia de ventaja",
+      "macro_f1_inat_indep": 0.5657,
+      "atajo_confirmado": true
+    }
+  },
+  "jerarquia_inat_independiente": "resnet50",
+  "duracion_min": 3.1
+}
