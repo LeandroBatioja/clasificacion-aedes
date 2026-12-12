@@ -1,0 +1,76 @@
+
+======================================================================
+  ANEXO 4 - MITIGACION DEL ATAJO POR PLATAFORMA
+======================================================================
+  Anexo 4: e067d56966182a9a703b02d46909da7aae7525870d36f158bf01418bb5f7123c (coincide)
+  Prueba: 589   I-al: 286   I-ae2: 238
+  Corridas medianas originales:   EfficientNet-B0 46, MobileNetV3-Large 43, ResNet50 44, ViT-S/16 46
+  Corridas medianas balanceadas:  EfficientNet-B0 45, MobileNetV3-Large 44, ResNet50 46, ViT-S/16 42
+
+======================================================================
+  1. PREDICCIONES DE LOS MODELOS BALANCEADOS (20 modelos)
+======================================================================
+  EfficientNet-B0    semilla 42: prueba 0.713  sens I-al 0.503  (33 s)
+  EfficientNet-B0    semilla 43: prueba 0.739  sens I-al 0.619  (24 s)
+  EfficientNet-B0    semilla 44: prueba 0.696  sens I-al 0.605  (24 s)
+  EfficientNet-B0    semilla 45: prueba 0.735  sens I-al 0.549  (24 s)
+  EfficientNet-B0    semilla 46: prueba 0.739  sens I-al 0.682  (24 s)
+  MobileNetV3-Large  semilla 42: prueba 0.711  sens I-al 0.671  (17 s)
+  MobileNetV3-Large  semilla 43: prueba 0.706  sens I-al 0.633  (17 s)
+  MobileNetV3-Large  semilla 44: prueba 0.699  sens I-al 0.717  (17 s)
+  MobileNetV3-Large  semilla 45: prueba 0.720  sens I-al 0.685  (17 s)
+  MobileNetV3-Large  semilla 46: prueba 0.750  sens I-al 0.717  (17 s)
+  ResNet50           semilla 42: prueba 0.739  sens I-al 0.696  (61 s)
+  ResNet50           semilla 43: prueba 0.764  sens I-al 0.745  (61 s)
+  ResNet50           semilla 44: prueba 0.774  sens I-al 0.622  (61 s)
+  ResNet50           semilla 45: prueba 0.730  sens I-al 0.619  (59 s)
+  ResNet50           semilla 46: prueba 0.715  sens I-al 0.678  (60 s)
+  ViT-S/16           semilla 42: prueba 0.762  sens I-al 0.696  (49 s)
+  ViT-S/16           semilla 43: prueba 0.801  sens I-al 0.766  (48 s)
+  ViT-S/16           semilla 44: prueba 0.722  sens I-al 0.608  (49 s)
+  ViT-S/16           semilla 45: prueba 0.769  sens I-al 0.710  (49 s)
+  ViT-S/16           semilla 46: prueba 0.762  sens I-al 0.706  (48 s)
+
+======================================================================
+  2. BRECHA DE PLATAFORMA: ORIGINAL (O) FRENTE A BALANCEADO (B)
+======================================================================
+  Arquitectura          Δ_plat O  Δ_plat B                 R (IC 95 %)  sens I-al O  sens I-al B                ΔI (IC 95 %)
+  EfficientNet-B0          0.445    -0.010    +0.455  [+0.319, +0.594]        0.297        0.549    +0.252  [+0.175, +0.325]
+  MobileNetV3-Large        0.410    -0.016    +0.426  [+0.310, +0.541]        0.374        0.717    +0.343  [+0.276, +0.409]
+  ResNet50                 0.454    -0.133    +0.588  [+0.483, +0.700]        0.402        0.678    +0.276  [+0.206, +0.343]
+  ViT-S/16                 0.440    -0.079    +0.519  [+0.410, +0.633]        0.374        0.696    +0.322  [+0.248, +0.392]
+
+  Criterios (anexo 4, 4):
+    EfficientNet-B0      MITIGACION EFECTIVA; atajo residual: no; costo en rendimiento: SI
+    MobileNetV3-Large    SESGO DESPLAZADO (sin mejora del macro F1 en iNaturalist independiente); atajo residual: no; costo en rendimiento: SI
+    ResNet50             MITIGACION EFECTIVA; atajo residual: no; costo en rendimiento: SI
+    ViT-S/16             MITIGACION EFECTIVA; atajo residual: no; costo en rendimiento: SI
+
+======================================================================
+  3. METRICAS POR PLATAFORMA (corrida mediana)
+======================================================================
+  Arquitectura             F1 lab    M-al    M-ae    I-ae    I-al   I-ae2  F1 prueba  F1 iNat ind.
+  EfficientNet-B0       O   0.902   0.743   0.500   0.806   0.297   0.836      0.825         0.519
+                        B   0.842   0.539   0.500   0.781   0.549   0.769      0.733         0.648
+  MobileNetV3-Large     O   0.850   0.784   0.750   0.769   0.374   0.849      0.808         0.576
+                        B   0.824   0.701   0.750   0.494   0.717   0.513      0.696         0.614
+  ResNet50              O   0.842   0.856   0.750   0.731   0.402   0.840      0.815         0.590
+                        B   0.861   0.545   0.375   0.675   0.678   0.719      0.715         0.696
+  ViT-S/16              O   0.898   0.814   0.750   0.831   0.374   0.824      0.854         0.566
+                        B   0.901   0.617   0.750   0.694   0.696   0.702      0.762         0.697
+
+  Diferencias B - O (IC 95 %): macro F1 prueba / control / iNaturalist independiente
+  EfficientNet-B0     -0.093 [-0.139, -0.041]   -0.060 [-0.127, +0.000]   +0.129 [+0.076, +0.182]
+  MobileNetV3-Large   -0.112 [-0.165, -0.060]   -0.026 [-0.115, +0.057]   +0.039 [-0.012, +0.091]
+  ResNet50            -0.100 [-0.146, -0.054]   +0.019 [-0.049, +0.088]   +0.106 [+0.054, +0.157]
+  ViT-S/16            -0.092 [-0.128, -0.057]   +0.004 [-0.029, +0.035]   +0.132 [+0.082, +0.183]
+
+======================================================================
+  4. CINCO CORRIDAS (media ± DE, descriptivo)
+======================================================================
+  EfficientNet-B0     delta_plat: O 0.468 ± 0.029 / B -0.050 ± 0.044   sens_Ial: O 0.337 ± 0.066 / B 0.592 ± 0.068   f1_indep: O 0.543 ± 0.036 / B 0.652 ± 0.015
+  MobileNetV3-Large   delta_plat: O 0.453 ± 0.058 / B -0.050 ± 0.036   sens_Ial: O 0.326 ± 0.094 / B 0.685 ± 0.035   f1_indep: O 0.535 ± 0.055 / B 0.654 ± 0.023
+  ResNet50            delta_plat: O 0.453 ± 0.060 / B -0.046 ± 0.059   sens_Ial: O 0.357 ± 0.066 / B 0.672 ± 0.053   f1_indep: O 0.562 ± 0.034 / B 0.689 ± 0.009
+  ViT-S/16            delta_plat: O 0.446 ± 0.048 / B -0.102 ± 0.060   sens_Ial: O 0.369 ± 0.055 / B 0.697 ± 0.057   f1_indep: O 0.564 ± 0.036 / B 0.723 ± 0.020
+
+  Resultados: fase7/mitigacion/mitigacion.json

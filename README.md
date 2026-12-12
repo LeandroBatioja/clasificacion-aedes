@@ -53,12 +53,34 @@ tras la depuración y la revisión visual quedaron 238 (I-ae2), ajenas al entren
 | ResNet50 | 0,840 | 0,817 | +0,023 [-0,11; +0,32] | -0,109 [-0,19; -0,03] | 0,598 | 0,590 |
 | ViT-S/16 | 0,824 | 0,803 | +0,021 [-0,12; +0,31] | +0,008 [-0,07; +0,08] | 0,626 | 0,566 |
 
-**Resultado:** sin evidencia de efecto de país (los IC de Δ país incluyen el cero en las cuatro arquitecturas, aunque con
-solo 19 observaciones de Ecuador llegan hasta +0,35) y sin ventaja de la prueba por compartir descarga con el
-entrenamiento. En el subconjunto de iNaturalist ajeno al entrenamiento (I-ae2 + *albopictus*), las cuatro arquitecturas
-clasifican como *aegypti* más de la mitad de las fotografías de ambas especies: el atajo por plataforma se confirma con
-datos independientes, y el acierto en los *aegypti* de Ecuador corresponde a la plataforma, no a una generalización al
-país. Detalle en la Entrada 022 de la bitácora y en `fase6/anexo3/`.
+**Resultado:** sin ventaja de la prueba por compartir descarga con el entrenamiento. En el subconjunto de iNaturalist
+ajeno al entrenamiento (I-ae2 + *albopictus*), las cuatro arquitecturas clasifican como *aegypti* más de la mitad de las
+fotografías de ambas especies: el atajo por plataforma se confirma con datos independientes. La comparación con Ecuador
+(Δ país) no es concluyente: con solo 19 observaciones, los IC incluyen el cero pero llegan hasta +0,35, por lo que se
+trata como limitación; validar con fotografías de campo propias tomadas en Esmeraldas queda como trabajo futuro.
+Detalle en la Entrada 022 de la bitácora y en `fase6/anexo3/`.
+
+## Anexo 4: mitigación con plataformas balanceadas
+
+Para comprobar si el atajo depende de la composición del entrenamiento, se registró en Zenodo (doi:10.5281/zenodo.25078342), antes de
+descargar y entrenar, un reentrenamiento con las plataformas balanceadas: se añadieron 904 *albopictus* nuevos de
+iNaturalist (744 a entrenamiento y 160 a validación, sin observaciones ni observadores de las pruebas anteriores) y los
+*albopictus* de Mosquito Alert se redujeron a 37 y 8, el número de *aegypti* de esa plataforma (no hay más). El
+entrenamiento conserva su tamaño (1.368 / 1.370), la prueba no cambia y se repiten las cinco semillas.
+
+| Arquitectura | Reducción de la brecha R (IC 95 %) | Sens. *albopictus* iNaturalist (286) | Macro F1 iNaturalist independiente (524) | Macro F1 prueba (589) | Macro F1 control (254) | Criterio |
+|---|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,455 [0,32; 0,59] | 0,297 → 0,549 | 0,519 → 0,648 | 0,825 → 0,733 | 0,902 → 0,842 | Mitigación efectiva |
+| MobileNetV3-Large | 0,426 [0,31; 0,54] | 0,374 → 0,717 | 0,576 → 0,614 | 0,808 → 0,696 | 0,850 → 0,824 | Sesgo desplazado |
+| ResNet50 | 0,588 [0,48; 0,70] | 0,402 → 0,678 | 0,590 → 0,696 | 0,815 → 0,715 | 0,842 → 0,861 | Mitigación efectiva |
+| ViT-S/16 | 0,519 [0,41; 0,63] | 0,374 → 0,696 | 0,566 → 0,697 | 0,854 → 0,762 | 0,898 → 0,901 | Mitigación efectiva |
+
+**Resultado:** la brecha de plataforma desaparece en las cuatro arquitecturas y ninguna cumple ya el criterio de atajo.
+El macro F1 en las fotografías de iNaturalist ajenas al entrenamiento sube a 0,61–0,70 (mitigación efectiva en
+EfficientNet-B0, ResNet50 y ViT-S/16; en MobileNetV3-Large el error se desplaza hacia *aegypti*). El costo es una caída
+de 0,09 a 0,11 en el macro F1 de la prueba interna, concentrada en la parte de campo (Mosquito Alert queda con solo 37
+fotografías por especie), sin cambio significativo en el control de laboratorio. Detalle en la Entrada 024 de la
+bitácora y en `fase7/mitigacion/`.
 
 ## Contenido
 
@@ -71,6 +93,7 @@ país. Detalle en la Entrada 022 de la bitácora y en `fase6/anexo3/`.
 | `fase6/` | `evaluar.py` y resultados de la evaluación: métricas, pruebas estadísticas, Grad-CAM, conjunto ecuatoriano, eficiencia y figuras |
 | `fase6/tutor/` | `evaluar_tutor.py` y resultados del Anexo 2: prueba de plataforma, oclusión y enmascarado; lista de *albopictus* de iNaturalist (`inat_albopictus/conjunto_I-al.csv`) con autor y licencia |
 | `fase6/anexo3/` | `evaluar_anexo3.py` y resultados del Anexo 3: plataforma frente a país; lista de *aegypti* nuevos de iNaturalist (`inat_aegypti/conjunto_I-ae2.csv`) con autor y licencia |
+| `fase7/` | `construir_particion_balanceada.py`, `evaluar_mitigacion.py` y resultados del Anexo 4 (`mitigacion/`): partición balanceada, resumen de las 20 corridas, predicciones y `mitigacion.json`; lista de *albopictus* nuevos de iNaturalist (`mitigacion/inat_albopictus/conjunto_I-alM.csv`) con autor y licencia |
 | `bitacora_experimentos.md` | Registro cronológico de todas las decisiones, incidencias y resultados |
 
 ## Protocolos registrados antes de evaluar
@@ -81,10 +104,11 @@ país. Detalle en la Entrada 022 de la bitácora y en `fase6/anexo3/`.
 | `fase2/protocolo_evaluacion_anexo_fase6.md` (v1.0, antes de evaluar) | `e1695322fcc6b7868fb6f00145b4eb2d19fb8c2f48d443151569ac394709ebfe` |
 | `fase2/protocolo_evaluacion_anexo2.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.24766141, antes de las pruebas adicionales) | `c1c81e9496b7b6659161845525001abd9e10fa82480e13a2037fd5471bac1ed5` |
 | `fase2/protocolo_evaluacion_anexo3.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.24991890, antes de descargar y ejecutar) | `47c8720161284dfe322e8b84e98d1202ba4b41f05899f71c1e43a0de1299644d` |
+| `fase2/protocolo_evaluacion_anexo4.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.25078342, antes de descargar y entrenar) | `e067d56966182a9a703b02d46909da7aae7525870d36f158bf01418bb5f7123c` |
 
 Comprobación: `sha256sum fase2/protocolo_evaluacion*.md`
 
-Los Anexos 2 y 3 tienen fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
+Los Anexos 2, 3 y 4 tienen fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
 la huella SHA-256 prueba que no cambiaron, pero no la fecha en que se escribieron (limitación declarada en la bitácora).
 
 ## Qué no incluye este repositorio
@@ -119,6 +143,9 @@ Orden de ejecución (detalle y parámetros en la bitácora):
 7. `fase3/preparar_inat_albopictus.py` (descarga y depuración de los *albopictus* de iNaturalist) → `fase6/evaluar_tutor.py`
 8. `fase3/preparar_inat_aegypti.py` (descarga y depuración de los *aegypti* nuevos de iNaturalist; `--aplicar` tras la
    revisión visual) → `fase6/evaluar_anexo3.py`
+9. `fase3/preparar_inat_mitigacion.py` (y `--aplicar`) → `fase7/construir_particion_balanceada.py` →
+   `fase4/entrenar.py --modo definitiva --particion fase7/mitigacion/particion --cache fase7/mitigacion/cache_512
+   --salida fase7/mitigacion/definitivas` → `fase7/evaluar_mitigacion.py`
 
 Todas las selecciones aleatorias usan la semilla 42; las corridas definitivas, las semillas 42 a 46.
 

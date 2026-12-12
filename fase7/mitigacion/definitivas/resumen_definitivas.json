@@ -1,0 +1,487 @@
+{
+  "entorno": {
+    "python": "3.11.13",
+    "torch": "2.4.1+cpu",
+    "timm": "1.0.9",
+    "scikit-learn": "1.5.2",
+    "grad-cam": "instalado",
+    "hilos": 6,
+    "cpu": "x86_64"
+  },
+  "semillas": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "corridas": {
+    "efficientnet_b0": {
+      "42": {
+        "inicio": "2026-12-11 00:26:30",
+        "fin": "2026-12-11 01:13:21",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 42,
+        "epocas_ejecutadas": 12,
+        "mejor_epoca": 7,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.8034,
+        "exactitud_val": 0.8037,
+        "horas": 0.781,
+        "segundos_entrenamiento": 2668.4,
+        "ms_inferencia_por_imagen": 19.97,
+        "ram_pico_proceso_mb": 1666,
+        "tamano_modelo_mb": 15.57,
+        "parametros": {
+          "total": 4010110,
+          "entrenables": 3158302
+        }
+      },
+      "43": {
+        "inicio": "2026-12-11 01:13:21",
+        "fin": "2026-12-11 02:08:56",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 43,
+        "epocas_ejecutadas": 14,
+        "mejor_epoca": 9,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7969,
+        "exactitud_val": 0.797,
+        "horas": 0.926,
+        "segundos_entrenamiento": 3166.9,
+        "ms_inferencia_por_imagen": 19.97,
+        "ram_pico_proceso_mb": 1676,
+        "tamano_modelo_mb": 15.57,
+        "parametros": {
+          "total": 4010110,
+          "entrenables": 3158302
+        }
+      },
+      "44": {
+        "inicio": "2026-12-11 02:08:56",
+        "fin": "2026-12-11 03:00:02",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 44,
+        "epocas_ejecutadas": 13,
+        "mejor_epoca": 8,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.8088,
+        "exactitud_val": 0.8088,
+        "horas": 0.852,
+        "segundos_entrenamiento": 2911.9,
+        "ms_inferencia_por_imagen": 19.8,
+        "ram_pico_proceso_mb": 1677,
+        "tamano_modelo_mb": 15.57,
+        "parametros": {
+          "total": 4010110,
+          "entrenables": 3158302
+        }
+      },
+      "45": {
+        "inicio": "2026-12-11 03:00:02",
+        "fin": "2026-12-11 03:58:17",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 45,
+        "epocas_ejecutadas": 15,
+        "mejor_epoca": 12,
+        "detencion_temprana": false,
+        "macro_f1_val": 0.8016,
+        "exactitud_val": 0.802,
+        "horas": 0.971,
+        "segundos_entrenamiento": 3318.7,
+        "ms_inferencia_por_imagen": 19.8,
+        "ram_pico_proceso_mb": 1677,
+        "tamano_modelo_mb": 15.57,
+        "parametros": {
+          "total": 4010110,
+          "entrenables": 3158302
+        }
+      },
+      "46": {
+        "inicio": "2026-12-11 03:58:17",
+        "fin": "2026-12-11 04:45:00",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 46,
+        "epocas_ejecutadas": 12,
+        "mejor_epoca": 7,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7966,
+        "exactitud_val": 0.797,
+        "horas": 0.779,
+        "segundos_entrenamiento": 2662.5,
+        "ms_inferencia_por_imagen": 19.63,
+        "ram_pico_proceso_mb": 1683,
+        "tamano_modelo_mb": 15.57,
+        "parametros": {
+          "total": 4010110,
+          "entrenables": 3158302
+        }
+      }
+    },
+    "mobilenetv3_large_100": {
+      "42": {
+        "inicio": "2026-12-11 04:45:00",
+        "fin": "2026-12-11 05:04:20",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 42,
+        "epocas_ejecutadas": 8,
+        "mejor_epoca": 3,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7571,
+        "exactitud_val": 0.758,
+        "horas": 0.322,
+        "segundos_entrenamiento": 1098.8,
+        "ms_inferencia_por_imagen": 12.69,
+        "ram_pico_proceso_mb": 1683,
+        "tamano_modelo_mb": 16.23,
+        "parametros": {
+          "total": 4204594,
+          "entrenables": 3412106
+        }
+      },
+      "43": {
+        "inicio": "2026-12-11 05:04:20",
+        "fin": "2026-12-11 05:38:01",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 43,
+        "epocas_ejecutadas": 14,
+        "mejor_epoca": 9,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7798,
+        "exactitud_val": 0.78,
+        "horas": 0.561,
+        "segundos_entrenamiento": 1916.2,
+        "ms_inferencia_por_imagen": 12.69,
+        "ram_pico_proceso_mb": 1683,
+        "tamano_modelo_mb": 16.23,
+        "parametros": {
+          "total": 4204594,
+          "entrenables": 3412106
+        }
+      },
+      "44": {
+        "inicio": "2026-12-11 05:38:01",
+        "fin": "2026-12-11 05:54:49",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 44,
+        "epocas_ejecutadas": 7,
+        "mejor_epoca": 2,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7801,
+        "exactitud_val": 0.7834,
+        "horas": 0.28,
+        "segundos_entrenamiento": 955.1,
+        "ms_inferencia_por_imagen": 12.52,
+        "ram_pico_proceso_mb": 1683,
+        "tamano_modelo_mb": 16.23,
+        "parametros": {
+          "total": 4204594,
+          "entrenables": 3412106
+        }
+      },
+      "45": {
+        "inicio": "2026-12-11 05:54:49",
+        "fin": "2026-12-11 06:16:21",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 45,
+        "epocas_ejecutadas": 9,
+        "mejor_epoca": 4,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7976,
+        "exactitud_val": 0.7986,
+        "horas": 0.359,
+        "segundos_entrenamiento": 1224.7,
+        "ms_inferencia_por_imagen": 12.69,
+        "ram_pico_proceso_mb": 1683,
+        "tamano_modelo_mb": 16.23,
+        "parametros": {
+          "total": 4204594,
+          "entrenables": 3412106
+        }
+      },
+      "46": {
+        "inicio": "2026-12-11 06:16:21",
+        "fin": "2026-12-11 06:32:59",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 46,
+        "epocas_ejecutadas": 7,
+        "mejor_epoca": 2,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7852,
+        "exactitud_val": 0.7868,
+        "horas": 0.277,
+        "segundos_entrenamiento": 945.7,
+        "ms_inferencia_por_imagen": 12.52,
+        "ram_pico_proceso_mb": 1683,
+        "tamano_modelo_mb": 16.23,
+        "parametros": {
+          "total": 4204594,
+          "entrenables": 3412106
+        }
+      }
+    },
+    "resnet50": {
+      "42": {
+        "inicio": "2026-12-11 06:32:59",
+        "fin": "2026-12-11 08:06:51",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 42,
+        "epocas_ejecutadas": 10,
+        "mejor_epoca": 5,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7962,
+        "exactitud_val": 0.797,
+        "horas": 1.564,
+        "segundos_entrenamiento": 5326.0,
+        "ms_inferencia_por_imagen": 50.42,
+        "ram_pico_proceso_mb": 1820,
+        "tamano_modelo_mb": 89.99,
+        "parametros": {
+          "total": 23512130,
+          "entrenables": 14968834
+        }
+      },
+      "43": {
+        "inicio": "2026-12-11 08:06:51",
+        "fin": "2026-12-11 10:29:05",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 43,
+        "epocas_ejecutadas": 15,
+        "mejor_epoca": 12,
+        "detencion_temprana": false,
+        "macro_f1_val": 0.7859,
+        "exactitud_val": 0.7868,
+        "horas": 2.371,
+        "segundos_entrenamiento": 8074.2,
+        "ms_inferencia_por_imagen": 51.1,
+        "ram_pico_proceso_mb": 1820,
+        "tamano_modelo_mb": 89.99,
+        "parametros": {
+          "total": 23512130,
+          "entrenables": 14968834
+        }
+      },
+      "44": {
+        "inicio": "2026-12-11 10:29:05",
+        "fin": "2026-12-11 12:13:13",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 44,
+        "epocas_ejecutadas": 11,
+        "mejor_epoca": 6,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7834,
+        "exactitud_val": 0.7834,
+        "horas": 1.736,
+        "segundos_entrenamiento": 5909.5,
+        "ms_inferencia_por_imagen": 51.44,
+        "ram_pico_proceso_mb": 1820,
+        "tamano_modelo_mb": 89.99,
+        "parametros": {
+          "total": 23512130,
+          "entrenables": 14968834
+        }
+      },
+      "45": {
+        "inicio": "2026-12-11 12:13:13",
+        "fin": "2026-12-11 14:37:06",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 45,
+        "epocas_ejecutadas": 15,
+        "mejor_epoca": 10,
+        "detencion_temprana": false,
+        "macro_f1_val": 0.7936,
+        "exactitud_val": 0.7936,
+        "horas": 2.398,
+        "segundos_entrenamiento": 8165.2,
+        "ms_inferencia_por_imagen": 51.44,
+        "ram_pico_proceso_mb": 1820,
+        "tamano_modelo_mb": 89.99,
+        "parametros": {
+          "total": 23512130,
+          "entrenables": 14968834
+        }
+      },
+      "46": {
+        "inicio": "2026-12-11 14:37:06",
+        "fin": "2026-12-11 16:12:04",
+        "lr": 0.001,
+        "batch": 16,
+        "semilla": 46,
+        "epocas_ejecutadas": 10,
+        "mejor_epoca": 5,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.7883,
+        "exactitud_val": 0.7885,
+        "horas": 1.583,
+        "segundos_entrenamiento": 5390.6,
+        "ms_inferencia_por_imagen": 51.61,
+        "ram_pico_proceso_mb": 1839,
+        "tamano_modelo_mb": 89.99,
+        "parametros": {
+          "total": 23512130,
+          "entrenables": 14968834
+        }
+      }
+    },
+    "vit_small_patch16_224": {
+      "42": {
+        "inicio": "2026-12-11 16:12:04",
+        "fin": "2026-12-11 17:53:39",
+        "lr": 0.0001,
+        "batch": 16,
+        "semilla": 42,
+        "epocas_ejecutadas": 12,
+        "mejor_epoca": 7,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.8255,
+        "exactitud_val": 0.8257,
+        "horas": 1.693,
+        "segundos_entrenamiento": 5806.6,
+        "ms_inferencia_por_imagen": 38.41,
+        "ram_pico_proceso_mb": 1839,
+        "tamano_modelo_mb": 82.7,
+        "parametros": {
+          "total": 21666434,
+          "entrenables": 5324930
+        }
+      },
+      "43": {
+        "inicio": "2026-12-11 17:53:39",
+        "fin": "2026-12-11 19:52:25",
+        "lr": 0.0001,
+        "batch": 16,
+        "semilla": 43,
+        "epocas_ejecutadas": 14,
+        "mejor_epoca": 9,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.8352,
+        "exactitud_val": 0.8359,
+        "horas": 1.98,
+        "segundos_entrenamiento": 6793.6,
+        "ms_inferencia_por_imagen": 39.76,
+        "ram_pico_proceso_mb": 1839,
+        "tamano_modelo_mb": 82.7,
+        "parametros": {
+          "total": 21666434,
+          "entrenables": 5324930
+        }
+      },
+      "44": {
+        "inicio": "2026-12-11 19:52:25",
+        "fin": "2026-12-11 21:08:35",
+        "lr": 0.0001,
+        "batch": 16,
+        "semilla": 44,
+        "epocas_ejecutadas": 9,
+        "mejor_epoca": 4,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.8206,
+        "exactitud_val": 0.8206,
+        "horas": 1.269,
+        "segundos_entrenamiento": 4351.3,
+        "ms_inferencia_por_imagen": 40.78,
+        "ram_pico_proceso_mb": 1839,
+        "tamano_modelo_mb": 82.7,
+        "parametros": {
+          "total": 21666434,
+          "entrenables": 5324930
+        }
+      },
+      "45": {
+        "inicio": "2026-12-11 21:08:35",
+        "fin": "2026-12-11 22:17:13",
+        "lr": 0.0001,
+        "batch": 16,
+        "semilla": 45,
+        "epocas_ejecutadas": 8,
+        "mejor_epoca": 3,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.8188,
+        "exactitud_val": 0.819,
+        "horas": 1.144,
+        "segundos_entrenamiento": 3930.1,
+        "ms_inferencia_por_imagen": 40.95,
+        "ram_pico_proceso_mb": 1839,
+        "tamano_modelo_mb": 82.7,
+        "parametros": {
+          "total": 21666434,
+          "entrenables": 5324930
+        }
+      },
+      "46": {
+        "inicio": "2026-12-11 22:17:13",
+        "fin": "2026-12-11 23:33:54",
+        "lr": 0.0001,
+        "batch": 16,
+        "semilla": 46,
+        "epocas_ejecutadas": 9,
+        "mejor_epoca": 4,
+        "detencion_temprana": true,
+        "macro_f1_val": 0.829,
+        "exactitud_val": 0.8291,
+        "horas": 1.278,
+        "segundos_entrenamiento": 4378.9,
+        "ms_inferencia_por_imagen": 42.3,
+        "ram_pico_proceso_mb": 1839,
+        "tamano_modelo_mb": 82.7,
+        "parametros": {
+          "total": 21666434,
+          "entrenables": 5324930
+        }
+      }
+    }
+  },
+  "fecha": "2026-12-11 23:33:54",
+  "estadisticos": {
+    "efficientnet_b0": {
+      "corridas": 5,
+      "media_macro_f1_val": 0.8015,
+      "de_macro_f1_val": 0.0051,
+      "min": 0.7966,
+      "max": 0.8088,
+      "semilla_corrida_mediana": 45,
+      "horas_totales": 4.31
+    },
+    "mobilenetv3_large_100": {
+      "corridas": 5,
+      "media_macro_f1_val": 0.78,
+      "de_macro_f1_val": 0.0147,
+      "min": 0.7571,
+      "max": 0.7976,
+      "semilla_corrida_mediana": 44,
+      "horas_totales": 1.8
+    },
+    "resnet50": {
+      "corridas": 5,
+      "media_macro_f1_val": 0.7895,
+      "de_macro_f1_val": 0.0053,
+      "min": 0.7834,
+      "max": 0.7962,
+      "semilla_corrida_mediana": 46,
+      "horas_totales": 9.65
+    },
+    "vit_small_patch16_224": {
+      "corridas": 5,
+      "media_macro_f1_val": 0.8258,
+      "de_macro_f1_val": 0.0066,
+      "min": 0.8188,
+      "max": 0.8352,
+      "semilla_corrida_mediana": 42,
+      "horas_totales": 7.36
+    }
+  }
+}

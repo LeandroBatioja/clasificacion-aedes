@@ -31,7 +31,7 @@ Cada actividad relevante se registra como una entrada con fecha. El propósito e
 | F4 | Prueba piloto | S11 | Completada | 2026-11-16 |
 | F5 | Implementación y entrenamiento | S12–S16 | Completada | 2026-11-22 |
 | F6 | Pruebas y recolección de datos | S17–S18 | Completada | 2026-11-25 |
-| F7 | Análisis, recomendaciones y redacción | S19–S22 | En curso: Anexos 2 y 3 completados (atajo por plataforma confirmado con datos independientes; sin evidencia de efecto de país); artículo en la plantilla de JCS&T, pendiente de revisión del tutor | |
+| F7 | Análisis, recomendaciones y redacción | S19–S22 | En curso: Anexos 2, 3 y 4 completados (atajo por plataforma confirmado con datos independientes y mitigado con plataformas balanceadas); artículo en la plantilla de JCS&T, pendiente de revisión del tutor | |
 
 ---
 
@@ -1751,6 +1751,106 @@ Jerarquía sobre este subconjunto: macro F1 empatado entre ResNet50 (0,5904) y M
 
 ---
 
+## Entrada 023 — Observaciones del tutor del 10/12/2026 y Anexo 4: mitigación (registro previo)
+
+**Fecha:** 2026-12-10
+**Protocolo:** `fase2/protocolo_evaluacion_anexo4.md` v1.0, SHA-256 `e067d56966182a9a703b02d46909da7aae7525870d36f158bf01418bb5f7123c`. **Depósito:** Zenodo, doi:[10.5281/zenodo.25078342](https://doi.org/10.5281/zenodo.25078342) (10/12/2026), antes de descargar I-alM y de entrenar.
+**Scripts:** `fase3/preparar_inat_mitigacion.py`, `fase7/construir_particion_balanceada.py` y `fase7/evaluar_mitigacion.py` (verifican la huella del anexo; probados de punta a punta con datos simulados, incluida una corrida corta de `fase4/entrenar.py --modo definitiva` sobre la partición balanceada. La prueba simulada mostró que un modelo que llama *albopictus* a todo cumpliría R y ΔI; por eso, antes del depósito, se añadió al criterio de mitigación efectiva la mejora del macro F1 en el subconjunto iNaturalist independiente)
+
+**Observaciones del tutor y respuesta.**
+
+| Observación | Respuesta |
+|---|---|
+| 1. Tabla de fotos de cada especie por plataforma en entrenamiento, validación y prueba, en Métodos | Ya incorporada como Tabla 2 en Métodos 2.1 (Entrada 020); el tutor aún no había recibido esa versión del artículo |
+| 2. Prueba de mitigación: reentrenar con las plataformas balanceadas (*albopictus* de iNaturalist y, si hay suficientes, *aegypti* de Mosquito Alert) y ver si baja la brecha, con el criterio en Zenodo antes de correr | Anexo 4. *Ae. aegypti* de Mosquito Alert: no hay suficientes (73 en el repositorio, 53 útiles, todas ya en el conjunto: 37/8/8). El balance se obtiene añadiendo *Ae. albopictus* nuevos de iNaturalist y reduciendo los *Ae. albopictus* de Mosquito Alert al número de *Ae. aegypti* de esa plataforma |
+| 3. Métricas separadas por plataforma en la tabla principal | Tabla 3 reorganizada: global, laboratorio, Mosquito Alert, iNaturalist y los *albopictus* de iNaturalist externos (I-al). En una plataforma con una sola especie se informa la sensibilidad de cada especie, no el macro F1 |
+| 4. Ecuador (19 observaciones) como limitación y trabajo futuro (fotos de campo propias en Esmeraldas); reescribir título, resumen, discusión y conclusiones alrededor del *shortcut learning* | Se retira la sección 3.6 y la medida Δ_país del artículo; los 238 *aegypti* nuevos se mantienen como confirmación del atajo y comprobación de la descarga. Nuevo título y textos reescritos (ver abajo) |
+
+**Decisiones del autor (10/12/2026).**
+- Diseño del balance: 50/50 por plataforma con el mismo tamaño de entrenamiento (iNaturalist 744/744; Mosquito Alert 37/37).
+- Corridas: cuatro arquitecturas × cinco semillas (≈21 h de CPU, como la Fase 5).
+- Título: "Shortcut Learning in Deep Learning Classification of the Dengue Vectors *Aedes aegypti* and *Aedes albopictus* from Public Image Repositories".
+
+**Diseño del Anexo 4.**
+- I-alM: *Ae. albopictus* de iNaturalist fuera de Ecuador, con los criterios de I-al; antes del sorteo se excluyen las observaciones de I-al y todo observador de I-al o de I-ae2. 1.100 observaciones en orden aleatorio (semilla 42), ampliables en bloques de 200 si tras la revisión quedan menos de 904.
+- Partición balanceada: prueba sin cambios (589); laboratorio, iNaturalist *aegypti* y Mosquito Alert *aegypti* sin cambios; Mosquito Alert *albopictus* submuestreado por reportes completos a 37 (entrenamiento) y 8 (validación); primeras 744 de I-alM a entrenamiento y 160 a validación. Entrenamiento: 1.368 *aegypti* y 1.370 *albopictus*.
+- Entrenamiento idéntico a la Fase 5 (misma configuración, sin nueva búsqueda), semillas 42 a 46; corrida mediana por macro F1 de validación.
+- Medidas: Δ_plat = sens(M-al) − sens(I-al); R = Δ_plat(original) − Δ_plat(balanceado); ΔI = cambio de sens(I-al); subconjunto iNaturalist independiente (I-ae2 + I-al); costo en macro F1 de la prueba y del control; métricas por plataforma. *Bootstrap* pareado, 2.000 réplicas, semilla 42.
+- Criterios: mitigación efectiva si R ≥ 0,10 con IC sin 0, ΔI > 0 con IC sin 0 y sube el macro F1 del subconjunto iNaturalist independiente (IC sin 0); sesgo desplazado si se cumplen las dos primeras sin la tercera; brecha reducida sin mejora en iNaturalist si solo se cumple la primera; atajo residual si la tasa de predicción de *aegypti* supera 0,50 en I-al e I-ae2; costo si el macro F1 de la prueba o del control baja ≥ 0,05 con IC sin 0.
+
+**Artículo** (`articulo.tex` y `Batioja_articulo_JCST_word.docx`, 12 páginas):
+- Título nuevo (inglés y español) centrado en el *shortcut learning*.
+- Abstract y Resumen reescritos alrededor del atajo; queda un marcador para el resultado de la mitigación.
+- Introducción: el aporte (i) incluye la prueba de mitigación.
+- Métodos 2.3: cinco documentos de evaluación (tres anexos en Zenodo); el párrafo "Plataforma frente a país" pasa a "*Ae. aegypti* nuevos de iNaturalist" (sin Δ_país); nuevo párrafo "Prueba de mitigación" con la Ec. (4).
+- Resultados: Tabla 3 por plataforma; Tablas 4 y 5 anteriores fusionadas en una tabla de plataforma; tabla de control sin las columnas repetidas; nueva sección 3.3 de mitigación (pendiente); se retira la sección de Ecuador.
+- Discusión: sin la frase de Ecuador; marcador para el párrafo de mitigación; Limitaciones: Ecuador como validación insuficiente (71 imágenes, 19 observaciones, IC hasta 0,35) y Mosquito Alert con solo 37 por especie en la mitigación.
+- Conclusiones reescritas: atajo como hallazgo principal, desglose por plataforma, marcador para la mitigación; trabajo futuro con fotografías de campo propias en Esmeraldas con identificación entomológica.
+
+---
+
+## Entrada 024 — Resultados del Anexo 4: mitigación con plataformas balanceadas
+
+**Fecha:** 2026-12-11
+**Protocolo:** `fase2/protocolo_evaluacion_anexo4.md` v1.0 (SHA-256 `e067d569…7123c`; Zenodo doi:10.5281/zenodo.25078342), verificado por los tres scripts
+**Comandos:** `python -u fase3/preparar_inat_mitigacion.py --repos ~/Imágenes/TESIS/DATASETS` (y con `--aplicar`); `python -u fase7/construir_particion_balanceada.py`; `nohup systemd-inhibit … python -u fase4/entrenar.py --modo definitiva --particion fase7/mitigacion/particion --cache fase7/mitigacion/cache_512 --salida fase7/mitigacion/definitivas`; `python fase7/evaluar_mitigacion.py --solo-verificar` y `python -u fase7/evaluar_mitigacion.py`
+**Salidas:** `fase7/log_preparar_I-alM.txt`, `fase7/mitigacion/` (`inat_albopictus/`, `particion/`, `cache_512/`, `albopictus_mosquito_alert_retirados.csv`, `reporte_particion_balanceada.json`, `log_particion.txt`, `definitivas/`, `log_entrenamiento.txt`, `predicciones/`, `mitigacion.json`, `log_mitigacion.txt`)
+
+**Parte A — I-alM y partición.**
+
+| Paso | Resultado |
+|---|---|
+| Observaciones consultadas | 9.881 |
+| Excluidas antes del sorteo: observadores de I-al o I-ae2 (496 observadores) / observaciones de I-al / sin ubicación / Ecuador | 1.512 / 300 / 25 / 4 |
+| Elegibles | 8.040 |
+| Seleccionadas (semilla 42, máximo 10 por observador) | 1.100 de 953 observadores; fallos de descarga: 0 |
+| Depuración: E5 / E6 / E2; duplicados MD5; anotación de estadio | 9 / 1 / 1; 0; 0 → 1.089 aceptadas |
+| Revisión visual de estadio (E7) | 31 excluidas → **1.058**; se usan las primeras 904 en orden aleatorio |
+| Mosquito Alert *albopictus* | entrenamiento 780 → 37 (21 reportes); validación 167 → 8 (5 reportes) |
+| Partición balanceada | entrenamiento 1.368 / 1.370; validación 295 / 296; prueba 589 sin cambios; caché: 3.014 enlaces y 904 miniaturas nuevas |
+
+No hizo falta ampliar el bloque de 1.100.
+
+**Parte B — Entrenamiento** (20 corridas; macro F1 de validación balanceada):
+
+| Arquitectura | Media | DE | Mín. | Máx. | Mediana (semilla) | Horas |
+|---|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,8015 | 0,0051 | 0,7966 | 0,8088 | 45 | 4,31 |
+| MobileNetV3-Large | 0,7800 | 0,0147 | 0,7571 | 0,7976 | 44 | 1,80 |
+| ResNet50 | 0,7895 | 0,0053 | 0,7834 | 0,7962 | 46 | 9,65 |
+| ViT-S/16 | 0,8258 | 0,0066 | 0,8188 | 0,8352 | 42 | 7,36 |
+
+Total: 23,1 h de CPU. La validación balanceada no es comparable con la original (cambia su composición).
+
+**Parte C — Original (O) frente a balanceado (B), corrida mediana.** IC por *bootstrap* pareado (2.000 réplicas, semilla 42).
+
+| Arquitectura | Δ_plat O → B | R (IC 95 %) | sens(I-al) O → B; ΔI (IC 95 %) | Macro F1 iNat. indep. O → B; dif. (IC 95 %) | Criterio |
+|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,445 → −0,010 | +0,455 (0,319; 0,594) | 0,297 → 0,549; +0,252 (0,175; 0,325) | 0,519 → 0,648; +0,129 (0,076; 0,182) | Mitigación efectiva |
+| MobileNetV3-Large | 0,410 → −0,016 | +0,426 (0,310; 0,541) | 0,374 → 0,717; +0,343 (0,276; 0,409) | 0,576 → 0,614; +0,039 (−0,012; 0,091) | Sesgo desplazado |
+| ResNet50 | 0,454 → −0,133 | +0,588 (0,483; 0,700) | 0,402 → 0,678; +0,276 (0,206; 0,343) | 0,590 → 0,696; +0,106 (0,054; 0,157) | Mitigación efectiva |
+| ViT-S/16 | 0,440 → −0,079 | +0,519 (0,410; 0,633) | 0,374 → 0,696; +0,322 (0,248; 0,392) | 0,566 → 0,697; +0,132 (0,082; 0,183) | Mitigación efectiva |
+
+Atajo residual: ninguna arquitectura balanceada (predicción de *aegypti* en I-al: 0,451; 0,283; 0,322; 0,304).
+
+**Costo** (dif. B − O del macro F1, IC 95 %): prueba −0,093 (−0,139; −0,041), −0,112 (−0,165; −0,060), −0,100 (−0,146; −0,054), −0,092 (−0,128; −0,057) → **costo en las cuatro**; control −0,060 (−0,127; 0,000), −0,026 (−0,115; 0,057), +0,019 (−0,049; 0,088), +0,004 (−0,029; 0,035) → sin cambio significativo.
+
+**Métricas por plataforma** (O → B): sens(M-al) 0,743 → 0,539; 0,784 → 0,701; 0,856 → 0,545; 0,814 → 0,617. sens(I-ae) 0,806 → 0,781; 0,769 → 0,494; 0,731 → 0,675; 0,831 → 0,694. sens(I-ae2) 0,836 → 0,769; 0,849 → 0,513; 0,840 → 0,719; 0,824 → 0,702. sens(M-ae, 8 imágenes) 4/8 → 4/8; 6/8 → 6/8; 6/8 → 3/8; 6/8 → 6/8.
+
+**Cinco corridas** (media ± DE, O / B): Δ_plat 0,468 ± 0,029 / −0,050 ± 0,044; 0,453 ± 0,058 / −0,050 ± 0,036; 0,453 ± 0,060 / −0,046 ± 0,059; 0,446 ± 0,048 / −0,102 ± 0,060. Macro F1 iNat. indep. 0,543 ± 0,036 / 0,652 ± 0,015; 0,535 ± 0,055 / 0,654 ± 0,023; 0,562 ± 0,034 / 0,689 ± 0,009; 0,564 ± 0,036 / 0,723 ± 0,020.
+
+**Interpretación.**
+1. El atajo depende sobre todo de la composición del entrenamiento: con cada plataforma aportando lo mismo de cada especie, la brecha desaparece (incluso se invierte ligeramente) y el criterio de atajo deja de cumplirse en las cuatro arquitecturas.
+2. La corrección es parcial: el macro F1 en las fotografías de iNaturalist ajenas al entrenamiento sube a 0,61–0,70, lejos del laboratorio; en MobileNetV3-Large el error pasa a *Ae. aegypti*.
+3. La caída en la prueba interna se concentra en la parte de campo; como esa prueba conserva la asociación plataforma-especie del conjunto original, parte de la pérdida corresponde probablemente a la ventaja que daba el atajo. El control de laboratorio no cambia. La parte real del costo se atribuye a que Mosquito Alert queda con solo 37 fotografías por especie.
+4. ViT-S/16 vuelve a ser la mejor en el subconjunto independiente (cinco corridas).
+
+**Artículo** (`articulo.tex` y `Batioja_articulo_JCST_word.docx`, 13 páginas): sección 3.3 con dos párrafos, Tabla 5 (O frente a B) y Figura 4 (sensibilidad por grupo, flechas O → B); Métodos con los números de I-alM; párrafo de discusión sobre la mitigación; conclusiones y trabajo futuro (reunir fotografías de ambas especies en cada plataforma); Abstract (194 palabras) y Resumen (200) con el resultado; referencia al Anexo 4 con su DOI. No quedan marcadores salvo los de autores (ORCID, tutores y CRediT).
+
+**Entrega.** GitHub y OneDrive se actualizan con `preparar_entrega.py` v4 (12/12/2026): protocolo del Anexo 4, scripts de `fase3/` y `fase7/`, resultados de `fase7/mitigacion/` (sin caché, miniaturas ni modelos) y lista de I-alM con autor y licencia; el README incorpora la sección del Anexo 4 y trata la comparación con Ecuador como limitación. El artículo no se sube por ahora.
+
+---
+
 ## Anexo — Inventario de archivos generados
 
 > Todo archivo nuevo o modificado se registra aquí en el momento de su creación.
@@ -1895,6 +1995,15 @@ Jerarquía sobre este subconjunto: macro F1 empatado entre ResNet50 (0,5904) y M
 | 2026-12-08 | F6 | `fase6/log_preparar_I-ae2.txt` | Evidencia | Salida de la construcción de I-ae2 |
 | 2026-12-08 | F6 | `fase6/anexo3/inat_aegypti/` | Datos | Procedencia, exclusiones, revisión visual y lista final de I-ae2 (238) |
 | 2026-12-08 | F6 | `fase6/anexo3/` (`anexo3.json`, `reporte_anexo3.json`, `anexo3_casos.csv`, `log_anexo3.txt`, `predicciones/`) | Datos y evidencia | Resultados del Anexo 3 |
+| 2026-12-10 | F7 | `fase2/protocolo_evaluacion_anexo4.md` (v1.0) | Protocolo | Prueba de mitigación con plataformas balanceadas, registrada antes de descargar y entrenar (Zenodo, doi:10.5281/zenodo.25078342) |
+| 2026-12-10 | F7 | `fase3/preparar_inat_mitigacion.py` | Script | Descarga y depuración de I-alM (Anexo 4) |
+| 2026-12-10 | F7 | `fase7/construir_particion_balanceada.py` | Script | Partición balanceada y caché de 512 px (Anexo 4) |
+| 2026-12-10 | F7 | `fase7/evaluar_mitigacion.py` | Script | Comparación de los modelos balanceados con los originales (Anexo 4) |
+| 2026-12-11 | F7 | `fase7/log_preparar_I-alM.txt` | Evidencia | Salida de la construcción de I-alM |
+| 2026-12-11 | F7 | `fase7/mitigacion/inat_albopictus/` | Datos | Procedencia, exclusiones, revisión visual y lista final de I-alM (1.058) |
+| 2026-12-11 | F7 | `fase7/mitigacion/particion/`, `reporte_particion_balanceada.json`, `albopictus_mosquito_alert_retirados.csv` | Datos | Partición balanceada |
+| 2026-12-11 | F7 | `fase7/mitigacion/definitivas/` | Modelos | 20 corridas con la partición balanceada (`resumen_definitivas.json`) |
+| 2026-12-11 | F7 | `fase7/mitigacion/` (`mitigacion.json`, `log_mitigacion.txt`, `predicciones/`) | Datos y evidencia | Resultados del Anexo 4 |
 | 2026-12-02 | F6 | `fase3/preparar_inat_albopictus.py` | Script | Descarga, depuración y revisión de *Ae. albopictus* de iNaturalist (Anexo 2, A) |
 | 2026-12-02 | F6 | `fase6/evaluar_tutor.py` | Script | Análisis A, B y C del Anexo 2 |
 | 2026-12-02 | F6 | `fase6/tutor/inat_albopictus/` | Datos y evidencia | Procedencia, exclusiones, hojas de revisión y lista final (286) de *Ae. albopictus* de iNaturalist; imágenes en `DATASETS/7-INATURALIST-ALBOPICTUS/` |
@@ -1994,5 +2103,7 @@ Las fechas de las filas de F3 se reconstruyeron el 2026-09-27 a partir de la fec
 | 2026-12-02 | Documento, resultados y discusión | **Pendiente:** resultados de los análisis A, B y C del Anexo 2 | Observaciones 1 y 3 del tutor (Entrada 017) |
 | 2026-12-04 | Artículo (v2), todas las secciones | Hecho: resultados del Anexo 2, conclusiones reformuladas, limitación de fecha de los protocolos, Zenodo y enlace de GitHub (Entrada 019) | Observaciones del tutor del 02/12/2026 |
 | 2026-12-08 | Artículo (JCS&T), Métodos, Resultados, Discusión, Conclusiones y resúmenes | Hecho: resultados del Anexo 3 (plataforma frente a país), Tabla 5 y Figura 3 actualizadas (Entrada 022) | Observación del tutor del 08/12/2026 |
+| 2026-12-10 | Artículo (JCS&T), título, resúmenes, Métodos, Resultados, Discusión y Conclusiones | Hecho, salvo los resultados de la mitigación: título y textos en torno al *shortcut learning*, tabla principal por plataforma, Ecuador a limitaciones y trabajo futuro (Entrada 023) | Observaciones del tutor del 10/12/2026 |
+| 2026-12-11 | Artículo (JCS&T), resultados de la mitigación | Hecho: sección 3.3, Tabla 5, Figura 4, discusión, conclusiones y resúmenes (Entrada 024) | Observación 2 del tutor del 10/12/2026 |
 
 ¹ Fecha exacta no recuperable (ver nota del inventario).

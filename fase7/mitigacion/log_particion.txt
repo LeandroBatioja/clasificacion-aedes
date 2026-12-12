@@ -1,0 +1,20 @@
+==================================================================
+  ANEXO 4: PARTICION CON PLATAFORMAS BALANCEADAS
+==================================================================
+  Anexo 4: coincide
+  Particion original: 3916   I-alM disponibles: 1058
+  entrenamiento: Mosquito Alert albopictus 780 -> 37 (objetivo 37, 21 reportes)
+  validacion: Mosquito Alert albopictus 167 -> 8 (objetivo 8, 5 reportes)
+
+  Subconjunto   Especie             Dryad   Ong   iNat  MAlert  Total
+  entrenamiento aedes_aegypti         417   170    744      37   1368
+  entrenamiento aedes_albopictus      416   173    744      37   1370
+  validacion    aedes_aegypti          90    37    160       8    295
+  validacion    aedes_albopictus       90    38    160       8    296
+  prueba        aedes_aegypti          90    37    160       8    295
+  prueba        aedes_albopictus       90    37      0     167    294
+
+  Cache fase7/mitigacion/cache_512: 3014 enlaces, 0 copias, 904 miniaturas nuevas
+
+  Particion: fase7/mitigacion/particion/particion.csv
+  Siguiente paso: python -u fase4/entrenar.py --modo definitiva --particion fase7/mitigacion/particion --cache fase7/mitigacion/cache_512 --salida fase7/mitigacion/definitivas | tee -a fase7/mitigacion/log_entrenamiento.txt

@@ -1,0 +1,33 @@
+{
+  "arquitectura": "resnet50",
+  "mejor_epoca": 5,
+  "exactitud": 0.7884940778341794,
+  "exactitud_balanceada": 0.7884390746678882,
+  "macro_f1": 0.7882515814848043,
+  "matriz_confusion": [
+    [
+      223,
+      72
+    ],
+    [
+      53,
+      243
+    ]
+  ],
+  "por_especie": {
+    "aedes_aegypti": {
+      "precision": 0.8079710144927537,
+      "sensibilidad": 0.7559322033898305,
+      "f1": 0.7810858143607706,
+      "especificidad": 0.8209459459459459,
+      "soporte": 295
+    },
+    "aedes_albopictus": {
+      "precision": 0.7714285714285715,
+      "sensibilidad": 0.8209459459459459,
+      "f1": 0.795417348608838,
+      "especificidad": 0.7559322033898305,
+      "soporte": 296
+    }
+  }
+}

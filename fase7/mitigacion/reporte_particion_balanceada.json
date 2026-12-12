@@ -1,0 +1,38 @@
+{
+  "fecha": "2026-12-11 00:25:23",
+  "anexo4_sha256": "e067d56966182a9a703b02d46909da7aae7525870d36f158bf01418bb5f7123c",
+  "semilla": 42,
+  "totales": {
+    "entrenamiento": 2738,
+    "validacion": 591,
+    "prueba": 589
+  },
+  "tabla": {
+    "entrenamiento|aedes_aegypti|dryad": 417,
+    "entrenamiento|aedes_aegypti|inaturalist": 744,
+    "entrenamiento|aedes_aegypti|mosquito_alert": 37,
+    "entrenamiento|aedes_aegypti|ong": 170,
+    "entrenamiento|aedes_albopictus|dryad": 416,
+    "entrenamiento|aedes_albopictus|inaturalist": 744,
+    "entrenamiento|aedes_albopictus|mosquito_alert": 37,
+    "entrenamiento|aedes_albopictus|ong": 173,
+    "prueba|aedes_aegypti|dryad": 90,
+    "prueba|aedes_aegypti|inaturalist": 160,
+    "prueba|aedes_aegypti|mosquito_alert": 8,
+    "prueba|aedes_aegypti|ong": 37,
+    "prueba|aedes_albopictus|dryad": 90,
+    "prueba|aedes_albopictus|mosquito_alert": 167,
+    "prueba|aedes_albopictus|ong": 37,
+    "validacion|aedes_aegypti|dryad": 90,
+    "validacion|aedes_aegypti|inaturalist": 160,
+    "validacion|aedes_aegypti|mosquito_alert": 8,
+    "validacion|aedes_aegypti|ong": 37,
+    "validacion|aedes_albopictus|dryad": 90,
+    "validacion|aedes_albopictus|inaturalist": 160,
+    "validacion|aedes_albopictus|mosquito_alert": 8,
+    "validacion|aedes_albopictus|ong": 38
+  },
+  "mosquito_alert_albopictus_retirados": 902,
+  "ialm_usadas": 904,
+  "ialm_disponibles": 1058
+}

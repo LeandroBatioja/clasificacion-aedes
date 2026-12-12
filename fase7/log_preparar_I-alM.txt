@@ -1,0 +1,97 @@
+==================================================================
+  ANEXO 4: AEDES ALBOPICTUS NUEVOS DE INATURALIST (I-alM)
+==================================================================
+  Anexo 4: coincide
+  Taxon Aedes albopictus: 62984   Ecuador: place_id 7512
+  Se excluyen: 300 observaciones de I-al y 496 observadores de I-al o I-ae2
+    200 / 9881 observaciones
+    400 / 9681 observaciones
+    600 / 9481 observaciones
+    800 / 9281 observaciones
+    1000 / 9081 observaciones
+    1200 / 8881 observaciones
+    1400 / 8681 observaciones
+    1600 / 8481 observaciones
+    1800 / 8281 observaciones
+    2000 / 8081 observaciones
+    2200 / 7881 observaciones
+    2400 / 7681 observaciones
+    2600 / 7481 observaciones
+    2800 / 7281 observaciones
+    3000 / 7081 observaciones
+    3200 / 6881 observaciones
+    3400 / 6681 observaciones
+    3600 / 6481 observaciones
+    3800 / 6281 observaciones
+    4000 / 6081 observaciones
+    4200 / 5881 observaciones
+    4400 / 5681 observaciones
+    4600 / 5481 observaciones
+    4800 / 5281 observaciones
+    5000 / 5081 observaciones
+    5200 / 4881 observaciones
+    5400 / 4681 observaciones
+    5600 / 4481 observaciones
+    5800 / 4281 observaciones
+    6000 / 4081 observaciones
+    6200 / 3881 observaciones
+    6400 / 3681 observaciones
+    6600 / 3481 observaciones
+    6800 / 3281 observaciones
+    7000 / 3081 observaciones
+    7200 / 2881 observaciones
+    7400 / 2681 observaciones
+    7600 / 2481 observaciones
+    7800 / 2281 observaciones
+    8000 / 2081 observaciones
+    8200 / 1881 observaciones
+    8400 / 1681 observaciones
+    8600 / 1481 observaciones
+    8800 / 1281 observaciones
+    9000 / 1081 observaciones
+    9200 / 881 observaciones
+    9400 / 681 observaciones
+    9600 / 481 observaciones
+    9800 / 281 observaciones
+    9881 / 81 observaciones
+  Consultadas: 9881   elegibles: 8040   seleccionadas: 1100 de 953 observadores
+    no elegibles - observador de I-al o I-ae2: 1512
+    no elegibles - observacion de I-al (Anexo 2): 300
+    no elegibles - sin ubicacion: 25
+    no elegibles - supera el tope por observador: 24
+    no elegibles - observada en Ecuador: 4
+    50/1100 fotos
+    100/1100 fotos
+    150/1100 fotos
+    200/1100 fotos
+    250/1100 fotos
+    300/1100 fotos
+    350/1100 fotos
+    400/1100 fotos
+    450/1100 fotos
+    500/1100 fotos
+    550/1100 fotos
+    600/1100 fotos
+    650/1100 fotos
+    700/1100 fotos
+    750/1100 fotos
+    800/1100 fotos
+    850/1100 fotos
+    900/1100 fotos
+    950/1100 fotos
+    1000/1100 fotos
+    1050/1100 fotos
+    1100/1100 fotos
+  Descargadas ahora: 1100   fallos: 0
+  Depuracion: 1089 aceptadas, 11 excluidas {'E6': 1, 'E5': 9, 'E2': 1}
+
+  Hojas para revisar: fase7/mitigacion/inat_albopictus/hojas/ (23 hojas, 1089 imagenes)
+  Escriba en fase7/mitigacion/inat_albopictus/no_adultos.txt los numeros que NO muestren un mosquito adulto
+  y ejecute de nuevo con --aplicar.
+==================================================================
+  ANEXO 4: AEDES ALBOPICTUS NUEVOS DE INATURALIST (I-alM)  (APLICAR REVISION)
+==================================================================
+  Anexo 4: coincide
+  Revision visual: 31 excluidas   Conjunto I-alM final: 1058 imagenes
+  Suficientes: se usan las primeras 904 en orden aleatorio (744 entrenamiento, 160 validacion)
+  Lista: fase7/mitigacion/inat_albopictus/conjunto_I-alM.csv
