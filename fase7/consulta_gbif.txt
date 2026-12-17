@@ -1,0 +1,71 @@
+==================================================================
+  GBIF: FOTOGRAFIAS DE AEDES FUERA DE INATURALIST Y MOSQUITO ALERT
+==================================================================
+
+  Aedes aegypti: taxonKey 1651891
+  Con foto (todas las licencias): 4651   con licencia CC0/BY/BY-NC: 4651
+    (ya vista)    4260  iNaturalist Research-grade Observations  [50c9509d-22c7-4a22-a47d-8c48425ef4a7]
+                   126  International Barcode of Life project (iBOL)  [040c5662-da76-4782-a48e-cdea1892d14c]
+    (ya vista)      70  Mosquito Alert  [1fef1ead-3d02-495e-8ff1-6aeb01123408]
+                    62  Museum of Comparative Zoology, Harvard University  [4bfac3ea-8763-4f4b-a71a-76a6f5f243d3]
+                    33  Naturalis Biodiversity Center (NL) - Diptera  [6a0a95c6-c07a-4c35-9e9f-f776e8730fd4]
+                    24  BugGuide - Identification, Images, & Information For Insects, Spiders   [cca13f2c-0d2c-4c2f-93b9-4446c0cc1629]
+                    22  Australian Museum provider for OZCAM  [dce8feb0-6c89-11de-8225-b8a03c50a862]
+                    11  PaDIL  [e731a329-1fe3-4497-9e3c-24cb9235b5a1]
+                     6  Moorea Biocode Project  [8b8c78fb-53d7-434c-b800-61f38b30d0c9]
+                     5  Observation.org, Nature data from around the World  [8a863029-f435-446a-821e-275f4f641165]
+                     5  Entomology Division, Yale Peabody Museum  [96404cc2-f762-11e1-a439-00145eb45e9a]
+                     4  University of New Hampshire Collection of Insects and Arthropods (UNHC  [3eb2dcfd-5a51-4576-a12e-b7bdeea251a6]
+                     4  The Diptera collection (ED) of the Muséum national d'Histoire naturell  [5d6d5aa7-2df9-4a3d-9a96-5fc7a988ab5f]
+                     4  Natural History Museum (London) Collection Specimens  [7e380070-f762-11e1-a439-00145eb45e9a]
+                     3  CAS Entomology (ENT)  [14f3151a-e95d-493c-a40d-d9938ef62954]
+                     2  Illinois Natural History Survey Insect Collection  [68513375-3aa5-4f6f-9975-d97d56c21d61]
+                     2  NABU|naturgucker  [6ac3f774-d9fb-4796-b3e9-92bf6c81c084]
+                     2  India Biodiversity Portal publication grade dataset  [c6b86c40-ff71-4e5e-902c-111f400d0d56]
+                     2  Earth Guardians Weekly Feed  [e3ce628e-9683-4af7-b7a9-47eef785d3bb]
+                     1  University of Hawaii Insect Museum  [47576eae-c976-4c45-adc2-35d895bb1cbb]
+                     1  NEON Biorepository Mosquito Collection (Pinned Vouchers)  [72c42d42-030c-4b13-8815-281d3df11429]
+                     1  Museu de Ciències Naturals de Barcelona: MCNB-Art  [7a498826-f762-11e1-a439-00145eb45e9a]
+                     1  University of Texas, Biodiversity Center, Entomology Collection (UTIC)  [ba9984d8-d982-4fe6-b81c-a7585790034a]
+  Total en fuentes NO vistas (licencia CC): 321
+    paises en International Barcode of Life project (iBOL): PK 49, TH 47, LA 9, MX 9, PF 6, AU 3, ZA 2, GH 1
+    paises en Museum of Comparative Zoology, Harvard Univer: US 16, CU 10, BB 1, JM 1, JP 1
+    paises en Naturalis Biodiversity Center (NL) - Diptera: 
+    paises en BugGuide - Identification, Images, & Informat: US 24
+    paises en Australian Museum provider for OZCAM: AU 18, TZ 3, GH 1
+
+  Aedes albopictus: taxonKey 1651430
+  Con foto (todas las licencias): 34245   con licencia CC0/BY/BY-NC: 34245
+    (ya vista)   23320  Mosquito Alert  [1fef1ead-3d02-495e-8ff1-6aeb01123408]
+    (ya vista)    9865  iNaturalist Research-grade Observations  [50c9509d-22c7-4a22-a47d-8c48425ef4a7]
+                   356  Observation.org, Nature data from around the World  [8a863029-f435-446a-821e-275f4f641165]
+                   250  International Barcode of Life project (iBOL)  [040c5662-da76-4782-a48e-cdea1892d14c]
+                   114  Entomology Division, Yale Peabody Museum  [96404cc2-f762-11e1-a439-00145eb45e9a]
+                   103  NMNH Extant Specimen Records (USNM, US)  [821cc27a-e3bb-4bc5-ac34-89ada245069d]
+                    99  BugGuide - Identification, Images, & Information For Insects, Spiders   [cca13f2c-0d2c-4c2f-93b9-4446c0cc1629]
+                    70  NABU|naturgucker  [6ac3f774-d9fb-4796-b3e9-92bf6c81c084]
+                    16  University of New Hampshire Collection of Insects and Arthropods (UNHC  [3eb2dcfd-5a51-4576-a12e-b7bdeea251a6]
+                    11  PaDIL  [e731a329-1fe3-4497-9e3c-24cb9235b5a1]
+                     7  izeltlabuak.hu observations validated to species level  [2282809d-f37b-4568-9164-72ca2d17227b]
+                     6  Biodiversity4all Research-Grade Observations  [2bf7b2c0-34dc-4458-8ee4-4f99fac03b33]
+                     6  Earth Guardians Weekly Feed  [e3ce628e-9683-4af7-b7a9-47eef785d3bb]
+                     4  Museum of Comparative Zoology, Harvard University  [4bfac3ea-8763-4f4b-a71a-76a6f5f243d3]
+                     4  Australian Museum provider for OZCAM  [dce8feb0-6c89-11de-8225-b8a03c50a862]
+                     3  CAS Entomology (ENT)  [14f3151a-e95d-493c-a40d-d9938ef62954]
+                     2  Natural History Museum (London) Collection Specimens  [7e380070-f762-11e1-a439-00145eb45e9a]
+                     2  Löydös Open Finnish Observation Database  [956bc674-6022-4c52-833e-c5fb39dc837a]
+                     1  Système d'Information sur la Nature et les Paysages d'Ile de France -   [1dcfb37e-2288-4105-80d5-530e2c98d2a4]
+                     1  University of Hawaii Insect Museum  [47576eae-c976-4c45-adc2-35d895bb1cbb]
+                     1  Illinois Natural History Survey Insect Collection  [68513375-3aa5-4f6f-9975-d97d56c21d61]
+                     1  Northern Arizona University - Arthropod Collection  [8a6232d7-f93e-45a3-8b16-556aa732cd39]
+                     1  MINKA_Danube Delta Open Living Lab  [9105d363-8e5d-4d3f-9d74-a5e176f178fc]
+                     1  The Davidson College Entomology Collection  [a4899898-3fb7-4474-85bf-be8975e6ba12]
+                     1  University of Texas, Biodiversity Center, Entomology Collection (UTIC)  [ba9984d8-d982-4fe6-b81c-a7585790034a]
+  Total en fuentes NO vistas (licencia CC): 1060
+    paises en Observation.org, Nature data from around the : DE 171, ES 127, NL 21, FR 10, IT 10, HR 7, AT 4, MT 3
+    paises en International Barcode of Life project (iBOL): PK 188, TH 43, HR 7, IO 4, US 4, AT 1, BD 1, ME 1
+    paises en Entomology Division, Yale Peabody Museum: NP 105, PH 7, US 2
+    paises en NMNH Extant Specimen Records (USNM, US): JP 102
+    paises en BugGuide - Identification, Images, & Informat: US 99
+
+  Resumen: fase7/consulta_gbif.json

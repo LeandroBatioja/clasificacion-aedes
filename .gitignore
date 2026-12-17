@@ -11,6 +11,10 @@ fase6/anexo3/cache*/
 fase6/anexo3/inat_aegypti/hojas/
 fase7/mitigacion/cache*/
 fase7/mitigacion/inat_albopictus/hojas/
+fase7/anexo5/verificacion/imagenes/
+fase7/anexo5/verificacion/hojas/
+fase7/anexo5/gbif/hojas/
+fase7/anexo5/gbif/cache*/
 
 # Imagenes: no se redistribuyen (se obtienen de los repositorios de origen)
 fase3/conjunto_bruto*/

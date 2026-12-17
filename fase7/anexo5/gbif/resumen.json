@@ -1,0 +1,22 @@
+{
+  "fecha": "2026-12-17 00:46:02",
+  "anexo5_sha256": "94a32d4dc1c1288ac188faf2874679526bc3a0fb81de7d6b562dc66090c5c360",
+  "seleccionadas": 755,
+  "aceptadas": {
+    "F1 aegypti": 126,
+    "F1 albopictus": 249,
+    "F2 aegypti": 9,
+    "F2 albopictus": 360
+  },
+  "no_elegibles": {
+    "F2 BugGuide (solo miniaturas; Enmienda 1)": 123,
+    "sin foto con licencia valida": 72,
+    "F2 tope por observador": 3
+  },
+  "exclusiones": {
+    "duplicado MD5 dentro de GBIF": 6,
+    "E5": 1,
+    "E6": 2,
+    "descarga fallida": 2
+  }
+}

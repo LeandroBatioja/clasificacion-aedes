@@ -1,0 +1,36 @@
+==================================================================
+  ANEXO 5: FUENTES NO VISTAS DE GBIF
+==================================================================
+  Anexo 5: coincide
+  Enmienda 1: coincide
+
+  Aedes aegypti (taxonKey 1651891)
+   F1 (iBOL):
+   F2 (observaciones humanas, por conjunto de datos):
+
+  Aedes albopictus (taxonKey 1651430)
+   F1 (iBOL):
+   F2 (observaciones humanas, por conjunto de datos):
+
+  Seleccionadas: F1 aegypti: 126, F1 albopictus: 250, F2 aegypti: 9, F2 albopictus: 370
+    no elegibles - F2 BugGuide (solo miniaturas; Enmienda 1): 123
+    no elegibles - sin foto con licencia valida: 72
+    no elegibles - F2 tope por observador: 3
+    200/755 fotos
+    250/755 fotos
+    300/755 fotos
+    400/755 fotos
+    450/755 fotos
+    500/755 fotos
+    550/755 fotos
+    600/755 fotos
+    650/755 fotos
+    700/755 fotos
+    750/755 fotos
+  Descargadas ahora: 600   fallos: 2
+  Depuracion: 744 aceptadas, 11 excluidas {'duplicado MD5 dentro de GBIF': 6, 'E5': 1, 'E6': 2, 'descarga fallida': 2}
+  Aceptadas por prueba: {'F1 aegypti': 126, 'F1 albopictus': 249, 'F2 aegypti': 9, 'F2 albopictus': 360}
+
+  Hojas para revisar: fase7/anexo5/gbif/hojas (16 hojas, 744 imagenes)
+  Escriba en fase7/anexo5/gbif/no_adultos.txt los numeros que NO muestren un mosquito adulto
+  y ejecute de nuevo con --aplicar.

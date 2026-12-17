@@ -1,0 +1,413 @@
+{
+  "Aedes aegypti": {
+    "taxonKey": 1651891,
+    "con_foto": 4651,
+    "con_licencia_cc": 4651,
+    "fuentes_no_vistas": [
+      {
+        "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c",
+        "titulo": "International Barcode of Life project (iBOL)",
+        "n": 126
+      },
+      {
+        "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+        "titulo": "Museum of Comparative Zoology, Harvard University",
+        "n": 62
+      },
+      {
+        "datasetKey": "6a0a95c6-c07a-4c35-9e9f-f776e8730fd4",
+        "titulo": "Naturalis Biodiversity Center (NL) - Diptera",
+        "n": 33
+      },
+      {
+        "datasetKey": "cca13f2c-0d2c-4c2f-93b9-4446c0cc1629",
+        "titulo": "BugGuide - Identification, Images, & Information For Insects, Spiders & Their Kin For the United States & Canada",
+        "n": 24
+      },
+      {
+        "datasetKey": "dce8feb0-6c89-11de-8225-b8a03c50a862",
+        "titulo": "Australian Museum provider for OZCAM",
+        "n": 22
+      },
+      {
+        "datasetKey": "e731a329-1fe3-4497-9e3c-24cb9235b5a1",
+        "titulo": "PaDIL",
+        "n": 11
+      },
+      {
+        "datasetKey": "8b8c78fb-53d7-434c-b800-61f38b30d0c9",
+        "titulo": "Moorea Biocode Project",
+        "n": 6
+      },
+      {
+        "datasetKey": "8a863029-f435-446a-821e-275f4f641165",
+        "titulo": "Observation.org, Nature data from around the World",
+        "n": 5
+      },
+      {
+        "datasetKey": "96404cc2-f762-11e1-a439-00145eb45e9a",
+        "titulo": "Entomology Division, Yale Peabody Museum",
+        "n": 5
+      },
+      {
+        "datasetKey": "3eb2dcfd-5a51-4576-a12e-b7bdeea251a6",
+        "titulo": "University of New Hampshire Collection of Insects and Arthropods (UNHC-UNHC)",
+        "n": 4
+      },
+      {
+        "datasetKey": "5d6d5aa7-2df9-4a3d-9a96-5fc7a988ab5f",
+        "titulo": "The Diptera collection (ED) of the Muséum national d'Histoire naturelle (MNHN - Paris)",
+        "n": 4
+      },
+      {
+        "datasetKey": "7e380070-f762-11e1-a439-00145eb45e9a",
+        "titulo": "Natural History Museum (London) Collection Specimens",
+        "n": 4
+      },
+      {
+        "datasetKey": "14f3151a-e95d-493c-a40d-d9938ef62954",
+        "titulo": "CAS Entomology (ENT)",
+        "n": 3
+      },
+      {
+        "datasetKey": "68513375-3aa5-4f6f-9975-d97d56c21d61",
+        "titulo": "Illinois Natural History Survey Insect Collection",
+        "n": 2
+      },
+      {
+        "datasetKey": "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+        "titulo": "NABU|naturgucker",
+        "n": 2
+      },
+      {
+        "datasetKey": "c6b86c40-ff71-4e5e-902c-111f400d0d56",
+        "titulo": "India Biodiversity Portal publication grade dataset",
+        "n": 2
+      },
+      {
+        "datasetKey": "e3ce628e-9683-4af7-b7a9-47eef785d3bb",
+        "titulo": "Earth Guardians Weekly Feed",
+        "n": 2
+      },
+      {
+        "datasetKey": "47576eae-c976-4c45-adc2-35d895bb1cbb",
+        "titulo": "University of Hawaii Insect Museum",
+        "n": 1
+      },
+      {
+        "datasetKey": "72c42d42-030c-4b13-8815-281d3df11429",
+        "titulo": "NEON Biorepository Mosquito Collection (Pinned Vouchers)",
+        "n": 1
+      },
+      {
+        "datasetKey": "7a498826-f762-11e1-a439-00145eb45e9a",
+        "titulo": "Museu de Ciències Naturals de Barcelona: MCNB-Art",
+        "n": 1
+      },
+      {
+        "datasetKey": "ba9984d8-d982-4fe6-b81c-a7585790034a",
+        "titulo": "University of Texas, Biodiversity Center, Entomology Collection (UTIC)",
+        "n": 1
+      }
+    ],
+    "total_no_vistas": 321,
+    "paises": {
+      "International Barcode of Life project (iBOL)": [
+        [
+          "PK",
+          49
+        ],
+        [
+          "TH",
+          47
+        ],
+        [
+          "LA",
+          9
+        ],
+        [
+          "MX",
+          9
+        ],
+        [
+          "PF",
+          6
+        ],
+        [
+          "AU",
+          3
+        ],
+        [
+          "ZA",
+          2
+        ],
+        [
+          "GH",
+          1
+        ]
+      ],
+      "Museum of Comparative Zoology, Harvard University": [
+        [
+          "US",
+          16
+        ],
+        [
+          "CU",
+          10
+        ],
+        [
+          "BB",
+          1
+        ],
+        [
+          "JM",
+          1
+        ],
+        [
+          "JP",
+          1
+        ]
+      ],
+      "Naturalis Biodiversity Center (NL) - Diptera": [],
+      "BugGuide - Identification, Images, & Information For Insects, Spiders & Their Kin For the United States & Canada": [
+        [
+          "US",
+          24
+        ]
+      ],
+      "Australian Museum provider for OZCAM": [
+        [
+          "AU",
+          18
+        ],
+        [
+          "TZ",
+          3
+        ],
+        [
+          "GH",
+          1
+        ]
+      ]
+    }
+  },
+  "Aedes albopictus": {
+    "taxonKey": 1651430,
+    "con_foto": 34245,
+    "con_licencia_cc": 34245,
+    "fuentes_no_vistas": [
+      {
+        "datasetKey": "8a863029-f435-446a-821e-275f4f641165",
+        "titulo": "Observation.org, Nature data from around the World",
+        "n": 356
+      },
+      {
+        "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c",
+        "titulo": "International Barcode of Life project (iBOL)",
+        "n": 250
+      },
+      {
+        "datasetKey": "96404cc2-f762-11e1-a439-00145eb45e9a",
+        "titulo": "Entomology Division, Yale Peabody Museum",
+        "n": 114
+      },
+      {
+        "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+        "titulo": "NMNH Extant Specimen Records (USNM, US)",
+        "n": 103
+      },
+      {
+        "datasetKey": "cca13f2c-0d2c-4c2f-93b9-4446c0cc1629",
+        "titulo": "BugGuide - Identification, Images, & Information For Insects, Spiders & Their Kin For the United States & Canada",
+        "n": 99
+      },
+      {
+        "datasetKey": "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+        "titulo": "NABU|naturgucker",
+        "n": 70
+      },
+      {
+        "datasetKey": "3eb2dcfd-5a51-4576-a12e-b7bdeea251a6",
+        "titulo": "University of New Hampshire Collection of Insects and Arthropods (UNHC-UNHC)",
+        "n": 16
+      },
+      {
+        "datasetKey": "e731a329-1fe3-4497-9e3c-24cb9235b5a1",
+        "titulo": "PaDIL",
+        "n": 11
+      },
+      {
+        "datasetKey": "2282809d-f37b-4568-9164-72ca2d17227b",
+        "titulo": "izeltlabuak.hu observations validated to species level",
+        "n": 7
+      },
+      {
+        "datasetKey": "2bf7b2c0-34dc-4458-8ee4-4f99fac03b33",
+        "titulo": "Biodiversity4all Research-Grade Observations",
+        "n": 6
+      },
+      {
+        "datasetKey": "e3ce628e-9683-4af7-b7a9-47eef785d3bb",
+        "titulo": "Earth Guardians Weekly Feed",
+        "n": 6
+      },
+      {
+        "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+        "titulo": "Museum of Comparative Zoology, Harvard University",
+        "n": 4
+      },
+      {
+        "datasetKey": "dce8feb0-6c89-11de-8225-b8a03c50a862",
+        "titulo": "Australian Museum provider for OZCAM",
+        "n": 4
+      },
+      {
+        "datasetKey": "14f3151a-e95d-493c-a40d-d9938ef62954",
+        "titulo": "CAS Entomology (ENT)",
+        "n": 3
+      },
+      {
+        "datasetKey": "7e380070-f762-11e1-a439-00145eb45e9a",
+        "titulo": "Natural History Museum (London) Collection Specimens",
+        "n": 2
+      },
+      {
+        "datasetKey": "956bc674-6022-4c52-833e-c5fb39dc837a",
+        "titulo": "Löydös Open Finnish Observation Database",
+        "n": 2
+      },
+      {
+        "datasetKey": "1dcfb37e-2288-4105-80d5-530e2c98d2a4",
+        "titulo": "Système d'Information sur la Nature et les Paysages d'Ile de France - Données sensibles (ou cachées par les observateurs) de la base de données Île-de-France",
+        "n": 1
+      },
+      {
+        "datasetKey": "47576eae-c976-4c45-adc2-35d895bb1cbb",
+        "titulo": "University of Hawaii Insect Museum",
+        "n": 1
+      },
+      {
+        "datasetKey": "68513375-3aa5-4f6f-9975-d97d56c21d61",
+        "titulo": "Illinois Natural History Survey Insect Collection",
+        "n": 1
+      },
+      {
+        "datasetKey": "8a6232d7-f93e-45a3-8b16-556aa732cd39",
+        "titulo": "Northern Arizona University - Arthropod Collection",
+        "n": 1
+      },
+      {
+        "datasetKey": "9105d363-8e5d-4d3f-9d74-a5e176f178fc",
+        "titulo": "MINKA_Danube Delta Open Living Lab",
+        "n": 1
+      },
+      {
+        "datasetKey": "a4899898-3fb7-4474-85bf-be8975e6ba12",
+        "titulo": "The Davidson College Entomology Collection",
+        "n": 1
+      },
+      {
+        "datasetKey": "ba9984d8-d982-4fe6-b81c-a7585790034a",
+        "titulo": "University of Texas, Biodiversity Center, Entomology Collection (UTIC)",
+        "n": 1
+      }
+    ],
+    "total_no_vistas": 1060,
+    "paises": {
+      "Observation.org, Nature data from around the World": [
+        [
+          "DE",
+          171
+        ],
+        [
+          "ES",
+          127
+        ],
+        [
+          "NL",
+          21
+        ],
+        [
+          "FR",
+          10
+        ],
+        [
+          "IT",
+          10
+        ],
+        [
+          "HR",
+          7
+        ],
+        [
+          "AT",
+          4
+        ],
+        [
+          "MT",
+          3
+        ]
+      ],
+      "International Barcode of Life project (iBOL)": [
+        [
+          "PK",
+          188
+        ],
+        [
+          "TH",
+          43
+        ],
+        [
+          "HR",
+          7
+        ],
+        [
+          "IO",
+          4
+        ],
+        [
+          "US",
+          4
+        ],
+        [
+          "AT",
+          1
+        ],
+        [
+          "BD",
+          1
+        ],
+        [
+          "ME",
+          1
+        ]
+      ],
+      "Entomology Division, Yale Peabody Museum": [
+        [
+          "NP",
+          105
+        ],
+        [
+          "PH",
+          7
+        ],
+        [
+          "US",
+          2
+        ]
+      ],
+      "NMNH Extant Specimen Records (USNM, US)": [
+        [
+          "JP",
+          102
+        ]
+      ],
+      "BugGuide - Identification, Images, & Information For Insects, Spiders & Their Kin For the United States & Canada": [
+        [
+          "US",
+          99
+        ]
+      ]
+    }
+  }
+}

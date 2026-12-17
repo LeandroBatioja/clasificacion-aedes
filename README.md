@@ -82,6 +82,34 @@ de 0,09 a 0,11 en el macro F1 de la prueba interna, concentrada en la parte de c
 fotografías por especie), sin cambio significativo en el control de laboratorio. Detalle en la Entrada 024 de la
 bitácora y en `fase7/mitigacion/`.
 
+## Anexo 5: etiquetas, fuente y fuentes no vistas
+
+Para responder a la revisión del tutor del 16/12/2026 se registró en Zenodo (doi:10.5281/zenodo.25314189), antes de ejecutar, un
+quinto anexo; su Enmienda 1 (doi:10.5281/zenodo.25315946), depositada antes de la revisión visual y de pasar ningún modelo por las
+imágenes nuevas, admite cualquier licencia Creative Commons (las imágenes solo se evalúan) y excluye BugGuide, que en
+GBIF solo publica miniaturas. No se entrena ningún modelo: se comparan los originales (O) y los balanceados (B).
+
+- **Etiquetas:** revisión ciega del autor de 60 *albopictus* y 60 *aegypti* de iNaturalist mezclados.
+- **Fuente frente a geografía:** *albopictus* de iNaturalist de Europa frente al resto.
+- **Fuentes que ningún modelo vio (GBIF):** iBOL (ejemplares de colección identificados por ADN, ambas especies) y
+  fuentes ciudadanas distintas de iNaturalist y Mosquito Alert (Observation.org y otras; *albopictus*).
+- **Bootstrap por observador** de las medidas con fotografías de iNaturalist (análisis de sensibilidad).
+
+| Arquitectura | Sens. *albopictus* iNaturalist, solo etiquetas confirmadas (33), O | Sens. *albopictus* iNaturalist Europa / resto, O | Macro F1 iBOL (119 + 245), O → B | Sens. *albopictus* fuentes ciudadanas no vistas (359), O → B |
+|---|---|---|---|---|
+| EfficientNet-B0 | 0,42 | 0,39 / 0,26 | 0,36 → 0,51 | 0,41 → 0,62 (Δ 0,20 [0,13; 0,28]) |
+| MobileNetV3-Large | 0,39 | 0,36 / 0,38 | 0,36 → 0,69 | 0,48 → 0,75 (Δ 0,28 [0,21; 0,34]) |
+| ResNet50 | 0,45 | 0,42 / 0,40 | 0,28 → 0,45 | 0,46 → 0,70 (Δ 0,24 [0,16; 0,32]) |
+| ViT-S/16 | 0,36 | 0,40 / 0,36 | 0,39 → 0,51 | 0,47 → 0,76 (Δ 0,30 [0,23; 0,35]) |
+
+**Resultado:** con solo las etiquetas confirmadas, los modelos originales siguen clasificando como *aegypti* la mayoría
+de los *albopictus* de iNaturalist, también los de Europa: el atajo es por fuente, no por geografía. En las fuentes
+ciudadanas no vistas, casi todas europeas, los modelos originales también llaman *aegypti* a más de la mitad de los
+*albopictus*, y el modelo balanceado mejora en las cuatro arquitecturas (ΔF2 ≥ 0,20 con IC que excluye 0); en iBOL el
+macro F1 también sube, pero sigue siendo bajo y parte de la mejora es un desplazamiento hacia *albopictus*. Con IC por
+observador no cambia ningún veredicto de los Anexos 2, 3 y 4. Las discrepancias de la revisión de etiquetas (35 % y
+28 %) se declaran como limitación. Detalle en la Entrada 026 de la bitácora y en `fase7/anexo5/`.
+
 ## Contenido
 
 | Carpeta | Contenido |
@@ -93,7 +121,7 @@ bitácora y en `fase7/mitigacion/`.
 | `fase6/` | `evaluar.py` y resultados de la evaluación: métricas, pruebas estadísticas, Grad-CAM, conjunto ecuatoriano, eficiencia y figuras |
 | `fase6/tutor/` | `evaluar_tutor.py` y resultados del Anexo 2: prueba de plataforma, oclusión y enmascarado; lista de *albopictus* de iNaturalist (`inat_albopictus/conjunto_I-al.csv`) con autor y licencia |
 | `fase6/anexo3/` | `evaluar_anexo3.py` y resultados del Anexo 3: plataforma frente a país; lista de *aegypti* nuevos de iNaturalist (`inat_aegypti/conjunto_I-ae2.csv`) con autor y licencia |
-| `fase7/` | `construir_particion_balanceada.py`, `evaluar_mitigacion.py` y resultados del Anexo 4 (`mitigacion/`): partición balanceada, resumen de las 20 corridas, predicciones y `mitigacion.json`; lista de *albopictus* nuevos de iNaturalist (`mitigacion/inat_albopictus/conjunto_I-alM.csv`) con autor y licencia |
+| `fase7/` | `construir_particion_balanceada.py`, `evaluar_mitigacion.py` y resultados del Anexo 4 (`mitigacion/`): partición balanceada, resumen de las 20 corridas, predicciones y `mitigacion.json`; lista de *albopictus* nuevos de iNaturalist (`mitigacion/inat_albopictus/conjunto_I-alM.csv`) con autor y licencia; scripts y resultados del Anexo 5 (`anexo5/`): revisión ciega de etiquetas (`verificacion/`), listas de GBIF con autor, licencia y exclusiones (`gbif/`), predicciones de los 40 modelos y `anexo5.json` |
 | `bitacora_experimentos.md` | Registro cronológico de todas las decisiones, incidencias y resultados |
 
 ## Protocolos registrados antes de evaluar
@@ -105,10 +133,12 @@ bitácora y en `fase7/mitigacion/`.
 | `fase2/protocolo_evaluacion_anexo2.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.24766141, antes de las pruebas adicionales) | `c1c81e9496b7b6659161845525001abd9e10fa82480e13a2037fd5471bac1ed5` |
 | `fase2/protocolo_evaluacion_anexo3.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.24991890, antes de descargar y ejecutar) | `47c8720161284dfe322e8b84e98d1202ba4b41f05899f71c1e43a0de1299644d` |
 | `fase2/protocolo_evaluacion_anexo4.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.25078342, antes de descargar y entrenar) | `e067d56966182a9a703b02d46909da7aae7525870d36f158bf01418bb5f7123c` |
+| `fase2/protocolo_evaluacion_anexo5.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.25314189, antes de ejecutar) | `94a32d4dc1c1288ac188faf2874679526bc3a0fb81de7d6b562dc66090c5c360` |
+| `fase2/protocolo_evaluacion_anexo5_enmienda1.md` (v1.0, doi:10.5281/zenodo.25315946, antes de la revisión visual y de evaluar) | `1469bbf8805510d7ae058e0b6059183288e7b495450bc3670eae437b2bfb2903` |
 
 Comprobación: `sha256sum fase2/protocolo_evaluacion*.md`
 
-Los Anexos 2, 3 y 4 tienen fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
+Los Anexos 2 a 5 y la Enmienda 1 tienen fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
 la huella SHA-256 prueba que no cambiaron, pero no la fecha en que se escribieron (limitación declarada en la bitácora).
 
 ## Qué no incluye este repositorio
@@ -146,6 +176,8 @@ Orden de ejecución (detalle y parámetros en la bitácora):
 9. `fase3/preparar_inat_mitigacion.py` (y `--aplicar`) → `fase7/construir_particion_balanceada.py` →
    `fase4/entrenar.py --modo definitiva --particion fase7/mitigacion/particion --cache fase7/mitigacion/cache_512
    --salida fase7/mitigacion/definitivas` → `fase7/evaluar_mitigacion.py`
+10. `fase7/consultar_gbif.py` (solo conteos) → `fase7/preparar_verificacion.py` → `fase7/preparar_gbif.py`
+   (y `--aplicar` tras la revisión visual) → `fase7/evaluar_anexo5.py`
 
 Todas las selecciones aleatorias usan la semilla 42; las corridas definitivas, las semillas 42 a 46.
 

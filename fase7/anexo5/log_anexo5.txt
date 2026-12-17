@@ -1,0 +1,187 @@
+
+======================================================================
+  ANEXO 5 - ETIQUETAS, FUENTE Y FUENTES NO VISTAS
+======================================================================
+  Anexo 5: 94a32d4dc1c1288ac188faf2874679526bc3a0fb81de7d6b562dc66090c5c360 (coincide)
+  Enmienda 1: 1469bbf8805510d7ae058e0b6059183288e7b495450bc3670eae437b2bfb2903 (coincide)
+  Prueba: 589   I-al: 286   I-ae2: 238   F1: 364   F2: 368
+  Corridas medianas O: EfficientNet-B0 46, MobileNetV3-Large 43, ResNet50 44, ViT-S/16 46
+  Corridas medianas B: EfficientNet-B0 45, MobileNetV3-Large 44, ResNet50 46, ViT-S/16 42
+
+======================================================================
+  1. PREDICCIONES SOBRE F1 Y F2 (40 modelos)
+======================================================================
+  O EfficientNet-B0    semilla 42 (26 s)
+  O EfficientNet-B0    semilla 43 (22 s)
+  O EfficientNet-B0    semilla 44 (22 s)
+  O EfficientNet-B0    semilla 45 (22 s)
+  O EfficientNet-B0    semilla 46 (22 s)
+  O MobileNetV3-Large  semilla 42 (15 s)
+  O MobileNetV3-Large  semilla 43 (15 s)
+  O MobileNetV3-Large  semilla 44 (15 s)
+  O MobileNetV3-Large  semilla 45 (15 s)
+  O MobileNetV3-Large  semilla 46 (15 s)
+  O ResNet50           semilla 42 (49 s)
+  O ResNet50           semilla 43 (48 s)
+  O ResNet50           semilla 44 (47 s)
+  O ResNet50           semilla 45 (47 s)
+  O ResNet50           semilla 46 (46 s)
+  O ViT-S/16           semilla 42 (35 s)
+  O ViT-S/16           semilla 43 (34 s)
+  O ViT-S/16           semilla 44 (37 s)
+  O ViT-S/16           semilla 45 (38 s)
+  O ViT-S/16           semilla 46 (37 s)
+  B EfficientNet-B0    semilla 42 (22 s)
+  B EfficientNet-B0    semilla 43 (22 s)
+  B EfficientNet-B0    semilla 44 (22 s)
+  B EfficientNet-B0    semilla 45 (22 s)
+  B EfficientNet-B0    semilla 46 (21 s)
+  B MobileNetV3-Large  semilla 42 (14 s)
+  B MobileNetV3-Large  semilla 43 (15 s)
+  B MobileNetV3-Large  semilla 44 (15 s)
+  B MobileNetV3-Large  semilla 45 (15 s)
+  B MobileNetV3-Large  semilla 46 (15 s)
+  B ResNet50           semilla 42 (48 s)
+  B ResNet50           semilla 43 (51 s)
+  B ResNet50           semilla 44 (49 s)
+  B ResNet50           semilla 45 (50 s)
+  B ResNet50           semilla 46 (48 s)
+  B ViT-S/16           semilla 42 (37 s)
+  B ViT-S/16           semilla 43 (37 s)
+  B ViT-S/16           semilla 44 (37 s)
+  B ViT-S/16           semilla 45 (36 s)
+  B ViT-S/16           semilla 46 (35 s)
+
+======================================================================
+  2. VERIFICACION CIEGA DE ETIQUETAS (V)
+======================================================================
+
+  I-al (60 imagenes): confirmadas 33, discrepantes 21 (35%), indeterminables 6
+  Arquitectura             sens 60  sens conf.      IC 95 % (obs.)    dif.  sens total
+  EfficientNet-B0       O    0.367       0.424      [0.250, 0.606]  +0.058       0.297
+                        B    0.583       0.667      [0.516, 0.812]  +0.083       0.549
+  MobileNetV3-Large     O    0.350       0.394      [0.229, 0.576]  +0.044       0.374
+                        B    0.750       0.758      [0.606, 0.886]  +0.008       0.717
+  ResNet50              O    0.483       0.455      [0.281, 0.618]  -0.029       0.402
+                        B    0.683       0.636      [0.471, 0.794]  -0.047       0.678
+  ViT-S/16              O    0.367       0.364      [0.212, 0.531]  -0.003       0.374
+                        B    0.717       0.636      [0.484, 0.788]  -0.080       0.696
+  Criterio: diferencia >= 0,05 en alguna arquitectura (max |dif| 0.083); discrepantes > 10 %: LIMITACION
+
+  I-ae2 (60 imagenes): confirmadas 36, discrepantes 17 (28%), indeterminables 7
+  Arquitectura             sens 60  sens conf.      IC 95 % (obs.)    dif.  sens total
+  EfficientNet-B0       O    0.817       0.833      [0.694, 0.944]  +0.017       0.836
+                        B    0.767       0.750      [0.583, 0.889]  -0.017       0.769
+  MobileNetV3-Large     O    0.767       0.778      [0.639, 0.917]  +0.011       0.849
+                        B    0.467       0.444      [0.278, 0.611]  -0.022       0.513
+  ResNet50              O    0.850       0.833      [0.694, 0.944]  -0.017       0.840
+                        B    0.750       0.722      [0.556, 0.861]  -0.028       0.718
+  ViT-S/16              O    0.750       0.806      [0.667, 0.917]  +0.056       0.824
+                        B    0.733       0.694      [0.556, 0.833]  -0.039       0.702
+  Criterio: diferencia >= 0,05 en alguna arquitectura (max |dif| 0.056); discrepantes > 10 %: LIMITACION
+
+======================================================================
+  3. FUENTE Y GEOGRAFIA (G): EUROPA FRENTE AL RESTO
+======================================================================
+Loading formatted geocoded file...
+  I-al: Europa 77  resto 209  (paises europeos: FR 24, ES 17, IT 16, DE 4, AT 4, HR 3, HU 3, GR 2, RU 1, PT 1)
+  F2 (albopictus): Europa 354  resto 5
+
+  Grupo   Arquitectura             sens Europa  sens resto         Δ_geo (IC 95 %, obs.)
+  I-al    EfficientNet-B0       O        0.390       0.263      +0.126  [+0.000, +0.258]
+  I-al                          B        0.481       0.574      -0.094  [-0.221, +0.029]
+  I-al    MobileNetV3-Large     O        0.364       0.378      -0.014  [-0.139, +0.109]
+  I-al                          B        0.740       0.708      +0.032  [-0.084, +0.144]
+  I-al    ResNet50              O        0.416       0.397      +0.018  [-0.114, +0.157]
+  I-al                          B        0.662       0.684      -0.022  [-0.146, +0.097]
+  I-al    ViT-S/16              O        0.403       0.364      +0.039  [-0.085, +0.165]
+  I-al                          B        0.623       0.722      -0.099  [-0.218, +0.021]
+  F2      EfficientNet-B0       O        0.415       0.400      +0.015  [-0.403, +0.430]
+  F2                            B        0.621       0.400      +0.221  [-0.202, +0.634]
+  F2      MobileNetV3-Large     O        0.477       0.600      -0.123  [-0.542, +0.300]
+  F2                            B        0.754       0.800      -0.046  [-0.287, +0.359]
+  F2      ResNet50              O        0.458       0.400      +0.058  [-0.367, +0.474]
+  F2                            B        0.695       0.800      -0.105  [-0.341, +0.301]
+  F2      ViT-S/16              O        0.466       0.400      +0.066  [-0.358, +0.477]
+  F2                            B        0.760       0.800      -0.040  [-0.273, +0.365]
+
+  Criterios (anexo 5, 3):
+    EfficientNet-B0      sens(I-al Europa) O 0.390: atajo NO explicado solo por geografia; region CONTRIBUYE
+    MobileNetV3-Large    sens(I-al Europa) O 0.364: atajo NO explicado solo por geografia; region sin evidencia de contribucion
+    ResNet50             sens(I-al Europa) O 0.416: atajo NO explicado solo por geografia; region sin evidencia de contribucion
+    ViT-S/16             sens(I-al Europa) O 0.403: atajo NO explicado solo por geografia; region sin evidencia de contribucion
+
+======================================================================
+  4. FUENTES QUE NINGUN MODELO VIO
+======================================================================
+  F1 iBOL: aegypti 119, albopictus 245
+  Arquitectura             Macro F1  sens ae  sens al  ae como ae  al como ae        dif. macro F1 B-O (IC)
+  EfficientNet-B0       O     0.358    0.899    0.135       0.899       0.865
+                        B     0.510    0.706    0.416       0.706       0.584      +0.152  [+0.100, +0.203]
+  MobileNetV3-Large     O     0.359    0.916    0.131       0.916       0.869
+                        B     0.686    0.655    0.739       0.655       0.261      +0.328  [+0.266, +0.389]
+  ResNet50              O     0.285    0.992    0.037       0.992       0.963
+                        B     0.454    0.479    0.461       0.479       0.539      +0.169  [+0.116, +0.223]
+  ViT-S/16              O     0.390    0.966    0.151       0.966       0.849
+                        B     0.513    0.857    0.347       0.857       0.653      +0.123  [+0.077, +0.169]
+
+  F2 ciudadanas: albopictus 359 (252 observadores), aegypti 9 (descriptivo)
+  Arquitectura          sens al O  sens al B           ΔF2 (IC 95 %, obs.)    al como ae O/B    sens ae O/B
+  EfficientNet-B0           0.415      0.618       +0.203  [+0.128, +0.281]    0.585/0.382    0.778/0.333
+  MobileNetV3-Large         0.479      0.755       +0.276  [+0.213, +0.337]    0.521/0.245    0.667/0.333
+  ResNet50                  0.457      0.696       +0.240  [+0.160, +0.316]    0.543/0.304    0.333/0.333
+  ViT-S/16                  0.465      0.760       +0.295  [+0.232, +0.353]    0.535/0.240    0.556/0.222
+
+  Criterios (anexo 5, 4.3):
+    EfficientNet-B0      F2: MEJORA FUERA DE INATURALIST; atajo en F2: O SI / B no;  F1 (B-O): mejora
+    MobileNetV3-Large    F2: MEJORA FUERA DE INATURALIST; atajo en F2: O SI / B no;  F1 (B-O): mejora
+    ResNet50             F2: MEJORA FUERA DE INATURALIST; atajo en F2: O SI / B no;  F1 (B-O): mejora
+    ViT-S/16             F2: MEJORA FUERA DE INATURALIST; atajo en F2: O SI / B no;  F1 (B-O): mejora
+
+  Cinco corridas (media ± DE): EfficientNet-B0 F1 0.367/0.537, F2 0.409/0.618; MobileNetV3-Large F1 0.330/0.533, F2 0.392/0.737; ResNet50 F1 0.372/0.534, F2 0.425/0.698; ViT-S/16 F1 0.357/0.553, F2 0.449/0.706  (O/B)
+
+======================================================================
+  5. BOOTSTRAP POR OBSERVADOR (analisis de sensibilidad)
+======================================================================
+  Arquitectura        medida                       valor       IC por observador      criterio
+  EfficientNet-B0     sens(I-al)                  +0.297        [+0.244, +0.349]              
+                      Δ_plataforma                +0.445        [+0.342, +0.548]        cumple
+                      sens(I-ae2)                 +0.836        [+0.788, +0.881]              
+                      Δ_descarga                  -0.030        [-0.108, +0.046]     NO cumple
+                      macro F1 iNat indep. (O)    +0.519        [+0.475, +0.558]              
+                      R (Anexo 4)                 +0.455        [+0.314, +0.599]        cumple
+                      ΔI (Anexo 4)                +0.252        [+0.172, +0.331]        cumple
+                      dif. macro F1 indep. (A4)   +0.129        [+0.073, +0.185]        cumple
+  MobileNetV3-Large   sens(I-al)                  +0.374        [+0.317, +0.436]              
+                      Δ_plataforma                +0.410        [+0.309, +0.506]        cumple
+                      sens(I-ae2)                 +0.849        [+0.802, +0.894]              
+                      Δ_descarga                  -0.080        [-0.167, -0.001]     NO cumple
+                      macro F1 iNat indep. (O)    +0.576        [+0.533, +0.620]              
+                      R (Anexo 4)                 +0.426        [+0.308, +0.541]        cumple
+                      ΔI (Anexo 4)                +0.343        [+0.272, +0.410]        cumple
+                      dif. macro F1 indep. (A4)   +0.039        [-0.014, +0.090]     NO cumple
+  ResNet50            sens(I-al)                  +0.402        [+0.345, +0.464]              
+                      Δ_plataforma                +0.454        [+0.361, +0.549]        cumple
+                      sens(I-ae2)                 +0.840        [+0.793, +0.884]              
+                      Δ_descarga                  -0.109        [-0.194, -0.025]     NO cumple
+                      macro F1 iNat indep. (O)    +0.590        [+0.548, +0.633]              
+                      R (Anexo 4)                 +0.588        [+0.475, +0.696]        cumple
+                      ΔI (Anexo 4)                +0.276        [+0.204, +0.350]        cumple
+                      dif. macro F1 indep. (A4)   +0.106        [+0.055, +0.161]        cumple
+  ViT-S/16            sens(I-al)                  +0.374        [+0.315, +0.434]              
+                      Δ_plataforma                +0.440        [+0.336, +0.541]        cumple
+                      sens(I-ae2)                 +0.824        [+0.774, +0.870]              
+                      Δ_descarga                  +0.008        [-0.071, +0.084]     NO cumple
+                      macro F1 iNat indep. (O)    +0.566        [+0.522, +0.610]              
+                      R (Anexo 4)                 +0.519        [+0.402, +0.628]        cumple
+                      ΔI (Anexo 4)                +0.322        [+0.251, +0.395]        cumple
+                      dif. macro F1 indep. (A4)   +0.132        [+0.078, +0.186]        cumple
+
+  Veredictos con IC por observador (compare con los registrados en los Anexos 2, 3 y 4;
+  si alguno difiere, se informa):
+    EfficientNet-B0      Anexo 2: atajo por plataforma;  Anexo 3: sin evidencia de ventaja;  Anexo 4: mitigacion efectiva
+    MobileNetV3-Large    Anexo 2: atajo por plataforma;  Anexo 3: sin evidencia de ventaja;  Anexo 4: sesgo desplazado
+    ResNet50             Anexo 2: atajo por plataforma;  Anexo 3: sin evidencia de ventaja;  Anexo 4: mitigacion efectiva
+    ViT-S/16             Anexo 2: atajo por plataforma;  Anexo 3: sin evidencia de ventaja;  Anexo 4: mitigacion efectiva
+
+  Resultados: fase7/anexo5/anexo5.json

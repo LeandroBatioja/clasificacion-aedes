@@ -1851,6 +1851,72 @@ Atajo residual: ninguna arquitectura balanceada (predicción de *aegypti* en I-a
 
 ---
 
+## Entrada 025 — Observaciones del tutor del 16/12/2026 y Anexo 5 (registro previo)
+
+**Fecha:** 2026-12-16
+**Protocolo:** `fase2/protocolo_evaluacion_anexo5.md` v1.0, SHA-256 `94a32d4dc1c1288ac188faf2874679526bc3a0fb81de7d6b562dc66090c5c360`. **Depósito:** Zenodo, doi:[10.5281/zenodo.25314189](https://doi.org/10.5281/zenodo.25314189) (16/12/2026), antes de la revisión de etiquetas, de descargar las imágenes de GBIF y de calcular ninguna medida nueva. El recuento previo de GBIF (`fase7/consultar_gbif.py`, solo conteos, sin descargas) queda en la sección 0 del anexo.
+**Scripts:** `fase7/preparar_verificacion.py`, `fase7/preparar_gbif.py` y `fase7/evaluar_anexo5.py` (verifican la huella del anexo; probados de punta a punta con datos simulados y respuestas de GBIF simuladas). No se entrena ningún modelo: se usan los 20 modelos originales (O) y los 20 balanceados (B).
+
+**Observaciones del tutor y respuesta.**
+
+| Observación | Respuesta |
+|---|---|
+| 1. Verificar las etiquetas de los 286 *albopictus* de iNaturalist con una muestra de 50–60 revisada a ciegas, y recalcular la sensibilidad solo con los confirmados | V: 60 de I-al y 60 de I-ae2 mezclados (V001–V120), revisión ciega con la clave de Rueda; la IA propone y el investigador decide |
+| 2. Separar plataforma y geografía (Europa frente al resto) y llamarlo "atajo por fuente" | G: Europa por geocodificación inversa de las coordenadas, sin Turquía ni Asia; Δ_geo con IC por observador; también en F2 |
+| 3. Evaluar la mitigación con una fuente que ningún modelo vio, o moderar resumen y conclusiones | F1 (iBOL, ambas especies, ADN) y F2 (fuentes ciudadanas no vistas: Observation.org, BugGuide, NABU\|naturgucker y otras) |
+| 4. Bootstrap por observador; unificar las cifras de Ecuador y los dos macro F1 de iNaturalist; "principalmente" en el resumen | O: IC por observador de las medidas con fotografías de iNaturalist (análisis de sensibilidad); los cambios de texto se hacen con los resultados |
+
+**Decisiones del autor (16/12/2026).** Verificación con 60 + 60 mezclados; Europa solo países europeos (sin Turquía ni Asia); opción A para la observación 3 (F1 + F2).
+
+**Enmienda 1 (17/12/2026)** — `fase2/protocolo_evaluacion_anexo5_enmienda1.md` v1.0, SHA-256 `1469bbf8805510d7ae058e0b6059183288e7b495450bc3670eae437b2bfb2903`; depositada en Zenodo como versión 1.1 del registro del Anexo 5, doi:[10.5281/zenodo.25315946](https://doi.org/10.5281/zenodo.25315946) (17/12/2026), antes de la revisión visual de GBIF y de ejecutar ningún modelo sobre esas imágenes.
+- Motivo: tras la descarga (F1 69 + 60; F2 73 *albopictus* + 10 *aegypti*), 53 de los 73 *albopictus* de F2 eran miniaturas de 125 px de BugGuide (GBIF solo publica la miniatura; las 61 exclusiones por E2 eran todas de BugGuide), y 346 de 542 ocurrencias de F2 *albopictus*, 57 de iBOL *aegypti* y 190 de iBOL *albopictus* quedaban fuera solo por licencia ND o SA.
+- Cambios: (E1) se admite cualquier licencia Creative Commons, porque las imágenes solo se evalúan y no se redistribuyen; (E2) se excluye BugGuide de F2; (E3) la revisión ciega V001–V120 la hizo el investigador sin propuesta de IA (57 *aegypti*, 50 *albopictus*, 13 indeterminables), y la declaración de IA no incluye esta verificación. Decisión del autor: opción "licencias + sin BugGuide".
+
+---
+
+## Entrada 026 — Resultados del Anexo 5: etiquetas, fuente y fuentes no vistas
+
+**Fecha:** 2026-12-17
+**Ejecución:** `fase7/evaluar_anexo5.py` (log en `fase7/anexo5/log_anexo5.txt`; resultados en `fase7/anexo5/anexo5.json`), con las huellas del Anexo 5 (`94a32d4d…c360`) y de la Enmienda 1 (`1469bbf8…2903`) verificadas. Corridas medianas: O 46/43/44/46 y B 45/44/46/42 (EfficientNet-B0, MobileNetV3-Large, ResNet50, ViT-S/16). 2.000 réplicas, semilla 42.
+
+**Datos.**
+- V: 60 de I-al y 60 de I-ae2, revisados a ciegas por el autor (Enmienda 1, E3).
+- G: I-al con 77 observaciones de Europa (FR 24, ES 17, IT 16…) y 209 del resto (US 156).
+- F1 (iBOL): 126 + 250 seleccionadas; tras depuración y revisión visual, 119 *aegypti* y 245 *albopictus*.
+- F2 (fuentes ciudadanas, sin BugGuide): 370 *albopictus* y 9 *aegypti* seleccionadas (máximo 10 por observador); tras depuración y revisión visual, 359 *albopictus* (252 observadores; 354 de Europa) y 9 *aegypti*.
+- Depuración de GBIF: 6 duplicados MD5 dentro de GBIF, 1 E5, 2 E6, 2 descargas fallidas; revisión visual: 12 imágenes no adultas.
+
+**Resultados (O = original, B = balanceado; corrida mediana).**
+
+| Medida | EfficientNet-B0 | MobileNetV3-Large | ResNet50 | ViT-S/16 |
+|---|---|---|---|---|
+| V I-al: confirmadas / discrepantes / indeterminables | 33 / 21 / 6 | | | |
+| V I-ae2: confirmadas / discrepantes / indeterminables | 36 / 17 / 7 | | | |
+| Sens. I-al, 60 → solo confirmadas (O) | 0,367 → 0,424 | 0,350 → 0,394 | 0,483 → 0,455 | 0,367 → 0,364 |
+| Sens. I-al, 60 → solo confirmadas (B) | 0,583 → 0,667 | 0,750 → 0,758 | 0,683 → 0,636 | 0,717 → 0,636 |
+| Sens. I-ae2, 60 → solo confirmadas (O) | 0,817 → 0,833 | 0,767 → 0,778 | 0,850 → 0,833 | 0,750 → 0,806 |
+| Sens. I-al Europa / resto (O) | 0,390 / 0,263 | 0,364 / 0,378 | 0,416 / 0,397 | 0,403 / 0,364 |
+| Δ_geo (O), IC por observador | +0,126 [0,000; 0,258] | −0,014 [−0,139; 0,109] | +0,018 [−0,114; 0,157] | +0,039 [−0,085; 0,165] |
+| F1 macro F1 O → B | 0,358 → 0,510 | 0,359 → 0,686 | 0,285 → 0,454 | 0,390 → 0,513 |
+| F1 diferencia B − O (IC) | +0,152 [0,100; 0,203] | +0,328 [0,266; 0,389] | +0,169 [0,116; 0,223] | +0,123 [0,077; 0,169] |
+| F1 *albopictus* llamados *aegypti*, O → B | 0,865 → 0,584 | 0,869 → 0,261 | 0,963 → 0,539 | 0,849 → 0,653 |
+| F1 sens. *aegypti* O → B | 0,899 → 0,706 | 0,916 → 0,655 | 0,992 → 0,479 | 0,966 → 0,857 |
+| F2 sens. *albopictus* O → B | 0,415 → 0,618 | 0,479 → 0,755 | 0,457 → 0,696 | 0,465 → 0,760 |
+| ΔF2 (IC por observador) | +0,203 [0,128; 0,281] | +0,276 [0,213; 0,337] | +0,240 [0,160; 0,316] | +0,295 [0,232; 0,353] |
+| F2 sens. *aegypti* (9, descriptivo) O → B | 0,778 → 0,333 | 0,667 → 0,333 | 0,333 → 0,333 | 0,556 → 0,222 |
+
+**Criterios del Anexo 5.**
+1. **Etiquetas (V).** Con solo las confirmadas, la sensibilidad de los modelos O en I-al sigue por debajo de 0,5 (0,36–0,45): las etiquetas no explican el atajo. La diferencia frente a las 60 llega a 0,08 en alguna arquitectura (EfficientNet-B0 O +0,058 y B +0,083; ViT-S/16 B −0,080), en ambos sentidos y muy por debajo del ancho del IC (≈ 0,35). Discrepancias > 10 % en ambos grupos (35 % y 28 %): limitación. Su magnitud y su simetría apuntan más a la dificultad de identificar la especie en fotografías ciudadanas sin formación entomológica que a errores de iNaturalist; no se interpretan como tasa de error de las etiquetas.
+2. **Fuente frente a geografía (G).** sens(I-al Europa) en O < 0,5 en las cuatro arquitecturas: el atajo no se explica solo por geografía. La región contribuye según el criterio solo en EfficientNet-B0 (Δ_geo = +0,126, IC con límite inferior 0,000). En F2 el grupo "resto" tiene 5 imágenes: solo descriptivo. Se denomina "atajo por fuente".
+3. **Fuentes no vistas (F).** F2: mejora fuera de iNaturalist en las cuatro arquitecturas (ΔF2 ≥ 0,10 con IC que excluye 0); el atajo se extiende a F2 en los modelos O (más de la mitad de los *albopictus* clasificados como *aegypti*) y no en los B. F1: mejora en las cuatro (B − O ≥ 0,05 con IC que excluye 0), pero el rendimiento absoluto sigue siendo bajo (macro F1 0,45–0,69; exactitud balanceada de ResNet50 B 0,470) y parte de la mejora es desplazamiento hacia *albopictus* (baja la sensibilidad de *aegypti*).
+4. **Bootstrap por observador (O).** No cambia ningún veredicto: atajo por plataforma en las cuatro (Anexo 2); sin ventaja por descarga (Anexo 3); mitigación efectiva en EfficientNet-B0, ResNet50 y ViT-S/16 y sesgo desplazado en MobileNetV3-Large (Anexo 4). Macro F1 de iNaturalist independiente (O): 0,519–0,590.
+
+**Interpretación.** El atajo es por fuente (el estilo de la fotografía ciudadana frente al de Mosquito Alert), no por el país ni por errores de etiqueta: los modelos originales llaman *aegypti* a la mayoría de los *albopictus* fotografiados por ciudadanos también en Europa y en fuentes que nunca vieron. El balance de plataformas reduce el atajo también fuera de iNaturalist, pero no basta para generalizar a ejemplares de colección (iBOL); en el artículo, la mitigación se presenta como reducción parcial del sesgo, no como solución.
+
+**Pendiente.** Actualizar el artículo (métodos, resultados, discusión, resumen y conclusiones) tras las nuevas observaciones del tutor.
+
+---
+
 ## Anexo — Inventario de archivos generados
 
 > Todo archivo nuevo o modificado se registra aquí en el momento de su creación.
@@ -2004,6 +2070,13 @@ Atajo residual: ninguna arquitectura balanceada (predicción de *aegypti* en I-a
 | 2026-12-11 | F7 | `fase7/mitigacion/particion/`, `reporte_particion_balanceada.json`, `albopictus_mosquito_alert_retirados.csv` | Datos | Partición balanceada |
 | 2026-12-11 | F7 | `fase7/mitigacion/definitivas/` | Modelos | 20 corridas con la partición balanceada (`resumen_definitivas.json`) |
 | 2026-12-11 | F7 | `fase7/mitigacion/` (`mitigacion.json`, `log_mitigacion.txt`, `predicciones/`) | Datos y evidencia | Resultados del Anexo 4 |
+| 2026-12-16 | F7 | `fase2/protocolo_evaluacion_anexo5.md` | Protocolo | Anexo 5 v1.0 (doi:10.5281/zenodo.25314189) |
+| 2026-12-16 | F7 | `fase7/consultar_gbif.py`, `fase7/consulta_gbif.json` | Código y evidencia | Recuento previo de GBIF (solo conteos) |
+| 2026-12-17 | F7 | `fase2/protocolo_evaluacion_anexo5_enmienda1.md` | Protocolo | Enmienda 1 del Anexo 5 (doi:10.5281/zenodo.25315946) |
+| 2026-12-17 | F7 | `fase7/preparar_verificacion.py`, `fase7/preparar_gbif.py`, `fase7/evaluar_anexo5.py` | Código | Scripts del Anexo 5 |
+| 2026-12-17 | F7 | `fase7/anexo5/verificacion/` | Datos | Revisión ciega de etiquetas (`clave.csv`, `revision.csv`, `codigos.csv`) |
+| 2026-12-17 | F7 | `fase7/anexo5/gbif/` | Datos | Procedencia, exclusiones, revisión visual y listas F1 y F2 |
+| 2026-12-17 | F7 | `fase7/anexo5/` (`anexo5.json`, `log_anexo5.txt`, `log_gbif.txt`, `predicciones/`) | Datos y evidencia | Resultados del Anexo 5 |
 | 2026-12-02 | F6 | `fase3/preparar_inat_albopictus.py` | Script | Descarga, depuración y revisión de *Ae. albopictus* de iNaturalist (Anexo 2, A) |
 | 2026-12-02 | F6 | `fase6/evaluar_tutor.py` | Script | Análisis A, B y C del Anexo 2 |
 | 2026-12-02 | F6 | `fase6/tutor/inat_albopictus/` | Datos y evidencia | Procedencia, exclusiones, hojas de revisión y lista final (286) de *Ae. albopictus* de iNaturalist; imágenes en `DATASETS/7-INATURALIST-ALBOPICTUS/` |
@@ -2053,6 +2126,7 @@ Las fechas de las filas de F3 se reconstruyeron el 2026-09-27 a partir de la fec
 | 2026-11-24 | F5 | La RAM pico se mide con `ru_maxrss`, que es el máximo acumulado del proceso, no el de cada corrida. Como las 20 corridas (y las cuatro del piloto) se ejecutaron en un solo proceso, cada valor arrastra el de las anteriores: solo es propio de una arquitectura cuando sube respecto al anterior (EfficientNet-B0 y ResNet50). Los 1.676 MB de MobileNetV3-Large y los 1.860 MB de ViT-S/16 son solo cotas superiores. Tampoco incluye los 2 procesos de lectura | Medir la RAM de cada arquitectura en un proceso aparte durante la Fase 6, cargando el *checkpoint* de la corrida mediana | No en los modelos ni en las métricas de clasificación. Sí en la medida de RAM del piloto y de la Fase 5, que no se usa para comparar |
 | 2026-11-25 | F6 | El primer intento de `evaluar.py` se detuvo en Grad-CAM (`KeyError`): en Ong, las dos especies tienen archivos con el mismo nombre (p. ej., `ong__7.jpg`) y el script buscaba la imagen solo por su nombre | Clave por especie y nombre en Grad-CAM y en la lectura de predicciones guardadas. Se relanzó la evaluación completa, que recalculó las predicciones de los 20 modelos | No: las métricas ya se calculaban sobre la lista de prueba ordenada. La inferencia es determinista y los resultados registrados son los de la ejecución completa |
 | 2026-11-25 | F6 | El "pico del proceso" de la medida de eficiencia es igual en las cuatro arquitecturas (1.497 MB): `ru_maxrss` conserva el máximo del proceso padre al lanzar el subproceso | Se usa la RAM residente (base y tras la inferencia), que sí es propia de cada arquitectura | No |
+| 2026-12-17 | F7 | GBIF publica solo miniaturas de 125 px de las fotografías de BugGuide (53 de los 73 *albopictus* de F2 aceptados con los filtros del Anexo 5 v1.0) y las licencias ND/SA dejaban fuera la mayoría de F1 y F2 | Enmienda 1 depositada en Zenodo antes de la revisión visual y de evaluar: cualquier licencia Creative Commons, sin BugGuide | No (cambió los datos de F1 y F2 antes de evaluar) |
 | 2026-10-24 | F3 | `verificacion_morfologica.py` v1 y v2 sobrescritas | Cambios descritos en el encabezado del script y en esta entrada | No |
 | 2026-10-24 | F3 | `consolidar_conjunto.py` v2 sobrescribió la v1 en la misma ruta | La v1 se conserva en el paquete de entrega de las Fases 2 y 3 y en los archivos del proyecto | No |
 
@@ -2105,5 +2179,7 @@ Las fechas de las filas de F3 se reconstruyeron el 2026-09-27 a partir de la fec
 | 2026-12-08 | Artículo (JCS&T), Métodos, Resultados, Discusión, Conclusiones y resúmenes | Hecho: resultados del Anexo 3 (plataforma frente a país), Tabla 5 y Figura 3 actualizadas (Entrada 022) | Observación del tutor del 08/12/2026 |
 | 2026-12-10 | Artículo (JCS&T), título, resúmenes, Métodos, Resultados, Discusión y Conclusiones | Hecho, salvo los resultados de la mitigación: título y textos en torno al *shortcut learning*, tabla principal por plataforma, Ecuador a limitaciones y trabajo futuro (Entrada 023) | Observaciones del tutor del 10/12/2026 |
 | 2026-12-11 | Artículo (JCS&T), resultados de la mitigación | Hecho: sección 3.3, Tabla 5, Figura 4, discusión, conclusiones y resúmenes (Entrada 024) | Observación 2 del tutor del 10/12/2026 |
+| 2026-12-13 | Artículo (JCS&T), resúmenes, Introducción y Métodos; paquete para Overleaf | Hecho: texto reescrito por el autor incorporado, con correcciones de datos y ortografía; ORCID del autor; tutores pendientes; `references.bib` con enlace DOI en cada referencia; paquete `main.tex` + `jcst.cls` + `IEEEtran.bst` + `figuras/` | Plantilla JCS&T v1.12 |
+| 2026-12-17 | Artículo (JCS&T), resultados del Anexo 5 | Pendiente: se incorporan junto con las nuevas observaciones del tutor (Entrada 026) | Observaciones del tutor del 16/12/2026 |
 
 ¹ Fecha exacta no recuperable (ver nota del inventario).
