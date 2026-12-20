@@ -1917,6 +1917,28 @@ Atajo residual: ninguna arquitectura balanceada (predicción de *aegypti* en I-a
 
 ---
 
+## Entrada 027 — Observaciones del tutor del 19/12/2026 y versión del artículo con el Anexo 5
+
+**Fecha:** 2026-12-19
+**Observaciones del tutor y respuesta** (`articulo.tex`, `Batioja_articulo_JCST_word.docx` y paquete de Overleaf; 15 páginas, límite de la revista).
+
+| Observación | Respuesta |
+|---|---|
+| Palabras clave con *Ae. albopictus* | Lista propuesta por el tutor: *Aedes aegypti*, *Aedes albopictus*, Deep learning, Shortcut learning, Transfer learning (y su versión en español) |
+| Objetivo general en una oración independiente | Párrafo propio al final de la Introducción, con la redacción del tutor; aportes renumerados (i)–(iv) con las fuentes no vistas |
+| Resumen con menos cifras; precisar que la mitigación no mejoró de forma significativa en los cuatro modelos | Resúmenes reescritos con una sola cifra (macro F1 interno de ViT-S/16); criterio de mitigación cumplido en tres arquitecturas, no en MobileNetV3-Large; "atienden principalmente al ejemplar, aunque el fondo solo también superó el azar en tres" (observación del 16/12). Abstract 194 palabras, Resumen 199 |
+| Obs. 1: verificación con IA | Párrafo ampliado: Claude Opus 5.5 (dato del autor), instrucción (aegypti, albopictus o indeterminable, sin etiqueta; categorías del protocolo con "otro"), 112 propuestas revisadas (108 confirmadas, 4 decididas), 288 indeterminables no revisadas, reclasificación de Dryad tras conocer la clave, y que no equivale a la validación de un especialista; limitación en la Discusión; declaración de IA actualizada (la revisión del Anexo 5 fue sin IA) |
+| Obs. 2: registro público | Siete documentos: los dos primeros solo con huella SHA-256 (partición, entrenamiento y evaluación interna no registrados públicamente antes); Anexos 2 a 5 y Enmienda 1 en Zenodo con fecha verificable; la enmienda, posterior a la descarga y anterior a la evaluación |
+| Obs. 3: diagrama de la metodología | Nueva Figura 1 (`figuras/metodologia.png`): cinco etapas internas y cuatro pruebas registradas en Zenodo |
+| a. Corrida mediana frente a cinco corridas | Regla explícita en Métodos ("cinco corridas" = media ± DE; el resto, corrida mediana); en la mitigación se nombran ambos valores de ViT-S/16 (0,697 y 0,723) |
+| b. MobileNetV3-Large | Visible en resumen, resultados ("no cumplió el criterio"), discusión y conclusiones |
+| Discusión | Comparación con casos de atajos documentados (Zech 2018, DeGrave 2021, Beery 2018, Winkler 2019; DOI verificados); separación entre lo comprobado y las hipótesis; párrafo sobre las consecuencias en una aplicación real; sin comparar exactitudes de otros trabajos con macro F1 |
+| Conclusiones | Cuatro párrafos (objetivo, resultados, aporte e implicaciones, limitaciones y trabajo futuro), casi sin cifras; sin "eliminó la brecha" |
+
+**Además (observaciones del 16/12 y Anexo 5):** nueva sección 3.4 y Tabla 6 con la revisión de etiquetas, Europa frente al resto, iBOL y fuentes ciudadanas; métodos del Anexo 5 y su enmienda; "atajo por fuente"; Ecuador explicado una sola vez, en Limitaciones (127 imágenes, 71 *aegypti* de grado de investigación de 19 observaciones); un solo macro F1 de iNaturalist (0,519–0,590; se retira 0,475–0,537); intervalos por observador sin cambio de veredictos; disponibilidad de datos con los cinco DOI. Para respetar las 15 páginas se redujeron tres figuras (Figs. 2, 3 y 5) y se acortaron frases sin quitar datos.
+
+---
+
 ## Anexo — Inventario de archivos generados
 
 > Todo archivo nuevo o modificado se registra aquí en el momento de su creación.
@@ -2180,6 +2202,7 @@ Las fechas de las filas de F3 se reconstruyeron el 2026-09-27 a partir de la fec
 | 2026-12-10 | Artículo (JCS&T), título, resúmenes, Métodos, Resultados, Discusión y Conclusiones | Hecho, salvo los resultados de la mitigación: título y textos en torno al *shortcut learning*, tabla principal por plataforma, Ecuador a limitaciones y trabajo futuro (Entrada 023) | Observaciones del tutor del 10/12/2026 |
 | 2026-12-11 | Artículo (JCS&T), resultados de la mitigación | Hecho: sección 3.3, Tabla 5, Figura 4, discusión, conclusiones y resúmenes (Entrada 024) | Observación 2 del tutor del 10/12/2026 |
 | 2026-12-13 | Artículo (JCS&T), resúmenes, Introducción y Métodos; paquete para Overleaf | Hecho: texto reescrito por el autor incorporado, con correcciones de datos y ortografía; ORCID del autor; tutores pendientes; `references.bib` con enlace DOI en cada referencia; paquete `main.tex` + `jcst.cls` + `IEEEtran.bst` + `figuras/` | Plantilla JCS&T v1.12 |
-| 2026-12-17 | Artículo (JCS&T), resultados del Anexo 5 | Pendiente: se incorporan junto con las nuevas observaciones del tutor (Entrada 026) | Observaciones del tutor del 16/12/2026 |
+| 2026-12-17 | Artículo (JCS&T), resultados del Anexo 5 | Hecho el 19/12 (Entrada 027) | Observaciones del tutor del 16/12/2026 |
+| 2026-12-19 | Artículo (JCS&T): palabras clave, objetivo, resúmenes, verificación con IA, registro de protocolos, Figura 1 (metodología), sección 3.4 y Tabla 6, discusión y conclusiones | Hecho (Entrada 027) | Observaciones del tutor del 16/12 y del 19/12/2026 |
 
 ¹ Fecha exacta no recuperable (ver nota del inventario).
