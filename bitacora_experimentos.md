@@ -2001,7 +2001,7 @@ Atajo residual: ninguna arquitectura balanceada (predicción de *aegypti* en I-a
 
 **Entrega y DOI del código:** `preparar_entrega.py` v6 agrega el Anexo 6 (protocolo, `revision_R2.csv`, predicciones con probabilidades, `anexo6.json` y logs; sin la copia del paquete del revisor ni imágenes), `CITATION.cff` y la carpeta `release/` con los ocho modelos de las corridas medianas (originales y balanceados) y `SHA256SUMS.txt`. Probado con un proyecto simulado (huellas de los siete protocolos verificadas, `CITATION.cff` válido según el esquema 1.2.0). El repositorio se archiva en Zenodo mediante la integración con GitHub al publicar la versión v1.0.0, que da el DOI del código citado en el artículo; el DOI se anota en esta entrada cuando Zenodo lo asigne.
 
-**DOI del código (v1.0.0):** pendiente.
+**DOI del código (v1.0.0):** doi:[10.5281/zenodo.25586926](https://doi.org/10.5281/zenodo.25586926) (23/12/2026), versión `v1.0.0` publicada en GitHub con los ocho modelos y `SHA256SUMS.txt` adjuntos, y archivada en Zenodo por la integración con GitHub en la cuenta del autor. Citado en la disponibilidad de datos del manuscrito.
 
 ---
 
