@@ -1917,6 +1917,94 @@ Atajo residual: ninguna arquitectura balanceada (predicción de *aegypti* en I-a
 
 ---
 
+## Entrada 027 — Observaciones del tutor del 19/12/2026 y versión del artículo con el Anexo 5
+
+**Fecha:** 2026-12-19
+**Observaciones del tutor y respuesta** (`articulo.tex`, `Batioja_articulo_JCST_word.docx` y paquete de Overleaf; 15 páginas, límite de la revista).
+
+| Observación | Respuesta |
+|---|---|
+| Palabras clave con *Ae. albopictus* | Lista propuesta por el tutor: *Aedes aegypti*, *Aedes albopictus*, Deep learning, Shortcut learning, Transfer learning (y su versión en español) |
+| Objetivo general en una oración independiente | Párrafo propio al final de la Introducción, con la redacción del tutor; aportes renumerados (i)–(iv) con las fuentes no vistas |
+| Resumen con menos cifras; precisar que la mitigación no mejoró de forma significativa en los cuatro modelos | Resúmenes reescritos con una sola cifra (macro F1 interno de ViT-S/16); criterio de mitigación cumplido en tres arquitecturas, no en MobileNetV3-Large; "atienden principalmente al ejemplar, aunque el fondo solo también superó el azar en tres" (observación del 16/12). Abstract 194 palabras, Resumen 199 |
+| Obs. 1: verificación con IA | Párrafo ampliado: Claude Opus 5.5 (dato del autor), instrucción (aegypti, albopictus o indeterminable, sin etiqueta; categorías del protocolo con "otro"), 112 propuestas revisadas (108 confirmadas, 4 decididas), 288 indeterminables no revisadas, reclasificación de Dryad tras conocer la clave, y que no equivale a la validación de un especialista; limitación en la Discusión; declaración de IA actualizada (la revisión del Anexo 5 fue sin IA) |
+| Obs. 2: registro público | Siete documentos: los dos primeros solo con huella SHA-256 (partición, entrenamiento y evaluación interna no registrados públicamente antes); Anexos 2 a 5 y Enmienda 1 en Zenodo con fecha verificable; la enmienda, posterior a la descarga y anterior a la evaluación |
+| Obs. 3: diagrama de la metodología | Nueva Figura 1 (`figuras/metodologia.png`): cinco etapas internas y cuatro pruebas registradas en Zenodo |
+| a. Corrida mediana frente a cinco corridas | Regla explícita en Métodos ("cinco corridas" = media ± DE; el resto, corrida mediana); en la mitigación se nombran ambos valores de ViT-S/16 (0,697 y 0,723) |
+| b. MobileNetV3-Large | Visible en resumen, resultados ("no cumplió el criterio"), discusión y conclusiones |
+| Discusión | Comparación con casos de atajos documentados (Zech 2018, DeGrave 2021, Beery 2018, Winkler 2019; DOI verificados); separación entre lo comprobado y las hipótesis; párrafo sobre las consecuencias en una aplicación real; sin comparar exactitudes de otros trabajos con macro F1 |
+| Conclusiones | Cuatro párrafos (objetivo, resultados, aporte e implicaciones, limitaciones y trabajo futuro), casi sin cifras; sin "eliminó la brecha" |
+
+**Además (observaciones del 16/12 y Anexo 5):** nueva sección 3.4 y Tabla 6 con la revisión de etiquetas, Europa frente al resto, iBOL y fuentes ciudadanas; métodos del Anexo 5 y su enmienda; "atajo por fuente"; Ecuador explicado una sola vez, en Limitaciones (127 imágenes, 71 *aegypti* de grado de investigación de 19 observaciones); un solo macro F1 de iNaturalist (0,519–0,590; se retira 0,475–0,537); intervalos por observador sin cambio de veredictos; disponibilidad de datos con los cinco DOI. Para respetar las 15 páginas se redujeron tres figuras (Figs. 2, 3 y 5) y se acortaron frases sin quitar datos.
+
+---
+
+## Entrada 028 — Observaciones del tutor del 22/12/2026 y Anexo 6 (registro previo)
+
+**Fecha:** 2026-12-22
+**Protocolo:** `fase2/protocolo_evaluacion_anexo6.md` v1.0, SHA-256 `02b88f03cc94f3185ed4730cd5be635591709e0e7d623df6258a94968c58ea0e`; depositado en Zenodo, doi:[10.5281/zenodo.25551445](https://doi.org/10.5281/zenodo.25551445) (22/12/2026), antes de entregar las imágenes al segundo revisor y de calcular ninguna medida nueva.
+**Guía del segundo revisor:** `fase7/anexo6/guia_revisor2.pdf` (Apéndice A del anexo con un esquema del escudo dibujado para la guía), SHA-256 `ebe5806a778377b4c83e7124f8b68c25826a21b24eac3794f3f0d753219ef9ee`.
+**Scripts:** `fase7/preparar_revisor2.py` (paquete sin `clave.csv` ni `revision.csv`) y `fase7/evaluar_anexo6.py` (`--solo-M` antes de recibir la segunda revisión), probados con datos simulados.
+
+**Observaciones del tutor (22/12/2026).** (1) Informar el criterio de etiquetas del Anexo 5 tal como se registró (no se cumple en 4 de 16 comparaciones), bajar el tono e incluir los IC por observador de O y B y de ambas especies en la Tabla 6. (2) Las discrepancias del 35 y 28 % son una explicación alternativa posible (ruido de etiquetas también en los *Ae. aegypti* de iNaturalist del entrenamiento): revisión a ciegas por un especialista o, si no es posible, por un segundo revisor con clave, con kappa y análisis de peor y mejor caso. (3) En F2 solo hay *Ae. albopictus*: AUC ROC y tasa de predicción de *Ae. aegypti* en iBOL y en el subconjunto independiente de 524, para O y B; reescribir el resumen; decir en 2.3 que la enmienda se hizo sabiendo que F2 quedaba en unas 20 imágenes. (4) Unificar "atajo por fuente"; el IC de EfficientNet-B0 en Europa queda en el límite. (5) Tabla 1, jerarquía en el subconjunto independiente y Tabla 8. Además: cambio de revista a *Ecological Informatics* (elsarticle a una columna, highlights, resumen ≤ 400 palabras, ≤ 7.000 palabras, inglés, declaración de IA con traducción, tutor como coautor y autor de correspondencia, DOI del código en Zenodo, más contexto ecológico).
+
+**Decisión del autor (22/12/2026).** No hay especialistas disponibles en estas fechas (INSPI, PUCE); el segundo revisor será el tutor que propuso el tema (coautor, no entomólogo), a ciegas y con la guía del Apéndice A. Se declarará así y el tono se baja igual.
+
+**Comprobaciones previas (sin datos nuevos).** Tabla 1: las 30 exclusiones son 6 discrepantes y 26 larvas, con 2 larvas también entre las discrepantes (29 *Ae. aegypti* + 1 *Ae. albopictus*); el texto debe decirlo. Jerarquía en el subconjunto independiente: ResNet50 (0,590) y MobileNetV3-Large (0,576) empatan en macro F1 (< 0,02) y en sensibilidad en *Ae. aegypti* (0,840 y 0,849, < 0,02), y el tercer nivel (menor DE en cinco corridas) elige ResNet50. IC de Δ_geo de EfficientNet-B0: límite inferior +0,0001, que excluye el cero por un margen mínimo.
+
+---
+
+## Entrada 029 — Resultados del Anexo 6, parte M (capacidad discriminativa)
+
+**Fecha:** 2026-12-22
+**Ejecución:** `python -u fase7/evaluar_anexo6.py --solo-M` (log en `fase7/anexo6/log_anexo6_M.txt`; resultados en `fase7/anexo6/anexo6_M.json`), huella del Anexo 6 verificada. Predicciones de los 20 modelos O sobre las 524 imágenes de iNaturalist repetidas con probabilidades (`fase7/anexo6/predicciones_O_inat/`): **0 diferencias** de clase con las guardadas en los Anexos 2 y 3.
+
+| Arquitectura | iBOL AUC O → B | ΔAUC (IC) | Tasa *aegypti* O → B (real 0,327) | iNat. indep. AUC O → B | ΔAUC (IC) | Tasa *aegypti* O → B (real 0,454) |
+|---|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,491 → 0,568 | +0,077 [0,010; 0,143] | 0,876 → 0,624 | 0,679 → 0,746 | +0,067 [0,014; 0,120] | 0,763 → 0,595 |
+| MobileNetV3-Large | 0,623 → 0,713 | +0,090 [0,004; 0,175] | 0,885 → 0,390 | 0,663 → 0,695 | +0,031 [−0,021; 0,085] | 0,727 → 0,387 |
+| ResNet50 | 0,641 → 0,492 | −0,149 [−0,227; −0,066] | 0,973 → 0,519 | 0,667 → 0,761 | +0,094 [0,039; 0,149] | 0,708 → 0,502 |
+| ViT-S/16 | 0,585 → 0,724 | +0,139 [0,079; 0,197] | 0,887 → 0,720 | 0,717 → 0,771 | +0,054 [0,001; 0,106] | 0,716 → 0,485 |
+
+**Veredictos (Anexo 6, 3.3).** iBOL: EfficientNet-B0, MobileNetV3-Large y ViT-S/16 discriminan mejor y predicen más *albopictus*; ResNet50, mejora por corrimiento (su AUC baja). iNaturalist independiente: EfficientNet-B0, ResNet50 y ViT-S/16 discriminan mejor y predicen más *albopictus*; MobileNetV3-Large, mejora por corrimiento. En las ocho combinaciones, la tasa de predicción de *aegypti* bajó con IC que excluye el cero. F2 (solo *albopictus*): tasa de *aegypti* O 0,521–0,585, B 0,240–0,382.
+
+**Interpretación.** La sospecha del tutor se confirma en parte: el aumento de la sensibilidad en *albopictus* incluye un corrimiento de las predicciones hacia esa especie en todas las arquitecturas, y la discriminación mejora en tres de cuatro en cada conjunto, no en las mismas, y sigue siendo modesta (AUC ≤ 0,771). El ResNet50 original tenía AUC 0,641 en iBOL clasificando como *aegypti* el 97 %: parte del fallo en fuentes nuevas es de umbral. En cinco corridas, la AUC media de ResNet50 B en iBOL supera a la de O (0,602 frente a 0,557), lo que indica variabilidad entre semillas; el veredicto registrado (corrida mediana) no cambia.
+
+**Artículo (versión en curso, español).** Unificado "atajo por fuente" (Δ_fuente, antes Δ_plataforma); Tabla 1 explicada (2 larvas entre las 6 discrepantes); jerarquía en el subconjunto independiente explicada (empates en macro F1 y sensibilidad en *aegypti*, desempate por DE); Tabla de control aclarada (Δ usa la prueba completa); criterio de etiquetas del Anexo 5 informado tal como se registró (no se cumple en 4 de 16) con nueva tabla de IC por observador para O y B y ambas especies; IC de EfficientNet-B0 en Europa descrito como margen mínimo; frase de la enmienda en Métodos; métodos del Anexo 6; nueva tabla de AUC; resumen, discusión y conclusiones reescritos (corrimiento hacia *albopictus*, explicación alternativa por ruido de etiquetas); contexto ecológico (GBIF, mapas de distribución, *albopictus* invasor) con seis referencias nuevas de DOI verificado. Pendiente: resultados del segundo revisor, recorte a unas 7.000 palabras, traducción y formato de *Ecological Informatics*.
+
+---
+
+## Entrada 030 — Resultados del Anexo 6, parte R2 (segundo revisor de etiquetas)
+
+**Fecha:** 2026-12-23
+**Revisión:** el tutor de la investigación (coautor, no entomólogo) revisó a ciegas las 120 imágenes V001–V120 con la guía del Apéndice A y devolvió `revision_R2.csv` el 23/12/2026 (120 decisiones válidas: 44 *albopictus*, 39 *aegypti*, 37 indeterminables). Indicó que en el artículo se declare que no es entomólogo y que es coautor, y que la solicitud al INSPI o a Biología de la PUCE queda para la versión revisada si la revista la pide.
+**Ejecución:** `python -u fase7/evaluar_anexo6.py` (log en `fase7/anexo6/log_anexo6.txt`; resultados en `fase7/anexo6/anexo6.json`), huella del Anexo 6 verificada; la parte M coincide con la Entrada 029.
+
+**Acuerdo entre revisores.** Kappa de Cohen (tres categorías, 120 imágenes) 0,292 [0,166; 0,418], acuerdo del 53,3 %: banda baja, la revisión de etiquetas con fotografías de campo no se considera fiable (Anexo 6, 2.3). Kappa en las 78 imágenes determinables para ambos: 0,439 [0,226; 0,630]. Tabla cruzada R1 × R2 (aegypti / albopictus / indeterminable): R1 aegypti 28 / 14 / 15; R1 albopictus 8 / 28 / 14; R1 indeterminable 3 / 2 / 8.
+
+**Acuerdo con la etiqueta.** I-al: R1 33 confirmadas, 21 discrepantes, 6 indeterminables (39 % de discrepancias sobre las determinables); R2 40, 2 y 18 (5 %). I-ae2: R1 36, 17 y 7 (32 %); R2 37, 4 y 19 (10 %). Confirmadas por ambos: 26 (I-al) y 27 (I-ae2).
+
+**Sensibilidad de los modelos O en I-al.** Con las confirmadas por ambos: EfficientNet-B0 0,346 [0,160; 0,538], MobileNetV3-Large 0,385 [0,192; 0,577], ResNet50 0,423 [0,240; 0,600], ViT-S/16 0,269 [0,111; 0,444]; con las confirmadas por R2: 0,275 / 0,325 / 0,425 / 0,300. Cotas de peor y mejor caso: 0,191–0,564, 0,204–0,568, 0,262–0,659 y 0,156–0,537. Criterio (2.3): la cota superior supera 0,5 en las cuatro: **los errores de etiqueta no se pueden descartar como explicación**. Criterio del Anexo 5 con las confirmadas por ambos (diferencia < 0,05 frente a las 60): se cumple en 10 de 16 comparaciones.
+
+**Interpretación.** El bajo acuerdo impide verificar las etiquetas con estas dos revisiones. El segundo revisor encontró pocas discrepancias con iNaturalist (5 y 10 %), lo que sugiere que las altas discrepancias de la primera revisión reflejan sobre todo la dificultad de la revisión y no un ruido tan alto en las etiquetas; pero no es entomólogo, y por el criterio registrado los errores de etiqueta no se descartan. En el artículo: resultados y tabla nuevos, tono bajado en resumen, discusión y conclusiones, y la revisión por especialistas queda como limitación y para la versión revisada.
+
+## Entrada 031 — Guía de Ecological Informatics, formato acordado con el tutor y versión v1.0.0 del código
+
+**Fecha:** 2026-12-23
+**Guía para autores** de *Ecological Informatics* (descargada de la página de la revista el 23/12/2026), contrastada con la plantilla del tutor: el límite es de palabras (por lo general 7.000, máximo 10.000), no de páginas; resumen de máximo 250 palabras (la plantilla decía 400); de 1 a 7 palabras clave en inglés; de 3 a 5 *highlights* de máximo 85 caracteres en un archivo con «highlights» en el nombre; archivo fuente .tex o .docx (el PDF no se acepta como fuente), una columna en Word y dos columnas permitidas solo en LaTeX; tablas con moderación y material suplementario admitido; declaración de conflicto de intereses generada con la herramienta de la revista; declaración de IA antes de las referencias; CRediT y datos depositados con su DOI; resumen gráfico opcional, de al menos 1.328 píxeles de ancho, legible a 13 cm. La guía no pide el ORCID en el manuscrito: cada autor lo vincula en el sistema de envío.
+
+**Decisiones del tutor (23/12/2026):** una columna, espacio simple y numeración de líneas; resumen de máximo 250 palabras y palabras clave de una sola palabra en lo posible; las tablas de McNemar, eficiencia computacional y atribución pasan a material suplementario y la de partición por especie y plataforma se queda en el texto, porque es la base del hallazgo; en la disponibilidad de datos, la lista de identificadores y URL de las imágenes con el código para descargarlas, porque las imágenes no se pueden redistribuir; resumen gráfico sencillo con el atajo por fuente.
+
+**Cambios en el manuscrito (versión en español para el tutor):** sin doble espacio, 35 páginas (28 de texto y 7 de referencias), unas 5.200 palabras de texto; resumen de 226 palabras; palabras clave Dengue, *Aedes*, iNaturalist, generalización, aprendizaje por atajos, ciencia ciudadana y aprendizaje profundo; Tablas S1 a S3 en `suplementario.tex`; `highlights.tex` (5 viñetas de 78 a 83 caracteres); disponibilidad de datos reescrita; correo del autor de correspondencia. **Autoría:** Xavier Quiñónez Ku se incorpora como coautor (CRediT: redacción – revisión y edición, por sus observaciones al documento); el tutor, Adrián Vargas Machuca, es el autor de correspondencia.
+
+**Resumen gráfico** (`resumen_grafico.pdf`, 14 cm de ancho, vectorial): a la izquierda, las imágenes de entrenamiento por fuente (laboratorio 587 *aegypti* y 589 *albopictus*; iNaturalist 744 y 0; Mosquito Alert 37 y 780); a la derecha, la sensibilidad de la corrida mediana de las cuatro arquitecturas originales: *albopictus* de Mosquito Alert 74–86 %, *albopictus* de iNaturalist 30–40 %, *aegypti* nuevos de iNaturalist 82–85 % (valores de `fase7/mitigacion/mitigacion.json`).
+
+**Entrega y DOI del código:** `preparar_entrega.py` v6 agrega el Anexo 6 (protocolo, `revision_R2.csv`, predicciones con probabilidades, `anexo6.json` y logs; sin la copia del paquete del revisor ni imágenes), `CITATION.cff` y la carpeta `release/` con los ocho modelos de las corridas medianas (originales y balanceados) y `SHA256SUMS.txt`. Probado con un proyecto simulado (huellas de los siete protocolos verificadas, `CITATION.cff` válido según el esquema 1.2.0). El repositorio se archiva en Zenodo mediante la integración con GitHub al publicar la versión v1.0.0, que da el DOI del código citado en el artículo; el DOI se anota en esta entrada cuando Zenodo lo asigne.
+
+**DOI del código (v1.0.0):** pendiente.
+
+---
+
 ## Anexo — Inventario de archivos generados
 
 > Todo archivo nuevo o modificado se registra aquí en el momento de su creación.
@@ -2083,6 +2171,13 @@ Atajo residual: ninguna arquitectura balanceada (predicción de *aegypti* en I-a
 | 2026-12-02 | F6 | `fase6/tutor/` | Datos y evidencia | Resultados de los análisis A, B y C, predicciones de los 20 modelos sobre I-al y láminas de oclusión |
 | 2026-10-27 | F2/F4 | `fase2/ficha_tecnica.md` (actualizada) | Instrumento 3.6.1.3 | Implementación del entrenamiento, parámetros entrenables y rendimiento del piloto |
 | 2026-10-24 | F3 | `fase2/protocolo_evaluacion.md` (v1.0) | Protocolo | Evaluación por repositorio, subconjunto de control y Grad-CAM, registrada antes de la partición (SHA-256 en la Entrada 007 bis) |
+| 2026-12-22 | F7 | `fase2/protocolo_evaluacion_anexo6.md` (v1.0) | Protocolo | Segundo revisor de etiquetas y capacidad discriminativa, depositado en Zenodo (doi:10.5281/zenodo.25551445) |
+| 2026-12-22 | F7 | `fase7/preparar_revisor2.py` y `fase7/evaluar_anexo6.py` | Script | Paquete ciego para el segundo revisor y análisis de las partes M y R2 del Anexo 6 |
+| 2026-12-22 | F7 | `fase7/anexo6/guia_revisor2.pdf` | Instrumento | Guía del segundo revisor (Apéndice A del Anexo 6) |
+| 2026-12-23 | F7 | `fase7/anexo6/` (`anexo6_M.json`, `anexo6.json`, logs, `predicciones_O_inat/`) | Datos y evidencia | Resultados del Anexo 6 |
+| 2026-12-23 | F7 | `fase7/anexo6/revision_R2.csv` | Evidencia | Revisión ciega del segundo revisor (120 imágenes), sin modificar |
+| 2026-12-23 | Entrega | `preparar_entrega.py` (v6) | Script | GitHub y OneDrive con el Anexo 6, `CITATION.cff` y modelos de las corridas medianas para la versión v1.0.0 |
+| 2026-12-23 | Entrega | `CITATION.cff` (en el repositorio) | Metadatos | Cita del código; Zenodo la usa al archivar la versión |
 
 ¹ Fecha exacta no recuperable: la v2 del protocolo fue sobrescrita por la v3 el 2026-09-24. Consta que es posterior a la inspección de la franja 5–10 (2026-09-20 22:39).
 
@@ -2180,6 +2275,8 @@ Las fechas de las filas de F3 se reconstruyeron el 2026-09-27 a partir de la fec
 | 2026-12-10 | Artículo (JCS&T), título, resúmenes, Métodos, Resultados, Discusión y Conclusiones | Hecho, salvo los resultados de la mitigación: título y textos en torno al *shortcut learning*, tabla principal por plataforma, Ecuador a limitaciones y trabajo futuro (Entrada 023) | Observaciones del tutor del 10/12/2026 |
 | 2026-12-11 | Artículo (JCS&T), resultados de la mitigación | Hecho: sección 3.3, Tabla 5, Figura 4, discusión, conclusiones y resúmenes (Entrada 024) | Observación 2 del tutor del 10/12/2026 |
 | 2026-12-13 | Artículo (JCS&T), resúmenes, Introducción y Métodos; paquete para Overleaf | Hecho: texto reescrito por el autor incorporado, con correcciones de datos y ortografía; ORCID del autor; tutores pendientes; `references.bib` con enlace DOI en cada referencia; paquete `main.tex` + `jcst.cls` + `IEEEtran.bst` + `figuras/` | Plantilla JCS&T v1.12 |
-| 2026-12-17 | Artículo (JCS&T), resultados del Anexo 5 | Pendiente: se incorporan junto con las nuevas observaciones del tutor (Entrada 026) | Observaciones del tutor del 16/12/2026 |
+| 2026-12-17 | Artículo (JCS&T), resultados del Anexo 5 | Hecho el 19/12 (Entrada 027) | Observaciones del tutor del 16/12/2026 |
+| 2026-12-19 | Artículo (JCS&T): palabras clave, objetivo, resúmenes, verificación con IA, registro de protocolos, Figura 1 (metodología), sección 3.4 y Tabla 6, discusión y conclusiones | Hecho (Entrada 027) | Observaciones del tutor del 16/12 y del 19/12/2026 |
+| 2026-12-23 | Artículo (Ecological Informatics): formato, palabras clave, material suplementario (Tablas S1 a S3), disponibilidad de datos, *highlights*, resumen gráfico y autoría | Hecho (Entrada 031) | Guía para autores de la revista y decisiones del tutor del 23/12/2026 |
 
 ¹ Fecha exacta no recuperable (ver nota del inventario).

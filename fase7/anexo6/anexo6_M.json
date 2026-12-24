@@ -1,0 +1,530 @@
+{
+  "fecha": "2026-12-22 23:23:15",
+  "anexo6_sha256": "02b88f03cc94f3185ed4730cd5be635591709e0e7d623df6258a94968c58ea0e",
+  "replicas": 2000,
+  "semilla": 42,
+  "medianas": {
+    "O": {
+      "efficientnet_b0": 46,
+      "mobilenetv3_large_100": 43,
+      "resnet50": 44,
+      "vit_small_patch16_224": 46
+    },
+    "B": {
+      "efficientnet_b0": 45,
+      "mobilenetv3_large_100": 44,
+      "resnet50": 46,
+      "vit_small_patch16_224": 42
+    }
+  },
+  "comprobacion_O_diferencias": {
+    "efficientnet_b0|42": 0,
+    "efficientnet_b0|43": 0,
+    "efficientnet_b0|44": 0,
+    "efficientnet_b0|45": 0,
+    "efficientnet_b0|46": 0,
+    "mobilenetv3_large_100|42": 0,
+    "mobilenetv3_large_100|43": 0,
+    "mobilenetv3_large_100|44": 0,
+    "mobilenetv3_large_100|45": 0,
+    "mobilenetv3_large_100|46": 0,
+    "resnet50|42": 0,
+    "resnet50|43": 0,
+    "resnet50|44": 0,
+    "resnet50|45": 0,
+    "resnet50|46": 0,
+    "vit_small_patch16_224|42": 0,
+    "vit_small_patch16_224|43": 0,
+    "vit_small_patch16_224|44": 0,
+    "vit_small_patch16_224|45": 0,
+    "vit_small_patch16_224|46": 0
+  },
+  "M": {
+    "iBOL": {
+      "n": 364,
+      "proporcion_aegypti": 0.3269,
+      "por_arquitectura": {
+        "efficientnet_b0": {
+          "auc_O": 0.4908,
+          "ic_auc_O": [
+            0.4294,
+            0.5507
+          ],
+          "auc_B": 0.5683,
+          "ic_auc_B": [
+            0.5079,
+            0.6281
+          ],
+          "delta_auc": 0.0775,
+          "ic_delta_auc": [
+            0.01,
+            0.1434
+          ],
+          "tasa_aegypti_O": 0.8764,
+          "tasa_aegypti_B": 0.6236,
+          "delta_tasa": -0.2527,
+          "ic_delta_tasa": [
+            -0.3049,
+            -0.2005
+          ],
+          "tasa_aegypti_por_especie": {
+            "aegypti": {
+              "O": 0.8992,
+              "B": 0.7059
+            },
+            "albopictus": {
+              "O": 0.8653,
+              "B": 0.5837
+            }
+          },
+          "cinco_corridas": {
+            "O": {
+              "auc": [
+                0.5673,
+                0.067
+              ],
+              "tasa_aegypti": [
+                0.8786,
+                0.061
+              ]
+            },
+            "B": {
+              "auc": [
+                0.6329,
+                0.0447
+              ],
+              "tasa_aegypti": [
+                0.5615,
+                0.1823
+              ]
+            }
+          },
+          "veredicto": "discrimina mejor y predice mas albopictus"
+        },
+        "mobilenetv3_large_100": {
+          "auc_O": 0.6225,
+          "ic_auc_O": [
+            0.5595,
+            0.6816
+          ],
+          "auc_B": 0.7128,
+          "ic_auc_B": [
+            0.648,
+            0.7781
+          ],
+          "delta_auc": 0.0903,
+          "ic_delta_auc": [
+            0.0035,
+            0.1749
+          ],
+          "tasa_aegypti_O": 0.8846,
+          "tasa_aegypti_B": 0.3901,
+          "delta_tasa": -0.4945,
+          "ic_delta_tasa": [
+            -0.5467,
+            -0.4396
+          ],
+          "tasa_aegypti_por_especie": {
+            "aegypti": {
+              "O": 0.916,
+              "B": 0.6555
+            },
+            "albopictus": {
+              "O": 0.8694,
+              "B": 0.2612
+            }
+          },
+          "cinco_corridas": {
+            "O": {
+              "auc": [
+                0.5428,
+                0.0693
+              ],
+              "tasa_aegypti": [
+                0.9154,
+                0.0381
+              ]
+            },
+            "B": {
+              "auc": [
+                0.6191,
+                0.0952
+              ],
+              "tasa_aegypti": [
+                0.6511,
+                0.1479
+              ]
+            }
+          },
+          "veredicto": "discrimina mejor y predice mas albopictus"
+        },
+        "resnet50": {
+          "auc_O": 0.6412,
+          "ic_auc_O": [
+            0.5808,
+            0.7
+          ],
+          "auc_B": 0.4925,
+          "ic_auc_B": [
+            0.4325,
+            0.5531
+          ],
+          "delta_auc": -0.1488,
+          "ic_delta_auc": [
+            -0.2271,
+            -0.0661
+          ],
+          "tasa_aegypti_O": 0.9725,
+          "tasa_aegypti_B": 0.5192,
+          "delta_tasa": -0.4533,
+          "ic_delta_tasa": [
+            -0.5055,
+            -0.4038
+          ],
+          "tasa_aegypti_por_especie": {
+            "aegypti": {
+              "O": 0.9916,
+              "B": 0.479
+            },
+            "albopictus": {
+              "O": 0.9633,
+              "B": 0.5388
+            }
+          },
+          "cinco_corridas": {
+            "O": {
+              "auc": [
+                0.5568,
+                0.0877
+              ],
+              "tasa_aegypti": [
+                0.867,
+                0.0722
+              ]
+            },
+            "B": {
+              "auc": [
+                0.602,
+                0.0844
+              ],
+              "tasa_aegypti": [
+                0.4896,
+                0.1788
+              ]
+            }
+          },
+          "veredicto": "mejora por corrimiento hacia albopictus"
+        },
+        "vit_small_patch16_224": {
+          "auc_O": 0.5853,
+          "ic_auc_O": [
+            0.5228,
+            0.6456
+          ],
+          "auc_B": 0.7239,
+          "ic_auc_B": [
+            0.6648,
+            0.7796
+          ],
+          "delta_auc": 0.1386,
+          "ic_delta_auc": [
+            0.079,
+            0.197
+          ],
+          "tasa_aegypti_O": 0.8874,
+          "tasa_aegypti_B": 0.7198,
+          "delta_tasa": -0.1676,
+          "ic_delta_tasa": [
+            -0.2088,
+            -0.1264
+          ],
+          "tasa_aegypti_por_especie": {
+            "aegypti": {
+              "O": 0.9664,
+              "B": 0.8571
+            },
+            "albopictus": {
+              "O": 0.849,
+              "B": 0.6531
+            }
+          },
+          "cinco_corridas": {
+            "O": {
+              "auc": [
+                0.5665,
+                0.0575
+              ],
+              "tasa_aegypti": [
+                0.9132,
+                0.0247
+              ]
+            },
+            "B": {
+              "auc": [
+                0.7437,
+                0.0241
+              ],
+              "tasa_aegypti": [
+                0.6692,
+                0.1491
+              ]
+            }
+          },
+          "veredicto": "discrimina mejor y predice mas albopictus"
+        }
+      }
+    },
+    "iNat_indep": {
+      "n": 524,
+      "proporcion_aegypti": 0.4542,
+      "por_arquitectura": {
+        "efficientnet_b0": {
+          "auc_O": 0.6789,
+          "ic_auc_O": [
+            0.6318,
+            0.7239
+          ],
+          "auc_B": 0.7459,
+          "ic_auc_B": [
+            0.7004,
+            0.789
+          ],
+          "delta_auc": 0.067,
+          "ic_delta_auc": [
+            0.0138,
+            0.1198
+          ],
+          "tasa_aegypti_O": 0.7634,
+          "tasa_aegypti_B": 0.5954,
+          "delta_tasa": -0.1679,
+          "ic_delta_tasa": [
+            -0.2171,
+            -0.1166
+          ],
+          "tasa_aegypti_por_especie": {
+            "aegypti": {
+              "O": 0.8361,
+              "B": 0.7689
+            },
+            "albopictus": {
+              "O": 0.7028,
+              "B": 0.451
+            }
+          },
+          "cinco_corridas": {
+            "O": {
+              "auc": [
+                0.6739,
+                0.0248
+              ],
+              "tasa_aegypti": [
+                0.7397,
+                0.0469
+              ]
+            },
+            "B": {
+              "auc": [
+                0.7327,
+                0.0174
+              ],
+              "tasa_aegypti": [
+                0.5531,
+                0.0652
+              ]
+            }
+          },
+          "veredicto": "discrimina mejor y predice mas albopictus"
+        },
+        "mobilenetv3_large_100": {
+          "auc_O": 0.6635,
+          "ic_auc_O": [
+            0.6154,
+            0.7121
+          ],
+          "auc_B": 0.6948,
+          "ic_auc_B": [
+            0.6491,
+            0.7389
+          ],
+          "delta_auc": 0.0313,
+          "ic_delta_auc": [
+            -0.0206,
+            0.0849
+          ],
+          "tasa_aegypti_O": 0.7271,
+          "tasa_aegypti_B": 0.3874,
+          "delta_tasa": -0.3397,
+          "ic_delta_tasa": [
+            -0.3861,
+            -0.2913
+          ],
+          "tasa_aegypti_por_especie": {
+            "aegypti": {
+              "O": 0.8487,
+              "B": 0.5126
+            },
+            "albopictus": {
+              "O": 0.6259,
+              "B": 0.2832
+            }
+          },
+          "cinco_corridas": {
+            "O": {
+              "auc": [
+                0.6513,
+                0.0227
+              ],
+              "tasa_aegypti": [
+                0.7466,
+                0.0672
+              ]
+            },
+            "B": {
+              "auc": [
+                0.7106,
+                0.0142
+              ],
+              "tasa_aegypti": [
+                0.4557,
+                0.0463
+              ]
+            }
+          },
+          "veredicto": "mejora por corrimiento hacia albopictus"
+        },
+        "resnet50": {
+          "auc_O": 0.667,
+          "ic_auc_O": [
+            0.6158,
+            0.717
+          ],
+          "auc_B": 0.7613,
+          "ic_auc_B": [
+            0.7184,
+            0.7978
+          ],
+          "delta_auc": 0.0943,
+          "ic_delta_auc": [
+            0.0391,
+            0.1492
+          ],
+          "tasa_aegypti_O": 0.708,
+          "tasa_aegypti_B": 0.5019,
+          "delta_tasa": -0.2061,
+          "ic_delta_tasa": [
+            -0.2578,
+            -0.156
+          ],
+          "tasa_aegypti_por_especie": {
+            "aegypti": {
+              "O": 0.8403,
+              "B": 0.7185
+            },
+            "albopictus": {
+              "O": 0.5979,
+              "B": 0.3217
+            }
+          },
+          "cinco_corridas": {
+            "O": {
+              "auc": [
+                0.6575,
+                0.0125
+              ],
+              "tasa_aegypti": [
+                0.7344,
+                0.0469
+              ]
+            },
+            "B": {
+              "auc": [
+                0.7559,
+                0.0074
+              ],
+              "tasa_aegypti": [
+                0.5023,
+                0.0506
+              ]
+            }
+          },
+          "veredicto": "discrimina mejor y predice mas albopictus"
+        },
+        "vit_small_patch16_224": {
+          "auc_O": 0.7168,
+          "ic_auc_O": [
+            0.6691,
+            0.7624
+          ],
+          "auc_B": 0.7708,
+          "ic_auc_B": [
+            0.7275,
+            0.8129
+          ],
+          "delta_auc": 0.054,
+          "ic_delta_auc": [
+            0.0007,
+            0.106
+          ],
+          "tasa_aegypti_O": 0.7156,
+          "tasa_aegypti_B": 0.4847,
+          "delta_tasa": -0.2309,
+          "ic_delta_tasa": [
+            -0.2782,
+            -0.1811
+          ],
+          "tasa_aegypti_por_especie": {
+            "aegypti": {
+              "O": 0.8235,
+              "B": 0.7017
+            },
+            "albopictus": {
+              "O": 0.6259,
+              "B": 0.3042
+            }
+          },
+          "cinco_corridas": {
+            "O": {
+              "auc": [
+                0.7041,
+                0.0216
+              ],
+              "tasa_aegypti": [
+                0.7202,
+                0.0329
+              ]
+            },
+            "B": {
+              "auc": [
+                0.8002,
+                0.0186
+              ],
+              "tasa_aegypti": [
+                0.5084,
+                0.0519
+              ]
+            }
+          },
+          "veredicto": "discrimina mejor y predice mas albopictus"
+        }
+      }
+    },
+    "F2": {
+      "efficientnet_b0": {
+        "tasa_aegypti_O": 0.585,
+        "tasa_aegypti_B": 0.3816
+      },
+      "mobilenetv3_large_100": {
+        "tasa_aegypti_O": 0.5209,
+        "tasa_aegypti_B": 0.2451
+      },
+      "resnet50": {
+        "tasa_aegypti_O": 0.5432,
+        "tasa_aegypti_B": 0.3036
+      },
+      "vit_small_patch16_224": {
+        "tasa_aegypti_O": 0.5348,
+        "tasa_aegypti_B": 0.2396
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+
+======================================================================
+  ANEXO 6 - SEGUNDO REVISOR, COTAS POR ETIQUETA Y AUC
+======================================================================
+  Anexo 6: 02b88f03cc94f3185ed4730cd5be635591709e0e7d623df6258a94968c58ea0e (coincide)
+  I-al: 286   I-ae2: 238   iBOL: 364   F2: 368   segundo revisor: si
+  Corridas medianas O: EfficientNet-B0 46, MobileNetV3-Large 43, ResNet50 44, ViT-S/16 46
+  Corridas medianas B: EfficientNet-B0 45, MobileNetV3-Large 44, ResNet50 46, ViT-S/16 42
+
+======================================================================
+  1. PREDICCIONES CON PROBABILIDAD
+======================================================================
+  Comprobacion O (clase repetida frente a la guardada en 524 x 20): 0 diferencias
+
+======================================================================
+  2. CAPACIDAD DISCRIMINATIVA Y CORRIMIENTO (M)
+======================================================================
+
+  iBOL: 364 imagenes, proporcion real de Ae. aegypti 0.327
+  Arquitectura           AUC O   AUC B                 ΔAUC (IC)  tasa ae O  tasa ae B               Δ tasa (IC)  veredicto
+  EfficientNet-B0        0.491   0.568   +0.077 [+0.010, +0.143]      0.876      0.624   -0.253 [-0.305, -0.201]  discrimina mejor y predice mas albopictus
+  MobileNetV3-Large      0.623   0.713   +0.090 [+0.003, +0.175]      0.885      0.390   -0.495 [-0.547, -0.440]  discrimina mejor y predice mas albopictus
+  ResNet50               0.641   0.492   -0.149 [-0.227, -0.066]      0.973      0.519   -0.453 [-0.505, -0.404]  mejora por corrimiento hacia albopictus
+  ViT-S/16               0.585   0.724   +0.139 [+0.079, +0.197]      0.887      0.720   -0.168 [-0.209, -0.126]  discrimina mejor y predice mas albopictus
+
+  iNat_indep: 524 imagenes, proporcion real de Ae. aegypti 0.454
+  Arquitectura           AUC O   AUC B                 ΔAUC (IC)  tasa ae O  tasa ae B               Δ tasa (IC)  veredicto
+  EfficientNet-B0        0.679   0.746   +0.067 [+0.014, +0.120]      0.763      0.595   -0.168 [-0.217, -0.117]  discrimina mejor y predice mas albopictus
+  MobileNetV3-Large      0.664   0.695   +0.031 [-0.021, +0.085]      0.727      0.387   -0.340 [-0.386, -0.291]  mejora por corrimiento hacia albopictus
+  ResNet50               0.667   0.761   +0.094 [+0.039, +0.149]      0.708      0.502   -0.206 [-0.258, -0.156]  discrimina mejor y predice mas albopictus
+  ViT-S/16               0.717   0.771   +0.054 [+0.001, +0.106]      0.716      0.485   -0.231 [-0.278, -0.181]  discrimina mejor y predice mas albopictus
+
+  Tasa de prediccion de Ae. aegypti en F2 (359 albopictus; sin AUC, una sola especie):
+    EfficientNet-B0      O 0.585  B 0.382
+    MobileNetV3-Large    O 0.521  B 0.245
+    ResNet50             O 0.543  B 0.304
+    ViT-S/16             O 0.535  B 0.240
+
+======================================================================
+  3. SEGUNDO REVISOR (R2)
+======================================================================
+  Kappa (3 categorias, 120): 0.292 [0.166, 0.418]  acuerdo 53.3%  -> bajo: revision no fiable
+  Kappa (ambos determinables, 78): 0.439 [0.226, 0.630]
+  Tabla cruzada R1 (filas) x R2 (columnas):
+    aegypti           28      14      15
+    albopictus         8      28      14
+    indet.             3       2       8
+
+  I-al: R1 {'indeterminable': 6, 'discrepante': 21, 'confirmada': 33, 'discrepantes_sobre_determinables': 0.3889}  R2 {'indeterminable': 18, 'confirmada': 40, 'discrepante': 2, 'discrepantes_sobre_determinables': 0.0476}  confirmadas por ambos 26  inciertas 34
+  Arquitectura             sens 60   ambos           IC obs.    dif.  <0,05  solo R2  cota inf.  cota sup.
+  EfficientNet-B0       O    0.367   0.346    [0.160, 0.538]  -0.021     si    0.275      0.191      0.564
+                        B    0.583   0.731    [0.571, 0.885]  +0.147     no    0.700      0.432      0.833
+  MobileNetV3-Large     O    0.350   0.385    [0.192, 0.577]  +0.035     si    0.325      0.204      0.568
+                        B    0.750   0.769    [0.615, 0.920]  +0.019     si    0.800      0.571      0.882
+  ResNet50              O    0.483   0.423    [0.240, 0.600]  -0.060     no    0.425      0.262      0.659
+                        B    0.683   0.692    [0.519, 0.852]  +0.009     si    0.750      0.486      0.837
+  ViT-S/16              O    0.367   0.269    [0.111, 0.444]  -0.097     no    0.300      0.156      0.537
+                        B    0.717   0.692    [0.520, 0.846]  -0.024     si    0.750      0.514      0.843
+
+  I-ae2: R1 {'confirmada': 36, 'discrepante': 17, 'indeterminable': 7, 'discrepantes_sobre_determinables': 0.3208}  R2 {'discrepante': 4, 'confirmada': 37, 'indeterminable': 19, 'discrepantes_sobre_determinables': 0.0976}  confirmadas por ambos 27  inciertas 33
+  Arquitectura             sens 60   ambos           IC obs.    dif.  <0,05  solo R2  cota inf.  cota sup.
+  EfficientNet-B0       O    0.817   0.889    [0.741, 1.000]  +0.072     no    0.865      0.686      0.942
+                        B    0.767   0.704    [0.519, 0.852]  -0.063     no    0.757      0.576      0.852
+  MobileNetV3-Large     O    0.767   0.815    [0.667, 0.926]  +0.048     si    0.838      0.611      0.902
+                        B    0.467   0.444    [0.259, 0.630]  -0.022     si    0.514      0.273      0.651
+  ResNet50              O    0.850   0.815    [0.667, 0.963]  -0.035     si    0.865      0.710      0.911
+                        B    0.750   0.778    [0.630, 0.926]  +0.028     si    0.784      0.583      0.882
+  ViT-S/16              O    0.750   0.889    [0.741, 1.000]  +0.139     no    0.865      0.615      0.938
+                        B    0.733   0.741    [0.556, 0.889]  +0.007     si    0.730      0.556      0.863
+
+  Criterio (anexo 6, 2.3), modelos O en I-al:
+    EfficientNet-B0      cota superior 0.564: los errores de etiqueta NO se pueden descartar como explicacion
+    MobileNetV3-Large    cota superior 0.568: los errores de etiqueta NO se pueden descartar como explicacion
+    ResNet50             cota superior 0.659: los errores de etiqueta NO se pueden descartar como explicacion
+    ViT-S/16             cota superior 0.537: los errores de etiqueta NO se pueden descartar como explicacion
+
+  Resultados: fase7/anexo6/anexo6.json

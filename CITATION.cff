@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usa este código o sus resultados, cítelo con estos metadatos."
+title: "clasificacion-aedes: código, protocolos y resultados de la comparación de arquitecturas de aprendizaje profundo para clasificar Aedes aegypti y Aedes albopictus"
+type: software
+authors:
+  - family-names: "Batioja Mena"
+    given-names: "Leandro Steven"
+    affiliation: "Pontificia Universidad Católica del Ecuador, Sede Esmeraldas"
+    orcid: "https://orcid.org/0009-0000-8341-8194"
+version: "1.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/LeandroBatioja/clasificacion-aedes"
+keywords:
+  - "Aedes aegypti"
+  - "Aedes albopictus"
+  - "dengue"
+  - "deep learning"
+  - "shortcut learning"
+  - "citizen science"
+  - "iNaturalist"
+abstract: "Código, protocolos de evaluación registrados antes de evaluar, listas de imágenes con su procedencia y licencia, y resultados de la comparación de EfficientNet-B0, MobileNetV3-Large, ResNet50 y ViT-S/16 para clasificar los dos vectores del dengue con imágenes de repositorios públicos, incluidas las pruebas de atajo por fuente de los Anexos 2 a 6. Las imágenes no se redistribuyen."

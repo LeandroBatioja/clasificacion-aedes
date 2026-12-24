@@ -110,6 +110,31 @@ macro F1 también sube, pero sigue siendo bajo y parte de la mejora es un despla
 observador no cambia ningún veredicto de los Anexos 2, 3 y 4. Las discrepancias de la revisión de etiquetas (35 % y
 28 %) se declaran como limitación. Detalle en la Entrada 026 de la bitácora y en `fase7/anexo5/`.
 
+## Anexo 6: segundo revisor de etiquetas y capacidad discriminativa
+
+Para responder a la revisión del tutor del 22/12/2026 se registró en Zenodo (doi:10.5281/zenodo.25551445), antes de entregar las
+imágenes al segundo revisor y de calcular ninguna medida nueva, un sexto anexo sin entrenamiento:
+
+- **R2, segundo revisor:** revisión ciega e independiente de las mismas 120 imágenes del Anexo 5 (códigos V001–V120,
+  con la guía del Apéndice A), kappa de Cohen entre revisores y análisis de peor y mejor caso de la sensibilidad.
+  El segundo revisor es coautor y no es entomólogo.
+- **M, capacidad discriminativa:** AUC ROC y tasa de predicción de *aegypti* de los modelos originales (O) y
+  balanceados (B) en los conjuntos independientes con ambas especies (iBOL y las 524 fotografías de iNaturalist).
+
+| Arquitectura | AUC ROC iBOL (364), O → B | AUC ROC iNaturalist independiente (524), O → B | Tasa de predicción de *aegypti* en iNaturalist independiente, O → B | Sens. *albopictus* iNaturalist, confirmadas por ambos revisores (26), O | Cotas de peor y mejor caso, O |
+|---|---|---|---|---|---|
+| EfficientNet-B0 | 0,491 → 0,568 | 0,679 → 0,746 | 0,763 → 0,595 | 0,346 | 0,19–0,56 |
+| MobileNetV3-Large | 0,623 → 0,713 | 0,663 → 0,695 | 0,727 → 0,387 | 0,385 | 0,20–0,57 |
+| ResNet50 | 0,641 → 0,492 | 0,667 → 0,761 | 0,708 → 0,502 | 0,423 | 0,26–0,66 |
+| ViT-S/16 | 0,585 → 0,724 | 0,717 → 0,771 | 0,716 → 0,485 | 0,269 | 0,16–0,54 |
+
+**Resultado:** el acuerdo entre los dos revisores fue bajo (kappa 0,29 en tres categorías), así que la revisión de
+etiquetas con fotografías de campo no se considera fiable y, por el criterio registrado, los errores de etiqueta no se
+pueden descartar como explicación del bajo reconocimiento (la cota superior supera 0,5 en las cuatro arquitecturas).
+El segundo revisor encontró pocas discrepancias con iNaturalist (5 y 10 %). El reentrenamiento balanceado bajó la tasa
+de predicción de *aegypti* en ambos conjuntos independientes y la AUC ROC mejoró en tres de las cuatro arquitecturas en
+cada uno, pero siguió siendo modesta. Detalle en las Entradas 029 y 030 de la bitácora y en `fase7/anexo6/`.
+
 ## Contenido
 
 | Carpeta | Contenido |
@@ -122,6 +147,7 @@ observador no cambia ningún veredicto de los Anexos 2, 3 y 4. Las discrepancias
 | `fase6/tutor/` | `evaluar_tutor.py` y resultados del Anexo 2: prueba de plataforma, oclusión y enmascarado; lista de *albopictus* de iNaturalist (`inat_albopictus/conjunto_I-al.csv`) con autor y licencia |
 | `fase6/anexo3/` | `evaluar_anexo3.py` y resultados del Anexo 3: plataforma frente a país; lista de *aegypti* nuevos de iNaturalist (`inat_aegypti/conjunto_I-ae2.csv`) con autor y licencia |
 | `fase7/` | `construir_particion_balanceada.py`, `evaluar_mitigacion.py` y resultados del Anexo 4 (`mitigacion/`): partición balanceada, resumen de las 20 corridas, predicciones y `mitigacion.json`; lista de *albopictus* nuevos de iNaturalist (`mitigacion/inat_albopictus/conjunto_I-alM.csv`) con autor y licencia; scripts y resultados del Anexo 5 (`anexo5/`): revisión ciega de etiquetas (`verificacion/`), listas de GBIF con autor, licencia y exclusiones (`gbif/`), predicciones de los 40 modelos y `anexo5.json` |
+| `fase7/anexo6/` | `preparar_revisor2.py`, `evaluar_anexo6.py` y resultados del Anexo 6: revisión ciega del segundo revisor (`revision_R2.csv`), predicciones con probabilidades de los modelos originales sobre las 524 fotografías de iNaturalist (`predicciones_O_inat/`), `anexo6.json` y logs |
 | `bitacora_experimentos.md` | Registro cronológico de todas las decisiones, incidencias y resultados |
 
 ## Protocolos registrados antes de evaluar
@@ -135,10 +161,11 @@ observador no cambia ningún veredicto de los Anexos 2, 3 y 4. Las discrepancias
 | `fase2/protocolo_evaluacion_anexo4.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.25078342, antes de descargar y entrenar) | `e067d56966182a9a703b02d46909da7aae7525870d36f158bf01418bb5f7123c` |
 | `fase2/protocolo_evaluacion_anexo5.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.25314189, antes de ejecutar) | `94a32d4dc1c1288ac188faf2874679526bc3a0fb81de7d6b562dc66090c5c360` |
 | `fase2/protocolo_evaluacion_anexo5_enmienda1.md` (v1.0, doi:10.5281/zenodo.25315946, antes de la revisión visual y de evaluar) | `1469bbf8805510d7ae058e0b6059183288e7b495450bc3670eae437b2bfb2903` |
+| `fase2/protocolo_evaluacion_anexo6.md` (v1.0, depositado en Zenodo, doi:10.5281/zenodo.25551445, antes de la segunda revisión y de evaluar) | `02b88f03cc94f3185ed4730cd5be635591709e0e7d623df6258a94968c58ea0e` |
 
 Comprobación: `sha256sum fase2/protocolo_evaluacion*.md`
 
-Los Anexos 2 a 5 y la Enmienda 1 tienen fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
+Los Anexos 2 a 6 y la Enmienda 1 tienen fecha verificable en Zenodo. Los dos documentos anteriores no se depositaron en un registro público:
 la huella SHA-256 prueba que no cambiaron, pero no la fecha en que se escribieron (limitación declarada en la bitácora).
 
 ## Qué no incluye este repositorio
@@ -147,7 +174,8 @@ la huella SHA-256 prueba que no cambiaron, pero no la fecha en que se escribiero
   imagen por su repositorio de origen, su identificador y su licencia, de modo que pueden obtenerse de las fuentes:
   Dryad (Nolte et al., doi:10.5061/dryad.b8gtht7mx), Ong y Ahmad (doi:10.1038/s41597-022-01541-w), Mosquito Alert
   (EMBL-EBI BioImage Archive, S-BIAD249) e iNaturalist.
-- **Modelos entrenados.** Los *checkpoints* de las corridas medianas se publican como *release* del repositorio.
+- **Modelos entrenados.** Los *checkpoints* de las corridas medianas de los modelos originales y de los balanceados
+  (ocho archivos, con `SHA256SUMS.txt`) se adjuntan a la versión v1.0.0 en *Releases*.
 - **Bibliografía en PDF**, por derechos de autor.
 - **Relación foto–reporte de Mosquito Alert** (`fase3/agrupacion/mosquito_alert_photos_clean.csv`), usada para agrupar
   las fotografías por reporte. Es un archivo público del servidor de Mosquito Alert, descargado el 23/10/2026; el
@@ -178,8 +206,15 @@ Orden de ejecución (detalle y parámetros en la bitácora):
    --salida fase7/mitigacion/definitivas` → `fase7/evaluar_mitigacion.py`
 10. `fase7/consultar_gbif.py` (solo conteos) → `fase7/preparar_verificacion.py` → `fase7/preparar_gbif.py`
    (y `--aplicar` tras la revisión visual) → `fase7/evaluar_anexo5.py`
+11. `fase7/evaluar_anexo6.py --solo-M` → `fase7/preparar_revisor2.py` (paquete para el segundo revisor) →
+   `fase7/evaluar_anexo6.py` (con `fase7/anexo6/revision_R2.csv`)
 
 Todas las selecciones aleatorias usan la semilla 42; las corridas definitivas, las semillas 42 a 46.
+
+## Cómo citar
+
+Cada versión del repositorio se archiva en Zenodo, que le asigna un DOI; los metadatos de la cita están en
+`CITATION.cff` (en GitHub, botón *Cite this repository*).
 
 ## Licencia
 
